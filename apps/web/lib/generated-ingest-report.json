@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-08T02:49:02.490Z",
+  "generatedAt": "2026-12-08T19:21:51.716Z",
   "sources": [
     {
       "id": "govinfo-search",
       "ok": true,
-      "added": 479,
+      "added": 480,
       "detail": "9 topics × 2 sort orders"
     },
     {
       "id": "nara-catalog",
-      "ok": true,
-      "added": 90,
-      "detail": "9 topic queries"
+      "ok": false,
+      "added": 80,
+      "detail": "failed topics: watergate (HTTP 502)"
     },
     {
       "id": "govinfo-latest",
       "ok": true,
-      "added": 276,
+      "added": 275,
       "detail": "7 collection feeds"
     },
     {
