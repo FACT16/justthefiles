@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-08T19:21:51.716Z",
+  "generatedAt": "2026-12-09T12:24:04.390Z",
   "sources": [
     {
       "id": "govinfo-search",
-      "ok": true,
-      "added": 480,
-      "detail": "9 topics × 2 sort orders"
+      "ok": false,
+      "added": 437,
+      "detail": "failed topics: epstein (This operation was aborted)"
     },
     {
       "id": "nara-catalog",
-      "ok": false,
-      "added": 80,
-      "detail": "failed topics: watergate (HTTP 502)"
+      "ok": true,
+      "added": 90,
+      "detail": "9 topic queries"
     },
     {
       "id": "govinfo-latest",
@@ -32,7 +32,7 @@
     {
       "id": "nara-uap-rg615",
       "ok": true,
-      "added": 52
+      "added": 51
     }
   ]
 }
