@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-09T12:24:04.390Z",
+  "generatedAt": "2026-12-10T03:57:53.866Z",
   "sources": [
     {
       "id": "govinfo-search",
-      "ok": false,
-      "added": 437,
-      "detail": "failed topics: epstein (This operation was aborted)"
+      "ok": true,
+      "added": 483,
+      "detail": "9 topics × 2 sort orders"
     },
     {
       "id": "nara-catalog",
@@ -16,7 +16,7 @@
     {
       "id": "govinfo-latest",
       "ok": true,
-      "added": 275,
+      "added": 274,
       "detail": "7 collection feeds"
     },
     {
