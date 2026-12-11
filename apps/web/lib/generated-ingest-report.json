@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-10T23:47:25.181Z",
+  "generatedAt": "2026-12-11T16:07:07.184Z",
   "sources": [
     {
       "id": "govinfo-search",
       "ok": true,
-      "added": 488,
+      "added": 472,
       "detail": "9 topics × 2 sort orders"
     },
     {
@@ -16,7 +16,7 @@
     {
       "id": "govinfo-latest",
       "ok": true,
-      "added": 273,
+      "added": 275,
       "detail": "7 collection feeds"
     },
     {
@@ -27,7 +27,7 @@
     {
       "id": "pursue",
       "ok": true,
-      "added": 8
+      "added": 9
     },
     {
       "id": "nara-uap-rg615",
