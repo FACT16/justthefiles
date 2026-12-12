@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-11T16:07:07.184Z",
+  "generatedAt": "2026-12-12T10:02:29.532Z",
   "sources": [
     {
       "id": "govinfo-search",
       "ok": true,
-      "added": 472,
+      "added": 471,
       "detail": "9 topics × 2 sort orders"
     },
     {
       "id": "nara-catalog",
-      "ok": true,
-      "added": 90,
-      "detail": "9 topic queries"
+      "ok": false,
+      "added": 0,
+      "detail": "failed topics: uap (Unexpected token '<', \"\n<!DOCTYPE \"... is not valid JSON), jfk (Unexpected token '<', \"\n<!DOCTYPE \"... is not valid JSON), mkultra (Unexpected token '<', \"\n<!DOCTYPE \"... is not valid JSON), epstein (Unexpected token '<', \"\n<!DOCTYPE \"... is not valid JSON), sept-11 (Unexpected token '<', \"\n<!DOCTYPE \"... is not valid JSON), fbi-files (Unexpected token '<', \"\n<!DOCTYPE \"... is not valid JSON), watergate (Unexpected token '<', \"\n<!DOCTYPE \"... is not valid JSON), cold-war (Unexpected token '<', \"\n<!DOCTYPE \"... is not valid JSON), history (Unexpected token '<', \"\n<!DOCTYPE \"... is not valid JSON)"
     },
     {
       "id": "govinfo-latest",
       "ok": true,
-      "added": 275,
+      "added": 276,
       "detail": "7 collection feeds"
     },
     {
@@ -31,8 +31,9 @@
     },
     {
       "id": "nara-uap-rg615",
-      "ok": true,
-      "added": 52
+      "ok": false,
+      "added": 0,
+      "detail": "Unexpected token '<', \"\n<!DOCTYPE \"... is not valid JSON"
     }
   ]
 }
