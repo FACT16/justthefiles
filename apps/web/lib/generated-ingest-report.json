@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-14T15:18:37.886Z",
+  "generatedAt": "2026-12-15T14:35:24.009Z",
   "sources": [
     {
       "id": "govinfo-search",
       "ok": true,
-      "added": 474,
+      "added": 473,
       "detail": "9 topics × 2 sort orders"
     },
     {
       "id": "nara-catalog",
-      "ok": false,
-      "added": 80,
-      "detail": "failed topics: sept-11 (HTTP 502)"
+      "ok": true,
+      "added": 90,
+      "detail": "9 topic queries"
     },
     {
       "id": "govinfo-latest",
