@@ -36,3 +36,7 @@ export function AgencyBadge({ code }: { code: AgencyCode }) {
     </span>
   );
 }
+
+export function agencyShort(code: string): string {
+  return AGENCY_LABELS[code as AgencyCode]?.short ?? code;
+}

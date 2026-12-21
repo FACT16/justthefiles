@@ -1,17 +1,21 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { ResultList } from "@/components/result-list";
+import { ResultCard } from "@/components/result-card";
 import { Timeline } from "@/components/timeline";
 import { buildSnippet } from "@/lib/search";
 import {
   getCollection,
   getCollectionDocuments,
   getTimeline,
+  getTopicFiles,
   listCollections,
-  listImages,
+  toListItem,
 } from "@/lib/api";
-import type { SearchHit } from "@/lib/types";
+import { listImagesSync } from "@/lib/images";
+
+// The page lists the newest; search holds the rest.
+const LISTED = 30;
 
 // Pre-render every topic page at build time -> static, fully server-rendered HTML
 // that search engines can index. This is the organic-traffic surface.
@@ -41,21 +45,17 @@ export default async function TopicPage({
   const collection = await getCollection(slug);
   if (!collection) notFound();
 
-  const [docs, timeline, images] = await Promise.all([
+  const [docs, timeline, files] = await Promise.all([
     getCollectionDocuments(slug),
     getTimeline(slug),
-    listImages(slug),
+    getTopicFiles(slug, 12),
   ]);
+  const images = listImagesSync(slug);
 
   const docTitleById = Object.fromEntries(docs.map((d) => [d.id, d.title]));
-  const hits: SearchHit[] = docs.map((d) => ({
-    document: d,
-    score: 0,
-    page: d.pages[0]?.pageNumber ?? 1,
-    matchedTerms: [],
-    snippetHtml: buildSnippet(d.summary, []),
-  }));
-  const entities = [...new Set(docs.flatMap((d) => d.entities))];
+  const counts = new Map<string, number>();
+  for (const e of docs.flatMap((d) => d.entities)) counts.set(e, (counts.get(e) ?? 0) + 1);
+  const entities = [...counts].sort((a, b) => b[1] - a[1]).slice(0, 15).map(([name]) => name);
 
   return (
     <div className="mx-auto max-w-6xl px-4 py-8">
@@ -121,17 +121,39 @@ export default async function TopicPage({
 
       <div className="mt-8 grid grid-cols-1 gap-8 lg:grid-cols-[minmax(0,1fr)_18rem]">
         <div className="min-w-0">
-          <div className="flex items-baseline justify-between">
-            <h2 className="text-sm font-semibold uppercase tracking-wide text-faint">
-              Documents ({docs.length})
+          {files.total > 0 && (
+            <section className="mb-10">
+              <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-line pb-1">
+                <h2 className="text-sm font-semibold text-ink">
+                  Released files ({files.total.toLocaleString()})
+                </h2>
+                <Link href={`/search?topic=${slug}`} className="text-sm">
+                  Search every file →
+                </Link>
+              </div>
+              {files.items.map((i) => (
+                <ResultCard key={i.id} item={i} />
+              ))}
+            </section>
+          )}
+          <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-line pb-1">
+            <h2 className="text-sm font-semibold text-ink">
+              Records ({docs.length.toLocaleString()})
             </h2>
-            <Link href={`/search?topic=${collection.slug}`} className="text-sm">
-              Search within this topic →
+            <Link href={`/search?topic=${slug}`} className="text-sm">
+              Search this topic →
             </Link>
           </div>
-          <div className="mt-2">
-            <ResultList hits={hits} />
-          </div>
+          {docs.slice(0, LISTED).map((d) => (
+            <ResultCard key={d.id} item={toListItem(d)} snippetHtml={buildSnippet(d.summary, [])} />
+          ))}
+          {docs.length > LISTED && (
+            <p className="mt-5 text-sm">
+              <Link href={`/search?topic=${slug}`}>
+                See all {docs.length.toLocaleString()} records →
+              </Link>
+            </p>
+          )}
         </div>
 
         <div className="space-y-8">

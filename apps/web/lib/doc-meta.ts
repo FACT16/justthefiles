@@ -5,17 +5,29 @@ import type { GovDocument } from "./types";
 
 // GovInfo collection codes -> plain English.
 const GOVINFO_KINDS: Record<string, string> = {
+  USCOURTS: "Federal court opinion",
   CHRG: "Congressional hearing",
-  CRPT: "Congressional committee report",
+  CRPT: "Committee report",
   CDOC: "Congressional document",
   CPRT: "Committee print",
   PLAW: "Public law",
   BILLS: "Bill",
   STATUTE: "Statute",
-  GOVPUB: "Government publication",
+  COMPS: "Statute compilation",
+  USCODE: "U.S. Code",
+  CFR: "Federal regulation",
+  CREC: "Congressional Record",
+  CRECB: "Congressional Record",
+  CCAL: "Congressional calendar",
+  CMR: "Report to Congress",
+  SERIALSET: "Congressional Serial Set",
+  USREPORTS: "Supreme Court decision",
   CPD: "Presidential document",
-  FR: "Federal Register document",
-  ERIC: "Education report",
+  DCPD: "Presidential document",
+  WCPD: "Presidential document",
+  ERP: "Economic Report of the President",
+  FR: "Federal Register issue",
+  PAI: "Privacy Act issuance",
   GAOREPORTS: "GAO report",
 };
 
@@ -26,20 +38,16 @@ export function docTypeLabel(doc: GovDocument): string {
     return t.charAt(0).toUpperCase() + t.slice(1);
   }
   if (doc.id.startsWith("gov-")) {
-    const code = (doc.tags?.[0] ?? "").toUpperCase();
-    if (GOVINFO_KINDS[code]) return GOVINFO_KINDS[code];
-    // "latest" feed docs carry the kind as a lowercase phrase instead of a code.
-    const kind = (doc.tags?.[0] ?? "").trim();
-    if (kind && !/^[A-Z0-9]+$/.test(doc.tags?.[0] ?? "")) {
-      return kind.charAt(0).toUpperCase() + kind.slice(1);
-    }
-    return "Government publication";
+    // Package ids start with their collection code; reprints filed under GOVPUB
+    // or GPO carry the more specific code in their tag ("GOVPUB;CHRG").
+    const codes = [doc.id.slice(4).split("-")[0], ...(doc.tags?.[0] ?? "").split(";")];
+    const code = codes.find((c) => GOVINFO_KINDS[c]);
+    return code ? GOVINFO_KINDS[code] : "Government publication";
   }
   if (doc.id.startsWith("nara-")) return "National Archives record";
   if (doc.id.startsWith("pursue-")) {
-    const kind = doc.tags?.find((t) => ["document", "video", "audio recording", "image", "file"].includes(t));
-    const k = kind ?? "file";
-    return `Declassified ${k} (war.gov/UFO)`;
+    const kind = doc.tags?.find((t) => ["document", "video", "audio recording", "image"].includes(t));
+    return `Declassified ${kind ?? "release"} (war.gov/UFO)`;
   }
   // Curated records: lean on the classification/source we hand-set.
   if (doc.agency === "COURT") return "Court record";
@@ -54,7 +62,7 @@ const SMALL_WORDS = new Set([
 ]);
 
 const KEEP_UPPER =
-  /^(?:U\.?S\.?A?\.?|CIA|FBI|NSA|DOD|DOJ|ODNI|AARO|NARA|GAO|GPO|UAP|UFO|USAF|FY|FISA|NASA|COINTELPRO|MKULTRA|JFK|RFK|MLK|HR|S|II|III|IV|IX|X)$/i;
+  /^(?:U\.?S\.?A?\.?|CIA|FBI|NSA|DOD|DOJ|ODNI|AARO|NARA|GAO|GPO|UAP|UFO|USAF|FY|FISA|NASA|COINTELPRO|MKULTRA|JFK|RFK|MLK|HSCA|SSCIA|WC|KGB|USSR|DDP|HQS|HR|S|II|III|IV|IX|X)$/i;
 
 /**
  * Government titles often arrive ALL-CAPS ("INTELLIGENCE AUTHORIZATION ACT…").

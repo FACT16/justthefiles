@@ -27,15 +27,16 @@ export default function AboutPage() {
           — the U.S. Government Publishing Office&rsquo;s official corpus (committee
           reports, hearings, public laws) — the Department of War&rsquo;s{" "}
           <strong>war.gov/UFO</strong> release portal, the <strong>National Archives
-          Catalog</strong> — including the UAP Records Collection (RG 615) — and the{" "}
+          Catalog</strong> — including the UAP Records Collection (RG 615) — the Archives&rsquo;
+          JFK, RFK, and MLK release lists, and the{" "}
           <strong>Library of Congress</strong> (digitized imagery).
         </p>
         <p>
           A small set of hand-cataloged records also points to landmark releases at other
           official sources — the National Archives, ODNI, the FBI&rsquo;s FOIA reading
           room, the CIA&rsquo;s reading room, and federal court dockets. The{" "}
-          <Link href="/sources">Sources &amp; monitoring</Link> page lists every channel,
-          how it is watched, and whether the most recent automated check succeeded.
+          <Link href="/sources">Sources</Link> page shows how much comes from each, and{" "}
+          <Link href="/new">What&rsquo;s new</Link> shows what arrived each day.
         </p>
 
         <h2 className="pt-2 text-base font-semibold text-ink">The rules</h2>
@@ -62,8 +63,7 @@ export default function AboutPage() {
           </li>
           <li>
             <strong>Everything checks out.</strong> Every result links to the
-            authoritative source, and every source link is re-verified on each scheduled
-            run.
+            authoritative source, and source links are re-checked about once a week.
           </li>
           <li>
             <strong>No interpretation.</strong> Just the Files does not tell you what to
@@ -73,11 +73,10 @@ export default function AboutPage() {
 
         <h2 className="pt-2 text-base font-semibold text-ink">This is an early build</h2>
         <p>
-          The corpus is several thousand records and grows on every scheduled run. Search
-          runs entirely in the browser over pre-rendered pages; there is no backend yet.
-          The roadmap adds per-file ingestion of large releases, full-text search across
-          complete documents, and detection of redaction markings in extracted text —
-          each lands only when it can meet the rules above.
+          Search covers titles, names, catalog details, and an extracted excerpt of each
+          record, not the complete text of every document. The JFK, RFK, and MLK release
+          files are mostly scans: they can be found by title, file number, sender, or
+          recipient, but not yet by the words on the page.
         </p>
 
         <h2 className="pt-2 text-base font-semibold text-ink">Corrections</h2>

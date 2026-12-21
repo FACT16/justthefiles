@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { ProvenancePanel } from "@/components/provenance-panel";
+import { DocLink } from "@/components/doc-link";
 import { AgencyBadge, agencyName } from "@/components/agency-badge";
 import {
   getCollection,
@@ -31,7 +32,7 @@ export async function generateMetadata({
   // Metadata fields only when no extracted/official description exists.
   const description =
     doc.summary ||
-    `${docTypeLabel(doc)} · ${doc.sourceName} · released ${doc.releaseDate}. Read the original at the source.`;
+    `${docTypeLabel(doc)} · ${doc.sourceName} ${doc.releaseDate ? ` · ${doc.releaseDate}` : ""}. Read the original at the source.`;
   return { title: displayTitle(doc.title), description };
 }
 
@@ -58,9 +59,9 @@ function TimelineRow({
             </span>
           </div>
         ) : (
-          <Link href={`/documents/${doc.id}`} className="text-sm text-link">
+          <DocLink id={doc.id} className="text-sm text-link">
             {displayTitle(doc.title)}
-          </Link>
+          </DocLink>
         )}
       </div>
     </li>
@@ -117,7 +118,7 @@ export default async function DocumentPage({
       </h1>
       <div className="mt-1 text-sm text-muted">
         {docDateLabel(doc)}
-        {" · "}Released {formatDate(doc.releaseDate)}
+        {doc.releaseDate && doc.releaseDate !== doc.docDate ? ` · Released ${formatDate(doc.releaseDate)}` : ""}
       </div>
 
       <div className="mt-6 grid grid-cols-1 gap-8 lg:grid-cols-[minmax(0,1fr)_20rem]">
@@ -128,6 +129,8 @@ export default async function DocumentPage({
           {doc.summary ? (
             <p className="max-w-2xl text-[0.95rem] leading-relaxed text-ink-soft">{doc.summary}</p>
           ) : null}
+
+          {doc.detail ? <p className="mt-3 text-sm text-muted">{doc.detail}</p> : null}
 
           {/* At a glance: hard facts, no interpretation. */}
           <div className="mt-5 rounded border border-line bg-paper">
@@ -259,9 +262,9 @@ export default async function DocumentPage({
               <ul className="divide-y divide-line-soft">
                 {context.related.map((r) => (
                   <li key={r.doc.id} className="px-4 py-3">
-                    <Link href={`/documents/${r.doc.id}`} className="text-sm text-link">
+                    <DocLink id={r.doc.id} className="text-sm text-link">
                       {displayTitle(r.doc.title)}
-                    </Link>
+                    </DocLink>
                     <div className="mt-0.5 text-xs text-faint">
                       {agencyName(r.doc.agency)} · {formatDate(r.doc.releaseDate)}
                     </div>

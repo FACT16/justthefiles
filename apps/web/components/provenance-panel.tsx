@@ -8,7 +8,8 @@ export function ProvenancePanel({ doc }: { doc: GovDocument }) {
   rows.push(["Agency", agencyName(doc.agency)]);
   rows.push(["Source", doc.sourceName]);
   rows.push(["Document date", doc.docDateLabel ?? formatDate(doc.docDate)]);
-  rows.push(["Released", formatDate(doc.releaseDate)]);
+  if (doc.releaseDate && doc.releaseDate !== doc.docDate) rows.push(["Released", formatDate(doc.releaseDate)]);
+  if (doc.addedAt) rows.push(["Added here", formatDate(doc.addedAt)]);
   if (doc.classificationEra) rows.push(["Classification", doc.classificationEra]);
   if (typeof doc.pageCount === "number") {
     rows.push(["Pages", doc.pageCount.toLocaleString()]);

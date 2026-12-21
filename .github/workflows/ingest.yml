@@ -96,13 +96,13 @@ jobs:
           # The diff check deliberately ignores generated-ingest-report.json: its
           # timestamp changes every run, and committing 4x/day for a timestamp is
           # noise. It rides along whenever the corpus itself changed.
-          if git diff --quiet -- apps/web/lib/generated-documents.json apps/web/lib/generated-images.json apps/web/lib/generated-curated-text.json; then
+          if git diff --quiet -- apps/web/lib/generated-documents.json apps/web/lib/generated-images.json apps/web/lib/generated-curated-text.json apps/web/lib/generated-release-files.json; then
             echo "No corpus changes this run."
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else
             count=$(node -e "console.log(require('./apps/web/lib/generated-documents.json').length)")
             imgs=$(node -e "console.log(require('./apps/web/lib/generated-images.json').length)")
-            git add apps/web/lib/generated-documents.json apps/web/lib/generated-images.json apps/web/lib/generated-curated-text.json apps/web/lib/generated-ingest-report.json
+            git add apps/web/lib/generated-documents.json apps/web/lib/generated-images.json apps/web/lib/generated-curated-text.json apps/web/lib/generated-release-files.json apps/web/lib/generated-ingest-report.json
             git commit -m "chore(corpus): scheduled ingest — ${count} records, ${imgs} images"
             git push
             echo "Pushed refreshed corpus (${count} records, ${imgs} images)."

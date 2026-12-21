@@ -41,6 +41,7 @@ export function SiteFooter() {
             </div>
             <ul className="mt-2 space-y-1 text-sm">
               <li><Link href="/search">Search</Link></li>
+              <li><Link href="/new">What’s new</Link></li>
               <li><Link href="/topics">Topics</Link></li>
               <li><Link href="/sources">Sources</Link></li>
               <li><Link href="/about">About &amp; method</Link></li>

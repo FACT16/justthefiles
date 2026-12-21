@@ -5,8 +5,8 @@ import { useState } from "react";
 
 interface SearchBarProps {
   initialQuery?: string;
-  /** "large" on the home page, "compact" in the header. */
-  variant?: "large" | "compact";
+  /** "large" on the home page, "page" atop search results, "compact" in the header. */
+  variant?: "large" | "page" | "compact";
   autoFocus?: boolean;
 }
 
@@ -50,13 +50,13 @@ export function SearchBar({
           compact ? "Search documents" : "Search by name, agency, topic, or keyword"
         }
         className={`flex-1 min-w-0 rounded border border-line bg-paper text-ink placeholder:text-faint focus:outline-none focus:border-accent ${
-          compact ? "h-9 px-3 text-sm" : "h-12 px-4 text-base"
+          compact ? "h-9 px-3 text-sm" : variant === "page" ? "h-11 px-4 text-base" : "h-12 px-4 text-base"
         }`}
       />
       <button
         type="submit"
         className={`shrink-0 rounded bg-ink text-paper font-medium hover:bg-ink-soft ${
-          compact ? "h-9 px-3 text-sm" : "h-12 px-6 text-base"
+          compact ? "h-9 px-3 text-sm" : variant === "page" ? "h-11 px-5 text-base" : "h-12 px-6 text-base"
         }`}
       >
         Search

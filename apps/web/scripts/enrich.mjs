@@ -105,6 +105,14 @@ async function fullSource(doc) {
   }
   if (doc.id.startsWith("gov-")) {
     const pkg = doc.id.slice(4);
+    // Court packages hold one PDF per opinion, numbered from 0; there is no
+    // package-level rendition.
+    if (pkg.startsWith("USCOURTS-")) {
+      const pdfPages = await fetchPdfPages(`https://www.govinfo.gov/content/pkg/${pkg}/pdf/${pkg}-0.pdf`, {
+        maxPages: 6,
+      });
+      return { text: pdfPages.map((p) => p.text).join(" "), pdfPages: pdfPages.length ? pdfPages : null };
+    }
     const html = await fetchText(`https://www.govinfo.gov/content/pkg/${pkg}/html/${pkg}.htm`);
     // GovInfo serves its 404 page with HTTP 200 — detect and treat as no text.
     if (html && !/<title>\s*Page Not Found/i.test(html) && !/Page Not Found \| GovInfo/i.test(html)) {
@@ -145,21 +153,28 @@ async function mapLimit(items, limit, fn) {
 // left alone. `node scripts/enrich.mjs --all` forces a full re-pass.
 const FORCE_ALL = process.argv.includes("--all");
 const RETRY_WINDOW_MS = 30 * 86400000;
+// Wait between attempts, and cap each run, so a run's time goes to new records
+// rather than re-asking for the same missing files four times a day.
+const RETRY_EVERY_MS = 3 * 86400000;
+const MAX_PER_RUN = Number(process.env.ENRICH_MAX) || 600;
 
 function needsExtraction(doc) {
   if (FORCE_ALL) return true;
   if (/Verbatim text extracted/.test(doc.sourceNote || "")) return false; // done
   if (!doc.textAttemptedAt) return true; // never tried (new record)
-  const released = Date.parse(doc.releaseDate || "") || 0;
-  return Date.now() - released < RETRY_WINDOW_MS;
+  if (Date.now() - Date.parse(doc.textAttemptedAt) < RETRY_EVERY_MS) return false;
+  return Date.now() - (Date.parse(doc.addedAt || "") || 0) < RETRY_WINDOW_MS;
 }
 
 async function main() {
   const docs = JSON.parse(await readFile(FILE, "utf8"));
-  const work = docs.filter(needsExtraction);
+  const work = docs
+    .filter(needsExtraction)
+    .sort((a, b) => (b.addedAt || "").localeCompare(a.addedAt || ""))
+    .slice(0, FORCE_ALL ? undefined : MAX_PER_RUN);
   console.log(
     `Enriching ${work.length} of ${docs.length} records with full-text extraction` +
-      `${FORCE_ALL ? " (--all)" : ` (${docs.length - work.length} already done or settled)`}…`,
+      `${FORCE_ALL ? " (--all)" : ` (${docs.length - work.length} done, settled, or deferred)`}…`,
   );
 
   let withText = 0;
@@ -181,13 +196,15 @@ async function main() {
     // downgrades values a previous successful run extracted, and never installs
     // substitute prose.
     const desc = ft ? extractDescription(ft) : "";
-    if (desc.length > 120) {
+    // war.gov describes its own files; keep that over the first lines of a scan.
+    if (desc.length > 120 && !(doc.id.startsWith("pursue-") && doc.summary)) {
       doc.summary = desc;
       withDesc++;
     }
 
     if (pdfPages) {
-      const pages = excerptPages(pdfPages, { maxPages: 2 });
+      const court = doc.id.startsWith("gov-USCOURTS-");
+      const pages = excerptPages(pdfPages, court ? { maxPages: 1, clampTo: 700 } : { maxPages: 2 });
       if (pages.length) {
         doc.pages = pages;
         delete doc.excerptOnly; // real page numbers — citable

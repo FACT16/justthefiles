@@ -22,6 +22,9 @@
 // silently looking like a quiet news day.
 
 import { readFile, writeFile } from "node:fs/promises";
+import { normalizeRecord, pursueRelease } from "./normalize.mjs";
+import { catalogRecords, catalogUrl } from "./pursue-catalog.mjs";
+import { ingestReleaseLists } from "./release-lists.mjs";
 
 const OUT = new URL("../lib/generated-documents.json", import.meta.url);
 const REPORT = new URL("../lib/generated-ingest-report.json", import.meta.url);
@@ -41,6 +44,12 @@ const TOPICS = [
   { slug: "watergate", q: "Watergate impeachment Nixon" },
   { slug: "cold-war", q: "Cold War intelligence covert action" },
   { slug: "history", q: "declassified intelligence COINTELPRO Church Committee Pentagon Papers" },
+  { slug: "rfk-mlk", q: "assassination Robert Kennedy Martin Luther King investigation" },
+  { slug: "surveillance", q: "Foreign Intelligence Surveillance Act section 702 surveillance" },
+  { slug: "iran-contra", q: "Iran-Contra affair arms sales Nicaragua" },
+  { slug: "vietnam", q: "Vietnam War Gulf of Tonkin" },
+  { slug: "iraq-afghanistan", q: "Iraq Afghanistan war weapons of mass destruction inspector general reconstruction" },
+  { slug: "covid-19", q: "COVID-19 pandemic origins investigation" },
 ];
 
 // ── helpers ──────────────────────────────────────────────────────────────────
@@ -120,6 +129,8 @@ async function ingestGovInfo(topic, sortField = null) {
     if (!packageId) return null;
     const title = clamp(stripHtml(asText(r.title)) || packageId, 180);
     const coll = r.collectionCode || r.collection || "";
+    // Bill calendars and Privacy Act notices mention everything and are about nothing.
+    if (/^(CCAL|PAI)-/.test(packageId)) return null;
     return {
       id: `gov-${packageId}`,
       title,
@@ -127,7 +138,7 @@ async function ingestGovInfo(topic, sortField = null) {
       collection: topic.slug,
       topics: [topic.slug],
       docDate: isoDate(r.dateIssued),
-      releaseDate: isoDate(r.dateIssued) ?? isoDate(r.lastModified) ?? "1970-01-01",
+      releaseDate: isoDate(r.dateIssued) ?? isoDate(r.lastModified) ?? "",
       originalUrl: `https://www.govinfo.gov/app/details/${packageId}`,
       sourceName: "GovInfo (U.S. GPO)",
       language: "English",
@@ -158,7 +169,7 @@ const LATEST_COLLECTIONS = [
 
 // Failures are per collection: one throttled feed reports itself and the rest
 // still land. (A single 429 used to zero the whole new-drops channel.)
-async function ingestLatest(daysBack = 60, perCollection = 40) {
+async function ingestLatest(daysBack = 60, perCollection = 100) {
   const since = new Date(Date.now() - daysBack * 86400000).toISOString().replace(/\.\d+Z$/, "Z");
   const out = [];
   const failures = [];
@@ -192,7 +203,10 @@ function collectLatest(out, json, code, kind) {
   for (const p of json?.packages ?? []) {
     if (!p?.packageId) continue;
     const title = clamp(stripHtml(asText(p.title)) || p.packageId, 180);
-    const released = isoDate(p.lastModified) ?? isoDate(p.dateIssued) ?? "1970-01-01";
+    // Courts withhold the caption on social security and immigration cases;
+    // a record nobody can identify is not worth cataloging.
+    if (/^Case Name in .* Unavailable$/i.test(title)) continue;
+    const released = isoDate(p.lastModified) ?? isoDate(p.dateIssued) ?? "";
     out.push({
       id: `gov-${p.packageId}`,
       title,
@@ -247,7 +261,7 @@ function mapFederalRegister(json) {
       collection: "executive-orders",
       topics: ["executive-orders"],
       docDate: isoDate(r.publication_date),
-      releaseDate: isoDate(r.publication_date) ?? "1970-01-01",
+      releaseDate: isoDate(r.publication_date) ?? "",
       classificationEra: "Presidential document",
       originalUrl: r.html_url,
       sourceName: "Federal Register",
@@ -280,7 +294,7 @@ async function ingestNara(topic) {
       collection: topic.slug,
       topics: [topic.slug],
       docDate: isoDate(asText(rec.productionDates || rec.coverageStartDate)),
-      releaseDate: isoDate(asText(rec.productionDates)) ?? "1970-01-01",
+      releaseDate: isoDate(asText(rec.productionDates)) ?? "",
       originalUrl: `https://catalog.archives.gov/id/${naId}`,
       sourceName: "National Archives Catalog",
       language: "English",
@@ -318,7 +332,7 @@ async function ingestNaraUap(limit = 60) {
       collection: "uap",
       topics: ["uap"],
       docDate: isoDate(asText(rec.productionDates || rec.coverageStartDate)),
-      releaseDate: isoDate(asText(rec.productionDates)) ?? "1970-01-01",
+      releaseDate: isoDate(asText(rec.productionDates)) ?? "",
       originalUrl: `https://catalog.archives.gov/id/${naId}`,
       sourceName: "National Archives (UAP Records Collection, RG 615)",
       language: "English",
@@ -339,15 +353,6 @@ async function ingestNaraUap(limit = 60) {
 // plain hrefs and JSON-escaped paths inside script payloads, so a client-side
 // re-render of the listing doesn't blind us).
 const PURSUE_URLS = ["https://www.war.gov/ufo/", "https://www.war.gov/UFO/"];
-// Release dates of known tranches (from the DoW press releases). Files in a
-// tranche we don't know yet get the date they were first seen, preserved across
-// runs so re-ingesting never rewrites history.
-const PURSUE_TRANCHE_DATES = {
-  1: "2026-05-08",
-  2: "2026-05-22",
-  3: "2026-06-12",
-  4: "2026-07-10",
-};
 const PURSUE_KINDS = [
   [/\.pdf$/i, "document"],
   [/\.(mp4|mov|avi|wmv|webm|m4v|mpe?g)$/i, "video"],
@@ -414,16 +419,17 @@ function pursueRecord(path, previousById, today) {
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-+|-+$/g, "")}`;
   const title = clamp(pursueTitle(path), 180);
-  const tranche = Number(/release[_\-]?(\d+)/i.exec(path)?.[1]) || null;
+  const tranche = pursueRelease(path);
   const kind = PURSUE_KINDS.find(([re]) => re.test(path))?.[1] ?? "file";
-  const releaseDate =
-    (tranche && PURSUE_TRANCHE_DATES[tranche]) || previousById.get(id)?.releaseDate || today;
+  // normalize.mjs corrects this to the announced date for known releases; a new
+  // one keeps the day it was first seen.
+  const releaseDate = previousById.get(id)?.releaseDate || today;
   return {
     id,
     title,
     agency: inferAgency(title) === "OTHER" ? "DOD" : inferAgency(title),
     collection: "uap",
-    topics: ["uap", "latest"],
+    topics: ["uap"],
     docDate: previousById.get(id)?.docDate ?? null,
     releaseDate,
     classificationEra: "Declassified (PURSUE release)",
@@ -481,7 +487,22 @@ async function ingestPursue(previousDocs) {
     throw new Error(html ? "no file links found in page" : lastErr);
   }
   const today = new Date().toISOString().slice(0, 10);
-  return { docs: paths.map((p) => pursueRecord(p, previousById, today)), carried: false };
+  const docs = paths.map((p) => pursueRecord(p, previousById, today));
+
+  // One record per file, from the portal's own catalog.
+  let catalogError = "";
+  try {
+    const url = catalogUrl(html);
+    if (!url) throw new Error("not linked from the page");
+    const res = await fetchWithTimeout(url, {}, 45000);
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const files = catalogRecords(await res.text());
+    if (files.length === 0) throw new Error("no rows");
+    docs.push(...files);
+  } catch (err) {
+    catalogError = `file catalog: ${err.message}`;
+  }
+  return { docs, carried: false, catalogError };
 }
 
 // ── orchestrate ──────────────────────────────────────────────────────────────
@@ -607,14 +628,14 @@ async function main() {
 
   // war.gov/UFO (PURSUE) — the live wire for UAP drops.
   try {
-    const { docs, carried, error } = await ingestPursue(previousDocs);
+    const { docs, carried, error, catalogError } = await ingestPursue(previousDocs);
     const added = addAll(docs, "uap");
     if (carried) {
       console.log(`  ${"uap (PURSUE)".padEnd(16)} war.gov/UFO unreachable (${error}) — carried ${added} prior records forward`);
       report.push({ id: "pursue", ok: false, added, detail: `${error}; carried ${added} previously captured records forward` });
     } else {
       console.log(`  ${"uap (PURSUE)".padEnd(16)} war.gov/UFO +${added}`);
-      report.push({ id: "pursue", ok: true, added });
+      report.push({ id: "pursue", ok: !catalogError, added, detail: catalogError || `${docs.length} files and bundles listed` });
     }
   } catch (err) {
     console.log(`  uap (PURSUE)     war.gov/UFO FAIL(${err.message})`);
@@ -633,6 +654,25 @@ async function main() {
     }
   } else {
     report.push({ id: "nara-uap-rg615", ok: true, skipped: true, added: 0, detail: "awaiting NARA API key" });
+  }
+
+  // archives.gov release tables — individual JFK / RFK / MLK files.
+  const today = new Date().toISOString().slice(0, 10);
+  try {
+    const { total, added, failures } = await ingestReleaseLists(
+      (url) => fetchWithTimeout(url, { headers: { Accept: "text/html" } }, 45000),
+      today,
+    );
+    console.log(`  ${"release files".padEnd(16)} archives.gov ${total} listed, ${added} new${failures.length ? `  (failed: ${failures.join(", ")})` : ""}`);
+    report.push({
+      id: "nara-release-lists",
+      ok: failures.length === 0,
+      added,
+      detail: `${total} files listed${failures.length ? `; failed: ${failures.join(", ")}` : ""}`,
+    });
+  } catch (err) {
+    console.log(`  release files    archives.gov FAIL(${err.message})`);
+    report.push({ id: "nara-release-lists", ok: false, added: 0, detail: err.message });
   }
 
   // ── accumulate ─────────────────────────────────────────────────────────────
@@ -656,7 +696,7 @@ async function main() {
   }
 
   // Stable order keeps the committed JSON diff to genuinely new/changed records.
-  const out = [...byId.values()].sort((a, b) => a.id.localeCompare(b.id));
+  const out = [...byId.values()].map((d) => normalizeRecord(d, today)).sort((a, b) => a.id.localeCompare(b.id));
 
   // Safety floor: the corpus accumulates, so shrinking at all means something is
   // wrong with this run — keep the previous snapshot and fail loudly.

@@ -61,13 +61,20 @@ of the document itself, not a third-party aggregator or user-upload host:
   (`scripts/images.mjs`); images are hotlinked from LOC and every caption links to the
   original catalog record.
 
-**Coverage is auditable.** `lib/sources.ts` is the registry of every release channel we
-watch (or plan to); each ingest run writes a per-source health report to
-`lib/generated-ingest-report.json`, and the **/sources** page renders both — which
-channels are monitored, how, and whether the last check succeeded — so a silently
-broken source never looks like a quiet news day. Page-watch sources (PURSUE) carry
-previously captured records forward when the portal is unreachable, and the run report
-flags the failure.
+- **archives.gov release tables** — the individual JFK, RFK, and MLK files NARA has
+  released, one entry per file (`scripts/release-lists.mjs`). Titles, senders, and dates
+  for the 2017–2023 JFK releases come from NARA's own spreadsheets
+  (`scripts/import-jfk-metadata.py`, run once). Keyless.
+
+Each run records per-source results in `lib/generated-ingest-report.json` and prints them
+in the workflow's run summary. Every record keeps the date it was first seen (`addedAt`),
+which drives the **/new** page and the RSS feed.
+
+**Search** runs in the browser over a compact index that `app/data/*` emits at build time:
+records first, then the release files, then extracted text. Client components must not
+import `lib/api` or `lib/data`, which hold the full corpus. Document pages are linked with
+`components/doc-link`, so `scripts/prune-export.mjs` can drop their navigation payloads;
+GitHub Pages caps a published site at 1 GB.
 
 Every record carries real metadata, the people/organizations it names (powers
 co-occurrence search), and a working link to the original. Body text is

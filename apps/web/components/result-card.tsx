@@ -1,57 +1,62 @@
-import Link from "next/link";
-import type { SearchHit } from "@/lib/types";
+import type { ListItem } from "@/lib/types";
 import { formatDate } from "@/lib/format";
-import { displayTitle, docTypeLabel } from "@/lib/doc-meta";
-import { AgencyBadge, agencyName } from "./agency-badge";
+import { displayTitle } from "@/lib/doc-meta";
+import { AgencyBadge } from "./agency-badge";
+import { DocLink } from "./doc-link";
 
-export function ResultCard({ hit }: { hit: SearchHit }) {
-  const d = hit.document;
+/** GovInfo and catalog dates say when a document is from; release files and drops, when it came out. */
+function dateLabel(i: ListItem): string {
+  if (!i.hasPage) {
+    return [i.docDate && `Dated ${formatDate(i.docDate)}`, i.releaseDate && `Released ${formatDate(i.releaseDate)}`]
+      .filter(Boolean)
+      .join(" · ");
+  }
+  const date = i.releaseDate || i.docDate;
+  if (!date) return "Undated";
+  return `${/^(gov|nara)-/.test(i.id) ? "Dated" : "Released"} ${formatDate(date)}`;
+}
+
+export function ResultCard({ item: i, snippetHtml }: { item: ListItem; snippetHtml?: string }) {
   return (
     <article className="border-b border-line-soft py-4">
       <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-muted">
-        <AgencyBadge code={d.agency} />
-        <span>{agencyName(d.agency)}</span>
+        <AgencyBadge code={i.agency} />
+        <span className="text-ink-soft">{i.kind}</span>
         <span aria-hidden>·</span>
-        <span className="text-ink-soft">{docTypeLabel(d)}</span>
+        <span>{dateLabel(i)}</span>
         <span aria-hidden>·</span>
-        <span>Released {formatDate(d.releaseDate)}</span>
-        <span aria-hidden>·</span>
-        <span>{d.sourceName}</span>
+        <span>{i.source}</span>
       </div>
 
-      <h3 className="mt-1.5 text-[1.0625rem] leading-snug">
-        <Link href={`/documents/${d.id}`} className="font-medium text-link">
-          {displayTitle(d.title)}
-        </Link>
+      <h3 className="mt-1.5 text-[1.0625rem] leading-snug [overflow-wrap:anywhere]">
+        {i.hasPage ? (
+          <DocLink id={i.id} className="font-medium text-link">
+            {displayTitle(i.title)}
+          </DocLink>
+        ) : (
+          <a href={i.url} target="_blank" rel="noopener noreferrer" className="font-medium text-link">
+            {i.title}
+          </a>
+        )}
       </h3>
 
-      {hit.snippetHtml ? (
+      {i.detail ? <p className="mt-1 text-sm text-ink-soft">{i.detail}</p> : null}
+      {snippetHtml ? (
         <p
           className="mt-1.5 text-sm leading-relaxed text-ink-soft"
           // Snippet text is HTML-escaped in buildSnippet(); only <mark> is injected.
-          dangerouslySetInnerHTML={{ __html: hit.snippetHtml }}
+          dangerouslySetInnerHTML={{ __html: snippetHtml }}
         />
       ) : null}
 
       <div className="mt-2 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs">
-        {/* A page number is shown only when it is a real page in the source
-            document — never for excerpts whose page boundaries are unknown. */}
-        {d.pages.length > 0 && !d.excerptOnly ? (
-          <Link href={`/documents/${d.id}#page-${hit.page}`} className="text-muted hover:text-ink">
-            Page {hit.page}
-          </Link>
-        ) : (
-          <Link href={`/documents/${d.id}`} className="text-muted hover:text-ink">
+        {i.hasPage ? (
+          <DocLink id={i.id} className="text-muted hover:text-ink">
             Record details
-          </Link>
-        )}
-        <a
-          href={d.originalUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="text-link"
-        >
-          View original ↗
+          </DocLink>
+        ) : null}
+        <a href={i.url} target="_blank" rel="noopener noreferrer" className="text-link">
+          {i.hasPage ? "View original" : "Open the file at archives.gov"} ↗
         </a>
       </div>
     </article>

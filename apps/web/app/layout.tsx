@@ -25,6 +25,7 @@ export const metadata: Metadata = {
   },
   description:
     "Search declassified and publicly released U.S. government documents in one place. Every result links to the original source.",
+  alternates: { types: { "application/rss+xml": `${SITE_URL}/feed.xml` } },
   openGraph: {
     siteName: "Just the Files",
     type: "website",

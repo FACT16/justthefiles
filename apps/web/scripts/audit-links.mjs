@@ -2,7 +2,7 @@
 //
 // Verifies that every document's originalUrl (and a sample of image record URLs)
 // actually resolves at the source. Runs in the scheduled workflow after ingest, so a
-// source that moves or dies is caught within a day. Report-only unless failures are
+// source that moves or dies is caught within about a week. Report-only unless failures are
 // widespread (>20%), in which case it exits non-zero so the workflow flags it.
 //
 //   node scripts/audit-links.mjs
@@ -69,10 +69,13 @@ async function main() {
     images = JSON.parse(await readFile(IMAGES, "utf8"));
   } catch { /* gallery may not exist yet */ }
 
-  // Every document link + a spread-out sample of image records (galleries are
-  // hotlinked, so a bad record link is cosmetic, not corpus-breaking).
+  // Records added in the last two days, plus one 28th of the archive per run —
+  // at four runs a day every link is re-checked about once a week — and a sample
+  // of image records.
+  const slot = Math.floor(Date.now() / (6 * 3600000)) % 28;
+  const recent = new Date(Date.now() - 2 * 86400000).toISOString().slice(0, 10);
   const targets = [
-    ...docs.map((d) => ({ kind: "doc", id: d.id, url: d.originalUrl })),
+    ...docs.filter((d, i) => i % 28 === slot || (d.addedAt || "") >= recent).map((d) => ({ kind: "doc", id: d.id, url: d.originalUrl })),
     ...images.filter((_, i) => i % 10 === 0).map((im) => ({ kind: "img", id: im.id, url: im.recordUrl })),
   ];
 

@@ -7,7 +7,7 @@
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useMemo } from "react";
-import { imageTopicsSync, listImagesSync } from "@/lib/api";
+import { imageTopicsSync, listImagesSync } from "@/lib/images";
 
 export function ImagesClient() {
   const sp = useSearchParams();

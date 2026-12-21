@@ -9,9 +9,6 @@
 // source link only.
 
 import type {
-  Agency,
-  AgencyCode,
-  Collection,
   DocumentPage,
   Entity,
   GovDocument,
@@ -19,24 +16,6 @@ import type {
 } from "./types";
 import generatedRaw from "./generated-documents.json";
 import curatedTextRaw from "./generated-curated-text.json";
-
-export const AGENCIES: Record<AgencyCode, Agency> = {
-  CIA: { code: "CIA", name: "Central Intelligence Agency", short: "CIA" },
-  FBI: { code: "FBI", name: "Federal Bureau of Investigation", short: "FBI" },
-  NSA: { code: "NSA", name: "National Security Agency", short: "NSA" },
-  DOD: { code: "DOD", name: "U.S. Department of Defense", short: "DoD" },
-  DOJ: { code: "DOJ", name: "U.S. Department of Justice", short: "DOJ" },
-  ODNI: { code: "ODNI", name: "Office of the Director of National Intelligence", short: "ODNI" },
-  AARO: { code: "AARO", name: "All-domain Anomaly Resolution Office", short: "AARO" },
-  NARA: { code: "NARA", name: "National Archives and Records Administration", short: "NARA" },
-  STATE: { code: "STATE", name: "U.S. Department of State", short: "State Dept." },
-  USAF: { code: "USAF", name: "United States Air Force", short: "USAF" },
-  SENATE: { code: "SENATE", name: "United States Senate", short: "U.S. Senate" },
-  COMMISSION: { code: "COMMISSION", name: "Independent Federal Commission", short: "Commission" },
-  COURT: { code: "COURT", name: "U.S. Federal Courts", short: "U.S. Courts" },
-  WH: { code: "WH", name: "The White House", short: "WH" },
-  OTHER: { code: "OTHER", name: "U.S. Government", short: "GOV" },
-};
 
 const CURATED_DOCUMENTS: GovDocument[] = [
   // ── Epstein ────────────────────────────────────────────────────────────────
@@ -153,7 +132,7 @@ const CURATED_DOCUMENTS: GovDocument[] = [
     sourceName: "U.S. Department of War (war.gov/UFO)",
     language: "English",
     summary:
-      "The Department of War's UAP disclosure portal, launched May 8, 2026 at the President's direction. A multiagency effort — Pentagon, CIA, FBI, NASA, State, and Energy Department — releases declassified UAP documents, videos, audio, and images in tranches every few weeks. Four tranches were published through July 10, 2026, beginning with 162 files.",
+      "The Department of War's UAP disclosure portal, launched May 8, 2026 at the President's direction. A multiagency effort — Pentagon, CIA, FBI, NASA, State, and Energy Department — releases declassified UAP documents, videos, audio, and images in tranches every few weeks. The first tranche contained 162 files.",
     pages: [],
     entities: ["U.S. Department of Defense", "Central Intelligence Agency", "Federal Bureau of Investigation"],
     tags: ["UAP", "PURSUE", "declassification", "rolling release"],
@@ -413,165 +392,6 @@ export const DOCUMENTS: GovDocument[] = [
   ...GENERATED_DOCUMENTS.filter((d) => d && d.id && !curatedIds.has(d.id)),
 ];
 
-export const COLLECTIONS: Collection[] = [
-  {
-    slug: "latest",
-    title: "Latest Releases",
-    blurb:
-      "Documents recently published by official U.S. government channels — committee reports, hearings, public laws, and declassification releases, as they are added to the record.",
-    provenance:
-      "Published by the U.S. Government Publishing Office (govinfo.gov) and the Department of War (war.gov/UFO). Updated automatically on a schedule.",
-    overview: [
-      "This feed lists documents as the monitored release channels publish them: additions to the official record by the U.S. Government Publishing Office — committee reports, hearing transcripts, and newly enacted public laws — and files posted to the Department of War's PURSUE portal (war.gov/UFO).",
-      "Every entry links to the official record at its source.",
-    ],
-    documentIds: [],
-  },
-  {
-    slug: "epstein",
-    title: "Epstein Case Records",
-    blurb:
-      "Records from the federal proceedings and releases concerning Jeffrey Epstein: court filings unsealed in Giuffre v. Maxwell, FBI records released under FOIA, and congressional publications that reference the case.",
-    provenance:
-      "Released by the U.S. District Court for the Southern District of New York (by court order, 2024), the FBI's FOIA reading room (2025), and the U.S. Government Publishing Office.",
-    overview: [
-      "The public record on Jeffrey Epstein comes from two main streams: civil litigation in federal court, and records released by the Department of Justice. The largest court tranche was unsealed in the Southern District of New York in the case Giuffre v. Maxwell beginning in January 2024.",
-      "These materials are primary sources — depositions, exhibits, evidence logs, and court orders. Many entries are redacted to protect victims and uncharged third parties. Where a name appears, it does not by itself indicate wrongdoing.",
-    ],
-    documentIds: ["epstein-giuffre-maxwell-unsealed", "epstein-doj-phase-1"],
-  },
-  {
-    slug: "uap",
-    title: "UAP Records",
-    blurb:
-      "Official U.S. government records on unidentified anomalous phenomena: the National Archives' UAP Records Collection (RG 615), files released on war.gov/UFO, ODNI reports to Congress, and AARO's historical review.",
-    provenance:
-      "Released by the Department of War (PURSUE, war.gov/UFO), the National Archives (Record Group 615, under §§1841–1843 of the 2024 NDAA), ODNI, and AARO.",
-    overview: [
-      "Since 2021, the U.S. government has published an official record on unidentified anomalous phenomena. The Office of the Director of National Intelligence issued a preliminary assessment in June 2021 and annual reports thereafter. In 2024, the All-domain Anomaly Resolution Office published the first volume of a historical review covering 1945 to 2023, which found no empirical evidence of extraterrestrial technology.",
-      "Two standing release channels now operate. Under the 2024 NDAA, federal agencies transfer their UAP records to the National Archives' UAP Records Collection (Record Group 615), released on a rolling basis since April 2025. And since May 8, 2026, the Department of War's PURSUE portal (war.gov/UFO) has published tranches of declassified documents, videos, audio, and images. Both channels are ingested automatically, so new files appear here as they are released.",
-    ],
-    documentIds: [
-      "uap-pursue-program",
-      "uap-nara-rg615",
-      "uap-odni-prelim-2021",
-      "uap-odni-annual-2022",
-      "aaro-historical-record-v1",
-      "roswell-case-closed",
-    ],
-  },
-  {
-    slug: "jfk",
-    title: "JFK Assassination Records Collection",
-    blurb:
-      "The President John F. Kennedy Assassination Records Collection at the National Archives, including the 2025 release of previously withheld CIA and FBI files.",
-    provenance:
-      "Maintained and released by the National Archives under the President John F. Kennedy Assassination Records Collection Act of 1992. Latest major release: March 2025.",
-    overview: [
-      "The JFK Assassination Records Collection is maintained by the National Archives under the JFK Records Act. A release in 2025 made public tens of thousands of pages previously withheld or redacted.",
-      "The collection draws from the CIA, FBI, and State Department, and includes cables concerning Lee Harvey Oswald's reported activity in Mexico City in the weeks before the assassination.",
-    ],
-    documentIds: ["jfk-2025-release"],
-  },
-  {
-    slug: "mkultra",
-    title: "MKUltra Records",
-    blurb:
-      "Records of the CIA's MKUltra program: the 1977 Senate hearing record and the surviving subproject files released through the CIA's FOIA reading room.",
-    provenance:
-      "Released through the CIA FOIA Electronic Reading Room and the published record of the U.S. Senate. Surviving files date from 1953–1973.",
-    overview: [
-      "MKUltra was a CIA program researching behavioral modification, including chemical and biological materials. Most records were destroyed in 1973, but financial files discovered later allowed a partial reconstruction, examined in a 1977 Senate hearing.",
-      "The surviving subproject files, released through the CIA's FOIA reading room, are largely administrative and accounting records and are heavily redacted.",
-    ],
-    documentIds: ["mkultra-senate-1977", "mkultra-subprojects-foia", "church-committee-report"],
-  },
-  {
-    slug: "sept-11",
-    title: "September 11 Records",
-    blurb:
-      "The 9/11 Commission's final report and related congressional records, including the section of the Joint Inquiry declassified in 2016.",
-    provenance:
-      "Published by the National Commission on Terrorist Attacks Upon the United States (2004) and the U.S. Government Publishing Office. Joint Inquiry section declassified 2016.",
-    overview: [
-      "The bipartisan 9/11 Commission published its final report in July 2004. A 28-page section of the earlier congressional Joint Inquiry, concerning possible foreign support for some hijackers, remained classified until 2016.",
-      "Both are primary sources available in full. The Commission described its central finding as a 'failure of imagination' across the national security establishment.",
-    ],
-    documentIds: ["sept11-commission-report"],
-  },
-  {
-    slug: "executive-orders",
-    title: "Executive Orders & Presidential Documents",
-    blurb:
-      "Executive orders, proclamations, and presidential memoranda as published in the Federal Register, the official daily journal of the U.S. government.",
-    provenance:
-      "Published in the Federal Register by the Office of the Federal Register (NARA). Updated as new documents are published.",
-    overview: [
-      "Executive orders, proclamations, and memoranda are the President's direct instructions to the federal government. Each is published in the Federal Register — the official daily journal of the U.S. government — as it takes effect.",
-      "This collection lists presidential documents as they are published, each linked to its Federal Register record.",
-    ],
-    documentIds: [],
-  },
-  {
-    slug: "fbi-files",
-    title: "FBI Records",
-    blurb:
-      "Federal Bureau of Investigation records released under FOIA and through the National Archives — investigative files, surveillance records, and closed-case documents.",
-    provenance:
-      "Released by the FBI through its FOIA reading room (The Vault) and the National Archives.",
-    overview: [
-      "The FBI has released large volumes of records through its FOIA program and the National Archives, covering historical investigations, domestic intelligence programs, and closed cases.",
-      "These files range from field-office memoranda to surveillance summaries, and many are heavily redacted. Each links to the original release.",
-    ],
-    documentIds: [],
-  },
-  {
-    slug: "watergate",
-    title: "Watergate Records",
-    blurb:
-      "Records from the Watergate investigations — court proceedings, congressional inquiries, and archival releases.",
-    provenance:
-      "Released by the National Archives, the federal courts, and Congress. Investigation records span 1972–1975.",
-    overview: [
-      "The Watergate investigations produced an extensive documentary record: grand-jury materials, White House tape recordings and transcripts, and congressional investigation files.",
-      "This collection gathers released Watergate-era records, each linked to its archival source.",
-    ],
-    documentIds: [],
-  },
-  {
-    slug: "cold-war",
-    title: "Cold War Records",
-    blurb:
-      "Declassified records of Cold War-era intelligence and foreign policy — agency histories, State Department volumes, and archival releases.",
-    provenance:
-      "Released by the CIA, the State Department's Office of the Historian (Foreign Relations of the United States), and the National Archives. Records span roughly 1945–1991.",
-    overview: [
-      "Decades of declassification have opened much of the Cold War record: intelligence assessments, covert action records, and the policy deliberations behind them.",
-      "This collection draws together those released records — CIA histories, State Department volumes, and archival releases — each linked to its source.",
-    ],
-    documentIds: [],
-  },
-  {
-    slug: "history",
-    title: "Historical Releases",
-    blurb:
-      "Declassified historical collections — the Pentagon Papers, the CIA's 'Family Jewels,' the Church Committee report, FRUS: Iran 1951–1954, and the FBI's 2025 release of its files on Dr. Martin Luther King Jr.",
-    provenance:
-      "Released by the National Archives, the CIA FOIA reading room, the U.S. Senate, the State Department's Office of the Historian, and the FBI.",
-    overview: [
-      "This collection gathers declassified records that are frequently cited in the historical literature: the Defense Department's Vietnam study (the Pentagon Papers), the CIA's 1973 'Family Jewels' compilation, and the Church Committee's 1976 report on intelligence activities.",
-      "It also includes the State Department's Foreign Relations of the United States volume documenting the 1953 coup in Iran, and the FBI surveillance files on Dr. Martin Luther King Jr. released through the National Archives in 2025.",
-    ],
-    documentIds: [
-      "pentagon-papers",
-      "cia-family-jewels",
-      "church-committee-report",
-      "frus-iran-1953",
-      "cointelpro-mlk-2025",
-    ],
-  },
-];
-
 export const TIMELINES: Record<string, TimelineEvent[]> = {
   uap: [
     { date: "1995-07-28", title: "GAO reports on its search for records on the 1947 Roswell crash", documentId: "roswell-case-closed", page: 1 },
@@ -583,6 +403,11 @@ export const TIMELINES: Record<string, TimelineEvent[]> = {
     { date: "2026-05-22", title: "PURSUE second release published on war.gov/UFO", documentId: "uap-pursue-program", page: 1 },
     { date: "2026-06-12", title: "PURSUE third release: 72 files from the CIA, FBI, NASA, and the Pentagon", documentId: "uap-pursue-program", page: 1 },
     { date: "2026-07-10", title: "PURSUE fourth release: 40 files, including a DOE report on a 2015 incursion over the Pantex nuclear facility", documentId: "uap-pursue-program", page: 1 },
+    { date: "2026-08-07", title: "PURSUE fifth release published on war.gov/UFO", documentId: "uap-pursue-program", page: 1 },
+    { date: "2026-09-18", title: "PURSUE sixth release: 71 files", documentId: "uap-pursue-program", page: 1 },
+    { date: "2026-10-23", title: "PURSUE seventh release published on war.gov/UFO", documentId: "uap-pursue-program", page: 1 },
+    { date: "2026-11-20", title: "PURSUE eighth release published on war.gov/UFO", documentId: "uap-pursue-program", page: 1 },
+    { date: "2026-12-11", title: "PURSUE ninth release published on war.gov/UFO", documentId: "uap-pursue-program", page: 1 },
   ],
   jfk: [
     { date: "2025-03-18", title: "2025 release opens previously withheld JFK files in full", documentId: "jfk-2025-release", page: 1 },

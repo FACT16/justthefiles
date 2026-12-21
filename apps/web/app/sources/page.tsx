@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { DOCUMENTS } from "@/lib/data";
+import { RELEASE_FILES } from "@/lib/release-files";
 import { formatYear } from "@/lib/format";
 
 export const metadata: Metadata = {
@@ -16,12 +17,14 @@ interface SourceRow {
 }
 
 // The archive describes itself by what it actually holds: group the corpus by
-// publisher, with a record count and the release-date range for each.
+// publisher, with a record count and the date range for each.
 function coverage(): SourceRow[] {
   const by = new Map<string, { count: number; min: string; max: string }>();
-  for (const d of DOCUMENTS) {
-    const name = d.sourceName || "U.S. government";
-    const date = d.releaseDate || d.docDate || "";
+  const holdings = [
+    ...DOCUMENTS.map((d) => ({ name: d.sourceName, date: d.releaseDate || d.docDate || "" })),
+    ...RELEASE_FILES.map((f) => ({ name: "National Archives (JFK, RFK, and MLK release files)", date: f.releaseDate })),
+  ];
+  for (const { name, date } of holdings) {
     const row = by.get(name) ?? { count: 0, min: date, max: date };
     row.count += 1;
     if (date && (!row.min || date < row.min)) row.min = date;
@@ -51,7 +54,7 @@ export default function SourcesPage() {
             <tr className="border-b border-line text-left text-xs uppercase tracking-wide text-faint">
               <th className="py-2 pr-4 font-medium">Publisher</th>
               <th className="py-2 pr-4 font-medium text-right tabular-nums">Records</th>
-              <th className="py-2 font-medium">Release dates</th>
+              <th className="py-2 font-medium">Dates</th>
             </tr>
           </thead>
           <tbody>

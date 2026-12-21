@@ -50,8 +50,10 @@ export interface GovDocument {
   docDate: string | null;
   /** Human label when the exact creation date is unknown, e.g. "c. October 1963". */
   docDateLabel?: string;
-  /** ISO date the document was released to the public. */
+  /** ISO date the document was released to the public, or "" when unknown. */
   releaseDate: string;
+  /** ISO date this archive first held the record. Set by the ingest pipeline. */
+  addedAt?: string;
   /** e.g. "Formerly Top Secret", "Confidential", "Unclassified". Optional for ingested records. */
   classificationEra?: string;
   /** Link to the authoritative government source for this document. */
@@ -82,6 +84,8 @@ export interface GovDocument {
   excerptOnly?: boolean;
   /** Provenance note about the body text, shown beside excerpts in the viewer. */
   sourceNote?: string;
+  /** The source's own catalog facts in one line, e.g. release, agency, location. */
+  detail?: string;
   /** Pipeline marker: date of the last failed text-extraction attempt (not rendered). */
   textAttemptedAt?: string;
 }
@@ -130,38 +134,23 @@ export interface GalleryImage {
   topics: string[];
 }
 
-export interface SearchHit {
-  document: GovDocument;
-  score: number;
-  /** Snippet with matched terms wrapped in <mark>. Pre-escaped, safe to render. */
-  snippetHtml: string;
-  /** Page the snippet was drawn from — the citation target. */
+/** One row in any list of results — a catalogued record or a single released file. */
+export interface ListItem {
+  id: string;
+  title: string;
+  agency: AgencyCode;
+  /** Plain-English record type, e.g. "Committee report". */
+  kind: string;
+  source: string;
+  topics: string[];
+  docDate: string;
+  releaseDate: string;
+  addedAt: string;
+  url: string;
+  /** Real page number of the first excerpt, or 0 when there is none to cite. */
   page: number;
-  matchedTerms: string[];
-}
-
-export interface SearchFilters {
-  agencies?: AgencyCode[];
-  collections?: string[];
-  yearFrom?: number;
-  yearTo?: number;
-}
-
-export interface FacetCount {
-  value: string;
-  label: string;
-  count: number;
-}
-
-export interface SearchResponse {
-  query: string;
-  hits: SearchHit[];
-  total: number;
-  /** Facet counts computed over the unfiltered result set (for the sidebar). */
-  facets: {
-    agencies: FacetCount[];
-    collections: FacetCount[];
-  };
-  /** Measured query time, surfaced as "N results in M ms". */
-  tookMs: number;
+  /** False for release files, which link straight to the PDF at the source. */
+  hasPage: boolean;
+  /** Catalog line: record number, sender, recipient, release, location. */
+  detail?: string;
 }

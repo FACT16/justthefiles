@@ -1,32 +1,25 @@
 import Link from "next/link";
 import { SearchBar } from "@/components/search-bar";
 import { ResultCard } from "@/components/result-card";
-import { buildSnippet } from "@/lib/search";
-import { getRecentReleases, getStats, listCollections } from "@/lib/api";
-import type { SearchHit } from "@/lib/types";
+import { ReleaseList } from "@/components/release-list";
+import { getRecentlyAdded, getReleaseEvents, getStats, listCollections, toListItem } from "@/lib/api";
+import { formatDate } from "@/lib/format";
 
 const EXAMPLE_QUERIES = [
+  "Oswald Mexico City",
   "executive order",
-  "intelligence oversight",
   "Warren Commission",
-  "committee report",
   "UAP",
+  "surveillance",
 ];
 
 export default async function HomePage() {
-  const [stats, collections, recent] = await Promise.all([
+  const [stats, collections, recent, releases] = await Promise.all([
     getStats(),
     listCollections(),
-    getRecentReleases(5),
+    getRecentlyAdded(6),
+    getReleaseEvents(),
   ]);
-
-  const recentHits: SearchHit[] = recent.map((d) => ({
-    document: d,
-    score: 0,
-    page: d.pages[0]?.pageNumber ?? 1,
-    matchedTerms: [],
-    snippetHtml: buildSnippet(d.summary, []),
-  }));
 
   return (
     <div className="mx-auto max-w-6xl px-4">
@@ -56,9 +49,10 @@ export default async function HomePage() {
           ))}
         </div>
 
-        <p className="mt-5 text-xs text-faint">
-          {stats.documentCount.toLocaleString()} documents · {stats.agencyCount} agencies
-          · {stats.collectionCount} collections · every record linked to its source
+        <p className="mt-5 text-xs text-muted">
+          {stats.documentCount.toLocaleString()} records and {stats.fileCount.toLocaleString()}{" "}
+          individual released files · {stats.addedThisWeek.toLocaleString()} added in the past week ·
+          last addition {formatDate(stats.lastAdded)}
         </p>
       </section>
 
@@ -76,7 +70,7 @@ export default async function HomePage() {
             <dt className="font-medium text-ink">Original sources</dt>
             <dd className="mt-0.5 text-muted">
               Every record links to its government publisher, and the links are
-              re-verified on every scheduled run.
+              re-checked about once a week.
             </dd>
           </div>
           <div>
@@ -87,6 +81,26 @@ export default async function HomePage() {
             </dd>
           </div>
         </dl>
+      </section>
+
+      <section className="grid grid-cols-1 gap-10 border-b border-line-soft py-8 lg:grid-cols-[minmax(0,1fr)_20rem]">
+        <div>
+          <div className="flex items-baseline justify-between border-b border-line pb-1">
+            <h2 className="text-sm font-semibold text-ink">Recently added</h2>
+            <Link href="/new" className="text-sm">
+              Everything new →
+            </Link>
+          </div>
+          {recent.map((d) => (
+            <ResultCard key={d.id} item={toListItem(d)} />
+          ))}
+        </div>
+        <div>
+          <h2 className="border-b border-line pb-1 text-sm font-semibold text-ink">
+            Declassification releases
+          </h2>
+          <ReleaseList releases={releases.slice(0, 7)} />
+        </div>
       </section>
 
       <section className="py-8">
@@ -114,16 +128,6 @@ export default async function HomePage() {
         </div>
       </section>
 
-      <section className="border-t border-line-soft py-8">
-        <h2 className="text-sm font-semibold uppercase tracking-wide text-faint">
-          Recently released
-        </h2>
-        <div className="mt-2 border-t border-line-soft">
-          {recentHits.map((hit) => (
-            <ResultCard key={hit.document.id} hit={hit} />
-          ))}
-        </div>
-      </section>
     </div>
   );
 }

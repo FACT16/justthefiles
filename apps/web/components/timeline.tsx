@@ -1,6 +1,6 @@
-import Link from "next/link";
 import type { TimelineEvent } from "@/lib/types";
 import { formatDate } from "@/lib/format";
+import { DocLink } from "./doc-link";
 
 interface TimelineProps {
   events: TimelineEvent[];
@@ -14,7 +14,6 @@ export function Timeline({ events, docTitleById }: TimelineProps) {
   return (
     <ol className="space-y-4">
       {events.map((e, i) => {
-        const href = `/documents/${e.documentId}${e.page ? `#page-${e.page}` : ""}`;
         const sourceTitle = docTitleById?.[e.documentId];
         return (
           <li key={`${e.documentId}-${i}`} className="grid grid-cols-[6.5rem_1fr] gap-3">
@@ -23,9 +22,9 @@ export function Timeline({ events, docTitleById }: TimelineProps) {
             </div>
             <div className="border-l border-line pl-3">
               <div className="text-sm text-ink">{e.title}</div>
-              <Link href={href} className="text-xs text-muted hover:text-ink">
+              <DocLink id={e.documentId} className="text-xs text-muted hover:text-ink">
                 {sourceTitle ? `Source: ${sourceTitle}` : "View source"} ▸
-              </Link>
+              </DocLink>
             </div>
           </li>
         );

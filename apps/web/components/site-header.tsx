@@ -22,10 +22,13 @@ export function SiteHeader() {
           </div>
 
           <nav className="ml-auto flex items-center gap-4 text-sm text-muted">
+            <Link href="/new" className="whitespace-nowrap text-muted hover:text-ink hover:no-underline">
+              What’s new
+            </Link>
             <Link href="/topics" className="text-muted hover:text-ink hover:no-underline">
               Topics
             </Link>
-            <Link href="/images" className="text-muted hover:text-ink hover:no-underline">
+            <Link href="/images" className="hidden text-muted hover:text-ink hover:no-underline sm:inline">
               Images
             </Link>
             <Link href="/sources" className="hidden text-muted hover:text-ink hover:no-underline sm:inline">
