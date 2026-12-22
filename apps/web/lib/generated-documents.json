@@ -12476,6 +12476,37 @@
     "addedAt": "2026-12-11"
   },
   {
+    "id": "gov-BILLS-119hr2290eah",
+    "title": "An Act to provide that the memorial to commemorate the sacrifice and service of the women who worked on the home front to support the efforts of the United States military during…",
+    "agency": "OTHER",
+    "collection": "surveillance",
+    "topics": [
+      "surveillance",
+      "covid-19"
+    ],
+    "docDate": "2026-12-14",
+    "releaseDate": "2026-12-14",
+    "originalUrl": "https://www.govinfo.gov/app/details/BILLS-119hr2290eah",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "Resolved, That the House agree to the amendment of the Senate numbered 2 to the bill (H.R. Notwithstanding section 8908(c) of title 40, United States Code, the commemorative work to commemorate the commitment and service of the women who worked on the home front during World War II authorized by section 702 of division DD of the Consolidated Appropriations Act, 2023 (40 U.S.C. 8903 note; Public Law 117-328), may be located within-- (1) Area I, as depicted…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "Resolved, That the House agree to the amendment of the Senate numbered 2 to the bill (H.R. 2290) entitled ``An Act to provide that the memorial to commemorate the sacrifice and service of the women who worked on the home front to support the efforts of the United States military during World War II may be located on the National Mall, and for other purposes.'', and be it further Resolved, That the House agree to the amendments numbered 1 and 3 of the Senate to the aforementioned bill, with the following HOUSE AMENDMENTS TO SENATE AMENDMENTS: (1) In the matter proposed to be inserted by the Senate amendment numbered (1), strike section 2 and insert the following: SEC. 2. LOCATION OF COMMEMORATIVE WORK. Notwithstanding section 8908(c) of title 40, United States Code, the commemorative work to commemorate the commitment and service of the women who worked on the home front during World War II authorized by section 702 of division DD of the Consolidated Appropriations Act, 2023 (40 U.S.C. 8903 note; Public Law 117-328), may be located within-- (1) Area I, as depicted on the map entitled ``Commemorative Areas Washington, DC and Environs'', numbered 869/86501 B, and dated June 24, 2003; or (2) the Reserve, as defined in section 8902(a)(3) of title 40, United States Code. (2) In the matter proposed to be inserted by the Senate amendment numbered (3), strike subsection (c) and insert the following: (c) Notification.--Not later than 30 days after the date on which the final site and…"
+      }
+    ],
+    "entities": [
+      "Department of Justice"
+    ],
+    "tags": [
+      "BILLS"
+    ],
+    "addedAt": "2026-12-22",
+    "excerptOnly": true,
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-BILLS-119hr7613eas",
     "title": "Rotorcraft Operations Transparency and Oversight Reform Act; ROTOR Act",
     "agency": "OTHER",
@@ -12505,6 +12536,37 @@
     "excerptOnly": true,
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source.",
     "addedAt": "2026-12-11"
+  },
+  {
+    "id": "gov-BILLS-119hr7613enr",
+    "title": "Rotorcraft Operations Transparency and Oversight Reform Act; ROTOR Act",
+    "agency": "OTHER",
+    "collection": "fbi-files",
+    "topics": [
+      "fbi-files"
+    ],
+    "docDate": "2026-12-22",
+    "releaseDate": "2026-12-22",
+    "originalUrl": "https://www.govinfo.gov/app/details/BILLS-119hr7613enr",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, SECTION 1. (a) Short Title.--This Act may be cited as the ``Rotorcraft Operations Transparency and Oversight Reform Act'' or the ``ROTOR Act''. (b) Table of Contents.--The table of contents for this Act is as follows: Sec.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, SECTION 1. SHORT TITLE; TABLE OF CONTENTS. (a) Short Title.--This Act may be cited as the ``Rotorcraft Operations Transparency and Oversight Reform Act'' or the ``ROTOR Act''. (b) Table of Contents.--The table of contents for this Act is as follows: Sec. 1. Short title; table of contents. Sec. 2. Definitions. Sec. 3. Findings; sense of Congress. TITLE I--CIVIL AVIATION MATTERS Subtitle A--Collision Prevention Sec. 101. ADS-B In requirements. Sec. 102. Airborne Collision Avoidance System X action plan. Sec. 103. FAA evaluation of airborne collision avoidance system altitude. Sec. 104. FAA determination of technology performance. Sec. 105. FAA transparency and accountability. Sec. 106. Revision to exception for ADS-B Out transmission. Subtitle B--Safety Culture Sec. 111. Expert compliance review of FAA safety management system. Sec. 112. Safety culture and safety management review. Sec. 113. Prohibition on certain use of ADS-B data. Sec. 114. Close proximity encounters. Sec. 115. Notification of close proximity encounters and analysis of data. Sec. 116. Sense of Congress regarding Helicopter Route 4 near Ronald Reagan Washington National Airport. Sec. 117. Office of FAA-DOD Coordination. Sec. 118. Safety reviews of airspace and helicopter routes. Subtitle C--Air Traffic Organization Improvements Sec. 121. Safety risk assessment tool. Sec. 122. Controller visual…"
+      }
+    ],
+    "entities": [
+      "Federal Bureau of Investigation",
+      "Department of Defense"
+    ],
+    "tags": [
+      "BILLS"
+    ],
+    "addedAt": "2026-12-22",
+    "excerptOnly": true,
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
     "id": "gov-BILLS-119hr8495rh",
@@ -12607,6 +12669,37 @@
     "excerptOnly": true,
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source.",
     "addedAt": "2026-09-24"
+  },
+  {
+    "id": "gov-BILLS-119hr9237enr",
+    "title": "Major Richard Star Take Care of America’s Veterans Act",
+    "agency": "OTHER",
+    "collection": "surveillance",
+    "topics": [
+      "surveillance"
+    ],
+    "docDate": "2026-12-22",
+    "releaseDate": "2026-12-22",
+    "originalUrl": "https://www.govinfo.gov/app/details/BILLS-119hr9237enr",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, SECTION 1. (a) Short Title.--This Act may be cited as the ``Major Richard Star Take Care of America's Veterans Act''. (b) Table of Contents.--The table of contents for this Act is as follows: Sec.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, SECTION 1. SHORT TITLE; TABLE OF CONTENTS. (a) Short Title.--This Act may be cited as the ``Major Richard Star Take Care of America's Veterans Act''. (b) Table of Contents.--The table of contents for this Act is as follows: Sec. 1. Short title; table of contents. TITLE I--COMPENSATION Sec. 101. Major Richard Star Act. Sec. 102. Love Lives On Act. Sec. 103. Extension of increased dependency and indemnity compensation to surviving spouses of veterans who die from amyotrophic lateral sclerosis. Sec. 104. Sharri Briley and Eric Edmundson Veterans Benefits Expansion Act of 2026. Sec. 105. Claims: prohibition on denial solely for certain reason; improved efficiency of adjudications and appeals. Sec. 106. Annual report on causes of death among veterans. Sec. 107. Plan for use of automation tools to process claims under laws administered by the Secretary of Veterans Affairs. Sec. 108. Disability examinations: study on access in rural areas; review of training; review of inadequate or unnecessary examinations. Sec. 109. Independent assessment of notices that the Secretary of Veterans Affairs sends to claimants. Sec. 110. Independent assessment of forms that the Secretary of Veterans Affairs sends to claimants. Sec. 111. Improvements to processing and outreach regarding claims involving military sexual trauma. TITLE II--EDUCATION AND ECONOMIC OPPORTUNITY Sec. 201. Vets…"
+      }
+    ],
+    "entities": [
+      "Department of Defense",
+      "September 11 attacks"
+    ],
+    "tags": [
+      "BILLS"
+    ],
+    "addedAt": "2026-12-22",
+    "excerptOnly": true,
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
     "id": "gov-BILLS-119hr9624rh",
@@ -12776,6 +12869,37 @@
     "addedAt": "2026-12-11"
   },
   {
+    "id": "gov-BILLS-119hres1697eh",
+    "title": "Providing for the concurrence by the House in the Senate amendments to H.R. 2290, with amendments.",
+    "agency": "SENATE",
+    "collection": "surveillance",
+    "topics": [
+      "surveillance",
+      "covid-19"
+    ],
+    "docDate": "2026-12-14",
+    "releaseDate": "2026-12-14",
+    "originalUrl": "https://www.govinfo.gov/app/details/BILLS-119hres1697eh",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "Resolved, That upon the adoption of this resolution, the House shall be considered to have taken from the Speaker's table the bill, H.R. 2290, with the Senate amendments thereto, and to have-- (1) concurred in the Senate amendment numbered (2); and (2) concurred in the Senate amendments numbered (1) and (3) with the following amendments: In the matter proposed to be inserted by the Senate amendment numbered (1), strike section 2 and insert the following:…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "Resolved, That upon the adoption of this resolution, the House shall be considered to have taken from the Speaker's table the bill, H.R. 2290, with the Senate amendments thereto, and to have-- (1) concurred in the Senate amendment numbered (2); and (2) concurred in the Senate amendments numbered (1) and (3) with the following amendments: In the matter proposed to be inserted by the Senate amendment numbered (1), strike section 2 and insert the following: SEC. 2. LOCATION OF COMMEMORATIVE WORK. Notwithstanding section 8908(c) of title 40, United States Code, the commemorative work to commemorate the commitment and service of the women who worked on the home front during World War II authorized by section 702 of division DD of the Consolidated Appropriations Act, 2023 (40 U.S.C. 8903 note; Public Law 117-328), may be located within-- (1) Area I, as depicted on the map entitled ``Commemorative Areas Washington, DC and Environs'', numbered 869/86501 B, and dated June 24, 2003; or (2) the Reserve, as defined in section 8902(a)(3) of title 40, United States Code. In the matter proposed to be inserted by the Senate amendment numbered (3), strike subsection (c) and insert the following: (c) Notification.--Not later than 30 days after the date on which the final site and design of the commemorative work described in section 2 are approved by the Secretary of the Interior, the National Capital Planning Commission, and the Commission of Fine Arts, in accordance with chapter 89 of title…"
+      }
+    ],
+    "entities": [
+      "Department of Justice"
+    ],
+    "tags": [
+      "BILLS"
+    ],
+    "addedAt": "2026-12-22",
+    "excerptOnly": true,
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-BILLS-119hres279ih",
     "title": "Expressing support for designation of a Welcome Home Vietnam Veterans Day on the last Saturday of March 2025.",
     "agency": "OTHER",
@@ -12793,6 +12917,34 @@
       {
         "pageNumber": 1,
         "text": "[Congressional Bills 119th Congress] [From the U.S. Government Publishing Office] [H. Res. 279 Introduced in House (IH)] &lt;DOC&gt; 119th CONGRESS 1st Session H. RES. 279 Expressing support for designation of a Welcome Home Vietnam Veterans Day on the last Saturday of March 2025. _______________________________________________________________________ IN THE HOUSE OF REPRESENTATIVES March 31, 2025 Ms. Sanchez (for herself, Mr. Wied, Mr. Peters, Mr. Johnson of Georgia, Mr. Cohen, Mr. Hamadeh of Arizona, and Mr. Himes) submitted the following resolution; which was referred to the Committee on Veterans' Affairs _______________________________________________________________________ RESOLUTION Expressing support for designation of a Welcome Home Vietnam Veterans Day on the last Saturday of March 2025. Whereas the Vietnam War was fought in Vietnam from 1961 to 1975, and involved North Vietnam and the Viet Cong in conflict with the United States Armed Forces and South Vietnam; Whereas the United States became involved in Vietnam because policymakers in the United States believed that if South Vietnam fell to a Communist Government then Communism would spread throughout the rest of Southeast Asia; Whereas members of the United States Armed Forces began serving in an advisory role to the South Vietnamese in 1961; Whereas, as a result of the Gulf of Tonkin incidents on August 2, 1964, and August 4, 1964, Congress overwhelmingly passed the Gulf of Tonkin Resolution, on August 7, 1964,…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "BILLS"
+    ],
+    "addedAt": "2026-12-22",
+    "excerptOnly": true,
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-BILLS-119s1353enr",
+    "title": "An Act To extend the authority for modifications to the Second Division Memorial in the District of Columbia.",
+    "agency": "OTHER",
+    "collection": "surveillance",
+    "topics": [
+      "surveillance"
+    ],
+    "docDate": "2026-12-22",
+    "releaseDate": "2026-12-22",
+    "originalUrl": "https://www.govinfo.gov/app/details/BILLS-119s1353enr",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, SECTION 1. Notwithstanding section 8903(e) of title 40, United States Code, the authority provided by section 352 of the National Defense Authorization Act for Fiscal Year 2018 (Public Law 115-91; 131 Stat. 1367) shall continue to apply through September 30, 2033.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, SECTION 1. EXTENSION OF AUTHORITY FOR MODIFICATIONS TO SECOND DIVISION MEMORIAL. Notwithstanding section 8903(e) of title 40, United States Code, the authority provided by section 352 of the National Defense Authorization Act for Fiscal Year 2018 (Public Law 115-91; 131 Stat. 1367) shall continue to apply through September 30, 2033. SEC. 2. EXTENSION OF AUTHORITIES OF TITLE VII OF THE FOREIGN INTELLIGENCE SURVEILLANCE ACT OF 1978. (a) Extension of Repeal Date of Title VII.--Section 403(b) of the FISA Amendments Act of 2008 (Public Law 110-261), as most recently amended by Public Law 119-87, is further amended-- (1) in paragraph (1) (50 U.S.C. 1881 note) by striking ``June 12, 2026'' and inserting ``June 17, 2027''; and (2) in paragraph (2) (18 U.S.C. 2511 note), in the matter preceding subparagraph (A), by striking ``June 12, 2026'' and inserting ``June 17, 2027''. (b) Expiration of Authority to Acquire Information on Repeal Date.--Notwithstanding section 404(b) of the FISA Amendments Act of 2008 (Public Law 110-261; 50 U.S.C. 1801 note)-- (1) each certification under subsection (h) of section 702 of the Foreign Intelligence Surveillance Act of 1978 (50 U.S.C. 1881a) in effect on the date specified in section 403(b)(1) of the FISA Amendments Act of 2008, as amended by subsection (a) of this section, shall cease to be valid on such date; and (2) no information may…"
       }
     ],
     "entities": [],
@@ -26742,6 +26894,37 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-CHRG-119hhrg60582",
+    "title": "Examining Ways to Enhance Our Domestic Critical Mineral Supply Chains",
+    "agency": "SENATE",
+    "collection": "latest",
+    "topics": [
+      "latest"
+    ],
+    "docDate": "2025-05-21",
+    "releaseDate": "2025-05-21",
+    "originalUrl": "https://www.govinfo.gov/app/details/CHRG-119hhrg60582",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "CLARKE, New York JOHN JOYCE, Pennsylvania, Vice RAUL RUIZ, California Chairman SCOTT H. PALMER, Alabama Chairman TROY BALDERSON, Ohio, Vice Chairman YVETTE D. WEBER, Sr., Texas LORI TRAHAN, Massachusetts RICK W.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "CLARKE, New York JOHN JOYCE, Pennsylvania, Vice RAUL RUIZ, California Chairman SCOTT H. PETERS, California RANDY K. WEBER, Sr., Texas DEBBIE DINGELL, Michigan RICK W. ALLEN, Georgia MARC A. VEASEY, Texas TROY BALDERSON, Ohio ROBIN L. KELLY, Illinois RUSS FULCHER, Idaho NANETTE DIAZ BARRAGAN, California AUGUST PFLUGER, Texas DARREN SOTO, Florida DIANA HARSHBARGER, Tennessee KIM SCHRIER, Washington MARIANNETTE MILLER-MEEKS, Iowa LORI TRAHAN, Massachusetts KAT CAMMACK, Florida LIZZIE FLETCHER, Texas JAY OBERNOLTE, California ALEXANDRIA OCASIO-CORTEZ, New York JOHN JAMES, Michigan JAKE AUCHINCLOSS, Massachusetts CLIFF BENTZ, Oregon TROY A. CARTER, Louisiana ERIN HOUCHIN, Indiana ROBERT MENENDEZ, New Jersey RUSSELL FRY, South Carolina KEVIN MULLIN, California LAUREL M. LEE, Florida GREG LANDSMAN, Ohio NICHOLAS A. LANGWORTHY, New York JENNIFER L. McCLELLAN, Virginia THOMAS H. KEAN, Jr., New Jersey MICHAEL A. RULLI, Ohio GABE EVANS, Colorado CRAIG A. GOLDMAN, Texas JULIE FEDORCHAK, North Dakota ------ Professional Staff MEGAN JACKSON, Staff Director SOPHIE KHANAHMADI, Deputy Staff Director TIFFANY GUARASCIO, Minority Staff Director Subcommittee on Oversight and Investigations GARY J. PALMER, Alabama Chairman TROY BALDERSON, Ohio, Vice Chairman YVETTE D. CLARKE, New York H. MORGAN GRIFFITH, Virginia Ranking Member NEAL P. DUNN, Florida DIANA DeGETTE, Colorado DAN CRENSHAW, Texas PAUL TONKO, New York RANDY K. WEBER, Sr., Texas LORI TRAHAN, Massachusetts RICK W. ALLEN, Georgia LIZZIE…"
+      }
+    ],
+    "entities": [
+      "Donald Trump",
+      "Department of Defense"
+    ],
+    "tags": [
+      "congressional hearing"
+    ],
+    "addedAt": "2026-12-22",
+    "excerptOnly": true,
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-CHRG-119hhrg60592",
     "title": "Budgeting for Growth: Testimony from SBA Administrator Kelly Loeffler",
     "agency": "SENATE",
@@ -28557,6 +28740,39 @@
     "addedAt": "2026-09-21"
   },
   {
+    "id": "gov-CHRG-119hhrg64106",
+    "title": "Updating America's Financial Privacy Framework for the 21st Century",
+    "agency": "SENATE",
+    "collection": "fbi-files",
+    "topics": [
+      "fbi-files",
+      "latest"
+    ],
+    "docDate": "2026-03-17",
+    "releaseDate": "2026-03-17",
+    "originalUrl": "https://www.govinfo.gov/app/details/CHRG-119hhrg64106",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "GARCIA, Texas, Vice PETE SESSIONS, Texas Ranking Member ANN WAGNER, Missouri NYDIA M. French Hill, Chairman of the Committee on Financial Services, a U.S. Maxine Waters, Ranking Member of the Committee on Financial Services, a U.S.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "GARCIA, Texas, Vice PETE SESSIONS, Texas Ranking Member ANN WAGNER, Missouri NYDIA M. VELAZQUEZ, New York ANDY BARR, Kentucky BRAD SHERMAN, California ROGER WILLIAMS, Texas GREGORY W. MEEKS, New York TOM EMMER, Minnesota DAVID SCOTT, Georgia BARRY LOUDERMILK, Georgia STEPHEN F. LYNCH, Massachusetts WARREN DAVIDSON, Ohio AL GREEN, Texas JOHN W. ROSE, Tennessee EMANUEL CLEAVER, Missouri BRYAN STEIL, Wisconsin JAMES A. HIMES, Connecticut WILLIAM R. TIMMONS, IV, South BILL FOSTER, Illinois Carolina JOYCE BEATTY, Ohio MARLIN STUTZMAN, Indiana JUAN VARGAS, California RALPH NORMAN, South Carolina JOSH GOTTHEIMER, New Jersey DANIEL MEUSER, Pennsylvania VICENTE GONZALEZ, Texas YOUNG KIM, California SEAN CASTEN, Illinois BYRON DONALDS, Florida AYANNA PRESSLEY, Massachusetts ANDREW R. GARBARINO, New York RASHIDA TLAIB, Michigan SCOTT FITZGERALD, Wisconsin RITCHIE TORRES, New York MIKE FLOOD, Nebraska NIKEMA WILLIAMS, Georgia MICHAEL LAWLER, New York BRITTANY PETTERSEN, Colorado MONICA DE LA CRUZ, Texas CLEO FIELDS, Louisiana ANDREW OGLES, Tennessee JANELLE BYNUM, Oregon ZACHARY NUNN, Iowa SAM LICCARDO, California LISA McCLAIN, Michigan MARIA SALAZAR, Florida TROY DOWNING, Montana MIKE HARIDOPOLOS, Florida TIM MOORE, North Carolina Ben Johnson, Staff Director C O N T E N T S ---------- Tuesday, March 17, 2026 OPENING STATEMENTS Page Hon. French Hill, Chairman of the Committee on Financial Services, a U.S. Representative from Arkansas.................. 1 Hon. Maxine Waters, Ranking…"
+      }
+    ],
+    "entities": [
+      "Donald Trump",
+      "Department of Defense",
+      "Department of Justice"
+    ],
+    "tags": [
+      "CHRG"
+    ],
+    "addedAt": "2026-12-22",
+    "excerptOnly": true,
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-CHRG-119hhrg64107",
     "title": "Oversight of the Export-Import Bank",
     "agency": "SENATE",
@@ -28616,6 +28832,36 @@
     "excerptOnly": true,
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source.",
     "addedAt": "2026-09-16"
+  },
+  {
+    "id": "gov-CHRG-119hhrg64109",
+    "title": "Tokenization and the Future of Securities: Modernizing Our Capital Markets",
+    "agency": "SENATE",
+    "collection": "latest",
+    "topics": [
+      "latest"
+    ],
+    "docDate": "2026-03-25",
+    "releaseDate": "2026-03-25",
+    "originalUrl": "https://www.govinfo.gov/app/details/CHRG-119hhrg64109",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "GARCIA, Texas, Vice PETE SESSIONS, Texas Ranking Member ANN WAGNER, Missouri NYDIA M. French Hill, Chairman of the Committee on Financial Services, a U.S. Maxine Waters, Ranking Member of the Committee on Financial Services, a U.S.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "GARCIA, Texas, Vice PETE SESSIONS, Texas Ranking Member ANN WAGNER, Missouri NYDIA M. VELAZQUEZ, New York ANDY BARR, Kentucky BRAD SHERMAN, California ROGER WILLIAMS, Texas GREGORY W. MEEKS, New York TOM EMMER, Minnesota DAVID SCOTT, Georgia BARRY LOUDERMILK, Georgia STEPHEN F. LYNCH, Massachusetts WARREN DAVIDSON, Ohio AL GREEN, Texas JOHN W. ROSE, Tennessee EMANUEL CLEAVER, Missouri BRYAN STEIL, Wisconsin JAMES A. HIMES, Connecticut WILLIAM R. TIMMONS, IV, South BILL FOSTER, Illinois Carolina JOYCE BEATTY, Ohio MARLIN STUTZMAN, Indiana JUAN VARGAS, California RALPH NORMAN, South Carolina JOSH GOTTHEIMER, New Jersey DANIEL MEUSER, Pennsylvania VICENTE GONZALEZ, Texas YOUNG KIM, California SEAN CASTEN, Illinois BYRON DONALDS, Florida AYANNA PRESSLEY, Massachusetts ANDREW R. GARBARINO, New York RASHIDA TLAIB, Michigan SCOTT FITZGERALD, Wisconsin RITCHIE TORRES, New York MIKE FLOOD, Nebraska NIKEMA WILLIAMS, Georgia MICHAEL LAWLER, New York BRITTANY PETTERSEN, Colorado MONICA DE LA CRUZ, Texas CLEO FIELDS, Louisiana ANDREW OGLES, Tennessee JANELLE BYNUM, Oregon ZACHARY NUNN, Iowa SAM LICCARDO, California LISA McCLAIN, Michigan MARIA SALAZAR, Florida TROY DOWNING, Montana MIKE HARIDOPOLOS, Florida TIM MOORE, North Carolina Ben Johnson, Staff Director C O N T E N T S ---------- Wednesday, March 25, 2026 SOPENING STATEMENTS Page Hon. French Hill, Chairman of the Committee on Financial Services, a U.S. Representative from Arkansas.................. 1 Hon. Maxine Waters, Ranking…"
+      }
+    ],
+    "entities": [
+      "Donald Trump"
+    ],
+    "tags": [
+      "congressional hearing"
+    ],
+    "addedAt": "2026-12-22",
+    "excerptOnly": true,
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
     "id": "gov-CHRG-119hhrg64117",
@@ -28786,6 +29032,34 @@
     "addedAt": "2026-09-15"
   },
   {
+    "id": "gov-CHRG-119hhrg64153",
+    "title": "Mitigation and Multiple Loss Properties: Factors Influencing the High Cost of Flooding",
+    "agency": "SENATE",
+    "collection": "latest",
+    "topics": [
+      "latest"
+    ],
+    "docDate": "2026-03-26",
+    "releaseDate": "2026-03-26",
+    "originalUrl": "https://www.govinfo.gov/app/details/CHRG-119hhrg64153",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "GARCIA, Texas, Vice PETE SESSIONS, Texas Ranking Member ANN WAGNER, Missouri NYDIA M. Mike Flood, Chairman of the Subcommittee on Housing and Insurance, a U.S. Ayanna Pressley, Member of the Committee on Financial Services, A U.S.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "GARCIA, Texas, Vice PETE SESSIONS, Texas Ranking Member ANN WAGNER, Missouri NYDIA M. VELAZQUEZ, New York ANDY BARR, Kentucky BRAD SHERMAN, California ROGER WILLIAMS, Texas GREGORY W. MEEKS, New York TOM EMMER, Minnesota DAVID SCOTT, Georgia BARRY LOUDERMILK, Georgia STEPHEN F. LYNCH, Massachusetts WARREN DAVIDSON, Ohio AL GREEN, Texas JOHN W. ROSE, Tennessee EMANUEL CLEAVER, Missouri BRYAN STEIL, Wisconsin JAMES A. HIMES, Connecticut WILLIAM R. TIMMONS, IV, South BILL FOSTER, Illinois Carolina JOYCE BEATTY, Ohio MARLIN STUTZMAN, Indiana JUAN VARGAS, California RALPH NORMAN, South Carolina JOSH GOTTHEIMER, New Jersey DANIEL MEUSER, Pennsylvania VICENTE GONZALEZ, Texas YOUNG KIM, California SEAN CASTEN, Illinois BYRON DONALDS, Florida AYANNA PRESSLEY, Massachusetts ANDREW R. GARBARINO, New York RASHIDA TLAIB, Michigan SCOTT FITZGERALD, Wisconsin RITCHIE TORRES, New York MIKE FLOOD, Nebraska NIKEMA WILLIAMS, Georgia MICHAEL LAWLER, New York BRITTANY PETTERSEN, Colorado MONICA DE LA CRUZ, Texas CLEO FIELDS, Louisiana ANDREW OGLES, Tennessee JANELLE BYNUM, Oregon ZACHARY NUNN, Iowa SAM LICCARDO, California LISA McCLAIN, Michigan MARIA SALAZAR, Florida TROY DOWNING, Montana MIKE HARIDOPOLOS, Florida TIM MOORE, North Carolina Ben Johnson, Staff Director ------ SUBCOMMITTEE ON HOUSING AND INSURANCE MIKE FLOOD, Nebraska, Chairman MONICA DE LA CRUZ, Texas, Vice EMANUEL CLEAVER, Missouri, Ranking Chairwoman Member JOHN W. ROSE, Tennessee NYDIA M. VELAZQUEZ, New York WILLIAM R.…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "congressional hearing"
+    ],
+    "addedAt": "2026-12-22",
+    "excerptOnly": true,
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-CHRG-119hhrg64154",
     "title": "Safeguarding Main Street: Combating Fraud and Exploitation in Our Capital Markets",
     "agency": "SENATE",
@@ -28817,6 +29091,37 @@
     "excerptOnly": true,
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source.",
     "addedAt": "2026-09-21"
+  },
+  {
+    "id": "gov-CHRG-119hhrg64155",
+    "title": "Promoting Access to Credit for Everyday Americans",
+    "agency": "SENATE",
+    "collection": "latest",
+    "topics": [
+      "latest"
+    ],
+    "docDate": "2026-04-16",
+    "releaseDate": "2026-04-16",
+    "originalUrl": "https://www.govinfo.gov/app/details/CHRG-119hhrg64155",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "GARCIA, Texas, Vice PETE SESSIONS, Texas Ranking Member ANN WAGNER, Missouri NYDIA M. TIMMONS IV, South BRAD SHERMAN, California Carolina AL GREEN, Texas RALPH NORMAN, South Carolina JUAN VARGAS, California DANIEL MEUSER, Pennsylvania SEAN CASTEN, Illinois YOUNG KIM, California STEPHEN F. Andy Barr, Chairman of the Subcommittee on Financial Institutions, a U.S.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "GARCIA, Texas, Vice PETE SESSIONS, Texas Ranking Member ANN WAGNER, Missouri NYDIA M. VELAZQUEZ, New York ANDY BARR, Kentucky BRAD SHERMAN, California ROGER WILLIAMS, Texas GREGORY W. MEEKS, New York TOM EMMER, Minnesota DAVID SCOTT, Georgia BARRY LOUDERMILK, Georgia STEPHEN F. LYNCH, Massachusetts WARREN DAVIDSON, Ohio AL GREEN, Texas JOHN W. ROSE, Tennessee EMANUEL CLEAVER, Missouri BRYAN STEIL, Wisconsin JAMES A. HIMES, Connecticut WILLIAM R. TIMMONS, IV, South BILL FOSTER, Illinois Carolina JOYCE BEATTY, Ohio MARLIN STUTZMAN, Indiana JUAN VARGAS, California RALPH NORMAN, South Carolina JOSH GOTTHEIMER, New Jersey DANIEL MEUSER, Pennsylvania VICENTE GONZALEZ, Texas YOUNG KIM, California SEAN CASTEN, Illinois BYRON DONALDS, Florida AYANNA PRESSLEY, Massachusetts ANDREW R. GARBARINO, New York RASHIDA TLAIB, Michigan SCOTT FITZGERALD, Wisconsin RITCHIE TORRES, New York MIKE FLOOD, Nebraska NIKEMA WILLIAMS, Georgia MICHAEL LAWLER, New York BRITTANY PETTERSEN, Colorado MONICA DE LA CRUZ, Texas CLEO FIELDS, Louisiana ANDREW OGLES, Tennessee JANELLE BYNUM, Oregon ZACHARY NUNN, Iowa SAM LICCARDO, California LISA McCLAIN, Michigan MARIA SALAZAR, Florida TROY DOWNING, Montana MIKE HARIDOPOLOS, Florida TIM MOORE, North Carolina Ben Johnson, Staff Director ------ SUBCOMMITTEE ON FINANCIAL INSTITUTIONS ANDY BARR, Kentucky, Chairman BARRY LOUDERMILK, Georgia, BILL FOSTER, Illinois, Ranking Vice Chairman Member BILL HUIZENGA, Michigan NYDIA M. VELAZQUEZ, New York ROGER WILLIAMS, Texas…"
+      }
+    ],
+    "entities": [
+      "Donald Trump",
+      "Department of Justice"
+    ],
+    "tags": [
+      "congressional hearing"
+    ],
+    "addedAt": "2026-12-22",
+    "excerptOnly": true,
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
     "id": "gov-CHRG-119hhrg64156",
@@ -30325,6 +30630,36 @@
     "excerptOnly": true,
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source.",
     "addedAt": "2026-11-24"
+  },
+  {
+    "id": "gov-CHRG-119hhrg64509",
+    "title": "Renewal of Uspto Fee Setting Authority: Giving Full Effect to the America Invents Act",
+    "agency": "SENATE",
+    "collection": "latest",
+    "topics": [
+      "latest"
+    ],
+    "docDate": "2026-09-02",
+    "releaseDate": "2026-09-02",
+    "originalUrl": "https://www.govinfo.gov/app/details/CHRG-119hhrg64509",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "1, 2026 A Case document entitled, ``Exhibit 4,'' Case 2:21-cv-00728- RSM, Document 181-4, filed Sept. 19, 2025 A Case document entitled, ``Exhibit 7,'' Case 2:21-cv-00728- RSM, Document 181-7, filed Sept. 19, 2025 A letter to the Honorable Darrell Issa, Chair of the Subcommittee on Courts, Intellectual Property, Artificial Intelligence, and the Internet from the State of California, and the Honorable Henry C. ``Hank'' Johnson, Jr., Ranking Member of the…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "1, 2026 A Case document entitled, ``Exhibit 4,'' Case 2:21-cv-00728- RSM, Document 181-4, filed Sept. 19, 2025 A Case document entitled, ``Exhibit 7,'' Case 2:21-cv-00728- RSM, Document 181-7, filed Sept. 19, 2025 A letter to the Honorable Darrell Issa, Chair of the Subcommittee on Courts, Intellectual Property, Artificial Intelligence, and the Internet from the State of California, and the Honorable Henry C. ``Hank'' Johnson, Jr., Ranking Member of the Subcommittee on Courts, Intellectual Property, Artificial Intelligence, and the Internet from the State of Georgia, from Joseph Whitlock, Senior Director of Policy, Business Software Alliance, Sept. 2, 2026 A letter to the Honorable Darrell Issa, Chair of the Subcommittee on Courts, Intellectual Property, Artificial Intelligence, and the Internet from the State of California, and the Honorable Henry C. ``Hank'' Johnson, Jr., Ranking Member of the Subcommittee on Courts, Intellectual Property, Artificial Intelligence, and the Internet from the State of Georgia, Frank Cullen, Executive Director, Council for Innovation Promotion (C4IP), Sept. 1, 2026 A letter to the Honorable Darrell Issa, Chair of the Subcommittee on Courts, Intellectual Property, Artificial Intelligence, and the Internet from the State of California, and the Honorable Henry C. ``Hank'' Johnson, Jr., Ranking Member of the Subcommittee on Courts, Intellectual Property, Artificial Intelligence, and the Internet from the State of Georgia, from Computer &…"
+      }
+    ],
+    "entities": [
+      "Donald Trump"
+    ],
+    "tags": [
+      "congressional hearing"
+    ],
+    "addedAt": "2026-12-22",
+    "excerptOnly": true,
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
     "id": "gov-CHRG-119hhrg64510",
@@ -47517,7 +47852,9 @@
     "collection": "sept-11",
     "topics": [
       "sept-11",
-      "fbi-files"
+      "fbi-files",
+      "surveillance",
+      "covid-19"
     ],
     "docDate": "2026-09-30",
     "releaseDate": "2026-09-30",
@@ -47678,7 +48015,9 @@
     "agency": "OTHER",
     "collection": "fbi-files",
     "topics": [
-      "fbi-files"
+      "fbi-files",
+      "surveillance",
+      "covid-19"
     ],
     "docDate": "2026-09-02",
     "releaseDate": "2026-09-02",
@@ -54532,6 +54871,43 @@
       "Donald Trump",
       "Central Intelligence Agency",
       "Watergate"
+    ],
+    "tags": [
+      "CREC"
+    ],
+    "addedAt": "2026-12-22",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-CREC-2026-06-09",
+    "title": "FOREIGN INTELLIGENCE SURVEILLANCE ACT",
+    "agency": "OTHER",
+    "collection": "surveillance",
+    "topics": [
+      "surveillance"
+    ],
+    "docDate": "2026-06-09",
+    "releaseDate": "2026-06-09",
+    "originalUrl": "https://www.govinfo.gov/app/details/CREC-2026-06-09",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "Congressional Record U N U M E P L U R I B U S United States of America PROCEEDINGS AND DEBATES OF THE 119 th CONGRESS, SECOND SESSION b This symbol represents the time of day during the House proceedings, e.g., b 1407 is 2:07 p.m. Matter set in this typeface indicates words inserted or appended, rather than spoken, by a Member of the House on the floor. . 97 House of Representatives The House met at 10 a.m. and was called to order by the Speaker pro tem-…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "Congressional Record U N U M E P L U R I B U S United States of America PROCEEDINGS AND DEBATES OF THE 119 th CONGRESS, SECOND SESSION b This symbol represents the time of day during the House proceedings, e.g., b 1407 is 2:07 p.m. Matter set in this typeface indicates words inserted or appended, rather than spoken, by a Member of the House on the floor. . 97 House of Representatives The House met at 10 a.m. and was called to order by the Speaker pro tem- pore (Mr. MCDOWELL). f DESIGNATION OF SPEAKER PRO TEMPORE The SPEAKER pro tempore laid be- fore the House the following commu- nication from the Speaker: WASHINGTON, DC, June 9, 2026. MCDOWELL to act as Speaker pro tempore on this day. MIKE JOHNSON, Speaker of the House of Representatives. f MORNING-HOUR DEBATE The SPEAKER pro tempore. Pursu- ant to the order of the House of Janu- ary 6, 2026, the Chair will now recognize Members from lists submitted by the majority and minority leaders for morning-hour debate. The Chair will alternate recognition between the parties, with time equally allocated between the parties and each Member other than the majority and minority leaders and the minority whip limited to 5 minutes, but in no…"
+      },
+      {
+        "pageNumber": 2,
+        "text": "CONGRESSIONAL RECORD — HOUSE H3996 June 9, 2026 advance of the semiquincentennial, and rightfully so. The city has immense history as it relates to the Revolu- tionary War and the founding of our Nation. We should also take the time to look around locally, for there are many op- portunities to learn about the funda- mental components of America’s story, like what Horn in the West conveys through drama. Speaker, I remain in admiration of everyone who has played and con- tinues to play a part in keeping Horn in the West alive and running since it first began in 1952. This outdoor drama kicks off in late June and runs through July. It is al- ways well attended and supported by people from North Carolina and sur- rounding areas, even by those who may not be from the area. I encourage everyone to learn more about Horn in the West and even con- sider traveling to Boone to watch it firsthand. You will not be disappointed. f RECOGNIZING KOSOVO LIBERATION DAY (Mr. LATIMER of New York was recog- nized to address the House for 5 min- utes.) Mr. Speaker, I rise today to recognize Kosovo Liberation Day. On this day 27 years ago, the Military Technical Agreement was signed and mandated the…"
+      }
+    ],
+    "entities": [
+      "Jeffrey Epstein",
+      "Donald Trump",
+      "Martin Luther King Jr.",
+      "Department of Justice",
+      "September 11 attacks"
     ],
     "tags": [
       "CREC"
@@ -206980,6 +207356,35 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-USCOURTS-cit-1_25-cv-00049",
+    "title": "Tanghenam Electric Wire & Cable Co., Ltd. v. United States",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-18",
+    "releaseDate": "2026-12-18",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-cit-1_25-cv-00049",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "UNITED STATES, Defendant, and ENCORE WIRE CORP., Defendant-Intervenor. 25-00049 OPINION AND ORDER [Sustaining Commerce’s partial application of adverse facts available and remanding Commerce’s determination that respondent was ineligible to participate in the certification process to further explain its decision and, in particular, to address respondent’s arguments regarding its reconstruction-based accounting method for tracing inputs from purchase to…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "UNITED STATES, Defendant, and ENCORE WIRE CORP., Defendant-Intervenor. 25-00049 OPINION AND ORDER [Sustaining Commerce’s partial application of adverse facts available and remanding Commerce’s determination that respondent was ineligible to participate in the certification process to further explain its decision and, in particular, to address respondent’s arguments regarding its reconstruction-based accounting method for tracing inputs from purchase to sale of the finished goods.] Dated: February 24 , 202 \u0019 Alexander H. Schaefer, Weronika Bukowski, and Pierce Jungwoon Lee, Crowell & Moring LLP, of Washington, D.C., for plaintiff Tanghenam Electric Wire & Cable Co., Ltd. Shumate, Assistant…"
+      }
+    ],
+    "entities": [
+      "Department of Justice"
+    ],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-22",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-cit-1_25-cv-00128",
     "title": "TNC Kazchrome JSC v. United States",
     "agency": "COURT",
@@ -207033,6 +207438,35 @@
       "federal court opinion"
     ],
     "addedAt": "2026-11-23",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-cit-1_26-cv-01088",
+    "title": "Freestyle World, Inc. v. United States of America et al",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-18",
+    "releaseDate": "2026-12-18",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-cit-1_26-cv-01088",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "SCOTT, in : his official capacity as Commissioner of : U.S. Friedman , Barnes, Richardson & Colburn, LLP, of Chicago, IL, Elizabeth J. Cabraser , Lieff Cabraser Heimann & Bernstein, LLP, of San Francisco, CA, and Nicholas Diamand , Lieff Cabraser Heimann & Bernstein, LLP, of New York, N.Y., argued for Plaintiff.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "SCOTT, in : his official capacity as Commissioner of : U.S. Friedman , Barnes, Richardson & Colburn, LLP, of Chicago, IL, Elizabeth J. Cabraser , Lieff Cabraser Heimann & Bernstein, LLP, of San Francisco, CA, and Nicholas Diamand , Lieff Cabraser Heimann & Bernstein, LLP, of New York, N.Y., argued for Plaintiff. Hutchinson , Lieff Cabraser Heimann & Bernstein, LLP, of San Francisco, CA, Lucas Issacharoff , Lieff Cabraser Heimann & Bernstein, LLP, of New York, N.Y., and Joel B. Young , The Tidrick Law Firm LLP, of Walnut Creek, CA. Miller , Attorney-In-Charge, International Trade Field Office, Commercial Litigation Branch, Civil Division, U.S. Department of Justice, of New York, N.Y., argued…"
+      }
+    ],
+    "entities": [
+      "Department of Justice"
+    ],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-22",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
@@ -210703,6 +211137,33 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-USCOURTS-flsd-0_25-cv-60670",
+    "title": "INDIAN RIVER MERCHANT SERVICES, LLC v. Nolte et al",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-21",
+    "releaseDate": "2026-12-21",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-flsd-0_25-cv-60670",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "The case now comes before the Court on Plaintiff Indian River Merchant Services, LLC’s Motion to Compel. Therein, Plaintiff asks for an order compelling Defendants Shlomo Zenou, i-POS Systems, LLC, and Denovo Systems, LLC (collectively, “IPOS Defendants”) to respond to requests for production that Plaintiff served on December 8, 2025. Plaintiff also seeks a ruling that IPOS Defendants waived any objections other than privilege objections by failing to…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "The case now comes before the Court on Plaintiff Indian River Merchant Services, LLC’s Motion to Compel. Therein, Plaintiff asks for an order compelling Defendants Shlomo Zenou, i-POS Systems, LLC, and Denovo Systems, LLC (collectively, “IPOS Defendants”) to respond to requests for production that Plaintiff served on December 8, 2025. Plaintiff also seeks a ruling that IPOS Defendants waived any objections other than privilege objections by failing to respond to the requests for production within 30 days and seeks an award of attorneys’ fees and costs. IPOS Defendants make several arguments why they should not be compelled to respond to the requests for production. Those arguments include…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-22",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-flsd-0_25-cv-61247",
     "title": "Dixon v. Exact Billing Solutions, LLC et al",
     "agency": "COURT",
@@ -210916,6 +211377,33 @@
       "federal court opinion"
     ],
     "addedAt": "2026-11-13",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-flsd-0_26-cv-63005",
+    "title": "Hollywood v. Dept. of Veterans Administration",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-21",
+    "releaseDate": "2026-12-21",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-flsd-0_26-cv-63005",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "For the reasons described below, the IFP Motion is DENIED WITHOUT PREJUDICE . In addition, the Court will require Plaintiff to file an amended complaint by no later than January 11, 2027 , because the Complaint, upon initial screening, fails to state a claim upon which relief could be granted. BACKGROUND Plaintiff, proceeding pro se , filed his Complaint on October 23, 2026.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "For the reasons described below, the IFP Motion is DENIED WITHOUT PREJUDICE . In addition, the Court will require Plaintiff to file an amended complaint by no later than January 11, 2027 , because the Complaint, upon initial screening, fails to state a claim upon which relief could be granted. BACKGROUND Plaintiff, proceeding pro se , filed his Complaint on October 23, 2026. Although not entirely clear, Plaintiff’s Complaint appears to be bringing a negligence claim against the United States 2 under the Federal Tort Claims Act (“FTCA”) for supposed negligence related to a slip and fall. Liberally construing the Complaint because 1 Plaintiff identifies himself as “Hollywood,” [DE 1] at 2,…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-22",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
@@ -211501,6 +211989,33 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-USCOURTS-flsd-1_26-cv-21395",
+    "title": "Beltre v. H&R Block Inc. et al",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-21",
+    "releaseDate": "2026-12-21",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-flsd-1_26-cv-21395",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "This matter was assigned to the undersigned United States Magistrate Judge pursuant to Administrative Order 2025- 11. Because I find that dismissal of this case is warranted and I do not presently have authority to issue a dispositive order, I am issuing this Report and Recommendation. I have separately entered an Order directing the Clerk to reassign this case to a District Judge of this Court.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "This matter was assigned to the undersigned United States Magistrate Judge pursuant to Administrative Order 2025- 11. Because I find that dismissal of this case is warranted and I do not presently have authority to issue a dispositive order, I am issuing this Report and Recommendation. I have separately entered an Order directing the Clerk to reassign this case to a District Judge of this Court. For the following reasons, I respectfully RECOMMEND that this action be DISMISSED , without prejudice . DISCUSSION On July 31, 2026, the undersigned issued an Order Requiring Complaint. The Order denied without prejudice Plaintiff’s Application to Proceed in District Court Without Prepaying Fees or…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-22",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-flsd-1_26-cv-21444",
     "title": "Chanel, Inc. v. nordstfcmrcak.com",
     "agency": "COURT",
@@ -211883,6 +212398,33 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-USCOURTS-flsd-1_26-cv-27617",
+    "title": "Sharp v. United States of America",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-21",
+    "releaseDate": "2026-12-21",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-flsd-1_26-cv-27617",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "After reviewing the pleadings, record, and relevant law, the undersigned respectfully recommends the IFP Motion, ECF No. [5] , be GRANTED , the Complaint be dismissed without prejudice, ECF No. [1], consistent with this Report and Recommendations, pursuant to § 1915(e)(2)(ii), and the TRO Motion, ECF No. [4] , be DENIED . BACKGROUND Plaintiff filed the Complaint against the United States of America and numerous other unidentified defendants, including…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "After reviewing the pleadings, record, and relevant law, the undersigned respectfully recommends the IFP Motion, ECF No. [5] , be GRANTED , the Complaint be dismissed without prejudice, ECF No. [1], consistent with this Report and Recommendations, pursuant to § 1915(e)(2)(ii), and the TRO Motion, ECF No. [4] , be DENIED . BACKGROUND Plaintiff filed the Complaint against the United States of America and numerous other unidentified defendants, including “six unknown named Federal agents” (“Defendants”). The factual allegations center on an incident Plaintiff alleges occurred in his mother’s condominium in Century Village in West Palm Beach, Florida in 2011 (“Century Village Incident”). He…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-22",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-flsd-1_26-cv-28189",
     "title": "Albion Brand Foundry Ltd v. The Partnerships, Unincorporated Associations Identified on Schedule A",
     "agency": "COURT",
@@ -212186,6 +212728,33 @@
       "USCOURTS"
     ],
     "addedAt": "2026-09-25",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-flsd-9_25-cv-81034",
+    "title": "Sasu-Piltz v. Bradshaw",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-21",
+    "releaseDate": "2026-12-21",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-flsd-9_25-cv-81034",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "Bradshaw, in his official capacity as Sheriff of Palm Beach County, moves to dismiss the Complaint of Plaintiff, Lavinia Sasu-Piltz. District Judge Rodney Smith referred the Motion to me for a report and recommendation. For the reasons discussed below, it is RECOMMENDED that Sheriff Bradshaw’s Motion to Dismiss be GRANTED IN PART AND DENIED IN PART .",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "Bradshaw, in his official capacity as Sheriff of Palm Beach County, moves to dismiss the Complaint of Plaintiff, Lavinia Sasu-Piltz. District Judge Rodney Smith referred the Motion to me for a report and recommendation. For the reasons discussed below, it is RECOMMENDED that Sheriff Bradshaw’s Motion to Dismiss be GRANTED IN PART AND DENIED IN PART . BACKGROUND The following allegations are taken from the Complaint and accepted as true for purposes of the Motion to Dismiss: Ms. Sasu-Piltz began working for the Palm Beach County Sheriff’s Office (“PBSO”) as an HR Analyst on November 12, 2002. Sasu- 1 Unless otherwise specified, paragraph citations reference the Complaint, ECF No. Case…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-22",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
@@ -274418,6 +274987,33 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-USCOURTS-waed-2_24-cr-00124",
+    "title": "USA v. Fogler",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2025-08-20",
+    "releaseDate": "2025-08-20",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-waed-2_24-cr-00124",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "RYAN MICHAEL FOGLER Case Number: 2:24-CR-00124-TOR-1 USM Number: 17717-085 Justin Lonergan Defendant's Attorney THE DEFENDANT: ☒ pleaded guilty to count(s) 1 of the Indictment ☐ pleaded nolo contendere to count(s) which was accepted by the court. ☐ was found guilty on count(s) after a plea of not guilty. The defendant is adjudicated guilty of these offenses: Title & Section / Nature of Offense Offense Ended Count 18 U.S.C. §§ 922(g)(1), 924(a)(8) - FELON…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "RYAN MICHAEL FOGLER Case Number: 2:24-CR-00124-TOR-1 USM Number: 17717-085 Justin Lonergan Defendant's Attorney THE DEFENDANT: ☒ pleaded guilty to count(s) 1 of the Indictment ☐ pleaded nolo contendere to count(s) which was accepted by the court. ☐ was found guilty on count(s) after a plea of not guilty. The defendant is adjudicated guilty of these offenses: Title & Section / Nature of Offense Offense Ended Count 18 U.S.C. §§ 922(g)(1), 924(a)(8) - FELON IN POSSESSION OF A FIREARM AND AMMUNITION 04/30/2024 1 The defendant is sentenced as provided in pages 2 through 6 of this judgment. The sentence is imposed pursuant to the Sentencing Reform Act of 1984. ☐ The defendant has been found not…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-22",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-waed-2_24-cr-00125",
     "title": "USA v. Shawl",
     "agency": "COURT",
@@ -275794,6 +276390,33 @@
       "federal court opinion"
     ],
     "addedAt": "2026-11-16",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-waed-2_24-cv-00307",
+    "title": "Edgecomb v. Panda Express Inc",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2025-07-30",
+    "releaseDate": "2025-07-30",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-waed-2_24-cv-00307",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "PANDA EXPRESS, a foreign corporation, licensed to do and doing business in the State of Washington, Defendant. 22 BEFORE THE COURT is the parties’ stipulated motion for the dismissal of this case, with prejudice, and with each party bearing its own costs and fees. Attorney Casey Linane-Booey, IV, represents Plaintiff; Defendant is represented by Edward M.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "PANDA EXPRESS, a foreign corporation, licensed to do and doing business in the State of Washington, Defendant. 22 BEFORE THE COURT is the parties’ stipulated motion for the dismissal of this case, with prejudice, and with each party bearing its own costs and fees. Attorney Casey Linane-Booey, IV, represents Plaintiff; Defendant is represented by Edward M. The Court has reviewed the record and file and is fully informed. 41(a) and good cause appearing therefor, IT IS HEREBY ORDERED: 1. The parties’ stipulated motion to dismiss this case, ECF No. Plaintiff’s complaint and any and all counterclaims and/or cross- claims are DISMISSED WITH PREJUDICE . Each party shall bear their own attorney’s…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-22",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
@@ -277476,6 +278099,33 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-USCOURTS-waed-2_25-cr-00089",
+    "title": "USA v. Lopez",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2025-07-09",
+    "releaseDate": "2025-07-09",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-waed-2_25-cr-00089",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "JUAN RAMOS LOPEZ, (a/k/a “Juan Estrada-Lopez”), Defendant. Case No.: 2:25-CR-0089-TOR Before the Court is the United States’ Motion to Dismiss Indictment and Quash Arrest Warrant, pursuant to Federal Rule of Criminal Procedure 48(a). It is hereby ORDERED that all counts of the Indictment in the above captioned matter are hereby dismissed without prejudice as to JUAN RAMOS LOPEZ. /// /// Order of Dismissal Without Prejudice and Quash Arrest Warrant FILED…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "JUAN RAMOS LOPEZ, (a/k/a “Juan Estrada-Lopez”), Defendant. Case No.: 2:25-CR-0089-TOR Before the Court is the United States’ Motion to Dismiss Indictment and Quash Arrest Warrant, pursuant to Federal Rule of Criminal Procedure 48(a). It is hereby ORDERED that all counts of the Indictment in the above captioned matter are hereby dismissed without prejudice as to JUAN RAMOS LOPEZ. /// /// Order of Dismissal Without Prejudice and Quash Arrest Warrant FILED IN THE U.S."
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-22",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-waed-2_25-cr-00090",
     "title": "USA v. Judge",
     "agency": "COURT",
@@ -277749,6 +278399,33 @@
       "federal court opinion"
     ],
     "addedAt": "2026-10-31",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-waed-2_25-cr-00138",
+    "title": "USA v. Haley",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2025-09-19",
+    "releaseDate": "2025-09-19",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-waed-2_25-cr-00138",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "Case No.: 2:25-CR-0138-TOR STIPULATED PROTECTIVE ORDER REGARDING IDENTIFICATION OF MINOR VICTIMS PURSUANT TO 18 U.S.C. § 3509 The Court has received and reviewed the Stipulation for Protective Order Regarding Identification of Minor Victims Pursuant to 18 U.S.C. § 3509, filed by the parties in the above-captioned matter, and is fully advised. GOOD CAUSE HAVING BEEN SHOWN, the Court hereby ORDERS that the Stipulation for Protective Order Regarding…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "Case No.: 2:25-CR-0138-TOR STIPULATED PROTECTIVE ORDER REGARDING IDENTIFICATION OF MINOR VICTIMS PURSUANT TO 18 U.S.C. § 3509 The Court has received and reviewed the Stipulation for Protective Order Regarding Identification of Minor Victims Pursuant to 18 U.S.C. § 3509, filed by the parties in the above-captioned matter, and is fully advised. GOOD CAUSE HAVING BEEN SHOWN, the Court hereby ORDERS that the Stipulation for Protective Order Regarding Identification of Minor Victims Pursuant to 18 U.S.C. § 3509 filed by the parties is GRANTED. IT IS FURTHER ORDERED that the privacy protection measures mandated by 18 U.S.C. § 3509(d), which apply when a case involves a person under the age of…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-22",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
@@ -279484,6 +280161,33 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-USCOURTS-waed-2_25-cv-00169",
+    "title": "Niederquell v. Dosanjh Enterprises Inc",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-07-01",
+    "releaseDate": "2026-07-01",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-waed-2_25-cv-00169",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "2:25-CV-00169-RLP ORDER ON PRETRIAL MOTIONS BEFORE THE COURT are Plaintiff Jacob Niederquell’s Motion for Jury Trial, ECF No. 7, Motion Requesting Judicial Notice of Facts, ECF No. 9, and Motion for Leave to Amend Complaint, ECF No.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "2:25-CV-00169-RLP ORDER ON PRETRIAL MOTIONS BEFORE THE COURT are Plaintiff Jacob Niederquell’s Motion for Jury Trial, ECF No. 7, Motion Requesting Judicial Notice of Facts, ECF No. 9, and Motion for Leave to Amend Complaint, ECF No. Also before the Court is the parties’ Stipulated Motion for Protective Order, ECF No. Niederquell’s motions for a jury trial and for judicial notice are denied. The parties’ stipulated motion for protective order is denied without prejudice. Niederquell’s Motion for Leave to Amend is granted."
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-22",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-waed-2_25-cv-00193",
     "title": "Jones v. Smith et al",
     "agency": "COURT",
@@ -279835,6 +280539,33 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-USCOURTS-waed-2_25-cv-00263",
+    "title": "Parker v. Ghidotti et al",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2025-09-18",
+    "releaseDate": "2025-09-18",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-waed-2_25-cv-00263",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "2:25-CV-0263-TOR ORDER OF DISMISSAL BEFORE THE COURT is Plaintiff’s Response to Order to Show Cause. The Court has reviewed the record and files herein and is fully informed. Plaintiff, proceeding pro se , fails to articulate that this Court has jurisdiction over his claims.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "2:25-CV-0263-TOR ORDER OF DISMISSAL BEFORE THE COURT is Plaintiff’s Response to Order to Show Cause. The Court has reviewed the record and files herein and is fully informed. Plaintiff, proceeding pro se , fails to articulate that this Court has jurisdiction over his claims. In order for a district court to retain a case and conduct rulings on the merits, it must have subject matter jurisdiction, either via a federal question presented, 28 U.S.C. § 1331, or via diversity jurisdiction whereby FILED IN THE U.S."
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-22",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-waed-2_25-cv-00266",
     "title": "Snyder v. Ownsby",
     "agency": "COURT",
@@ -279859,6 +280590,60 @@
       "federal court opinion"
     ],
     "addedAt": "2026-09-14",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-waed-2_25-cv-00282",
+    "title": "Stadtmueller v. United States of America",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2025-09-02",
+    "releaseDate": "2025-09-02",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-waed-2_25-cv-00282",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "Pursuant to the stipulation of the parties, the motion, ECF No. The above-captioned appeal is DISMISSED without prejudice and without fees or costs to either party. The District Court Executive is directed to enter this Order and Judgment and furnish copies to counsel.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "UNITED STATES OF AMERICA, on behalf of the Internal Revenue Service, Appellee. NO: 2:25-CV-00282-RLP ORDER OF DISMISSAL BEFORE THE COURT is a Motion to Dismiss Appeal submitted by Appellant Roger A. Pursuant to the stipulation of the parties, the motion, ECF No. The above-captioned appeal is DISMISSED without prejudice and without fees or costs to either party. The District Court Executive is directed to enter this Order and Judgment and furnish copies to counsel. PENNELL United States District Judge FILED IN THE U.S."
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-22",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-waed-2_25-cv-00293",
+    "title": "Welch v. FNU LNU",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2025-08-28",
+    "releaseDate": "2025-08-28",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-waed-2_25-cv-00293",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "3, and the Clerk’s Notice of Deficient Filing, ECF No. Having reviewed the file, the Court is fully informed. Plaintiff filed a complaint on July 9, 2025, and the complaint was subsequently transferred from the District of Texas Northern to the Eastern District of Washington.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "3, and the Clerk’s Notice of Deficient Filing, ECF No. Having reviewed the file, the Court is fully informed. Plaintiff filed a complaint on July 9, 2025, and the complaint was subsequently transferred from the District of Texas Northern to the Eastern District of Washington. The complaint, however, was not accompanied by the required filing fee or an application to proceed in forma pauperis (“IFP”). 1 On August 7, 2025, the Clerk of the Court provided notice of this deficiency and warned that the case was subject to dismissal unless the fee or application was filed by August 18, 1 Payment of a filing fee is required to institute a suit in the United States District Court, 28 U.S.C. § 1914,…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-22",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
@@ -283667,6 +284452,33 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-USCOURTS-waed-4_25-cv-05056",
+    "title": "Ramirez v. Reid et al",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2025-07-29",
+    "releaseDate": "2025-07-29",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-waed-4_25-cv-05056",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "11/11) Judgment in a Civil Action UNITED STATES DISTRICT COURT for th H _ ) ) ) ) ) Plaintiff v. This is a qualifying dismissal under 28 U.S.C. § 1915(g). ✔ Thomas O.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "11/11) Judgment in a Civil Action UNITED STATES DISTRICT COURT for th H _ ) ) ) ) ) Plaintiff v. This is a qualifying dismissal under 28 U.S.C. § 1915(g). ✔ Thomas O."
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-22",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-waed-4_25-cv-05059",
     "title": "Johnston v. Alabama et al",
     "agency": "COURT",
@@ -283828,6 +284640,33 @@
       "federal court opinion"
     ],
     "addedAt": "2026-12-18",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-waed-4_25-cv-05095",
+    "title": "Valencia v. New U Women's Clinic and Aesthetics PLLC",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-06-02",
+    "releaseDate": "2026-06-02",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-waed-4_25-cv-05095",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "NEW U WOMEN’S CLINIC AND AESTHETICS, PLLC, a Washington Corporation, Defendant. 4:25-CV-05095-SAB ORDER DENYING MOTION FOR PROTECTIVE ORDER Before the Court is the parties’ Stipulated Motion for Protective Order, ECF No. The parties ask the Court to sign a Protective Order that was drafted and agreed to by the parties.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "NEW U WOMEN’S CLINIC AND AESTHETICS, PLLC, a Washington Corporation, Defendant. 4:25-CV-05095-SAB ORDER DENYING MOTION FOR PROTECTIVE ORDER Before the Court is the parties’ Stipulated Motion for Protective Order, ECF No. The parties ask the Court to sign a Protective Order that was drafted and agreed to by the parties. It is this Court’s practice to not enter general Protective Orders that simply set forth the parties’ agreement for handling “confidential” materials. The parties are free to contract between themselves regarding disclosure of information produced in discovery and pursue appropriate remedies in the event of breach; however, the Court will not be party to such an agreement.…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-22",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
@@ -291793,6 +292632,126 @@
     "tags": [],
     "textAttemptedAt": "2026-12-21",
     "addedAt": "2026-12-03"
+  },
+  {
+    "id": "nara-716224289",
+    "title": "Iraq: Use of Force [2]",
+    "agency": "OTHER",
+    "collection": "iraq-afghanistan",
+    "topics": [
+      "iraq-afghanistan"
+    ],
+    "docDate": null,
+    "releaseDate": "",
+    "originalUrl": "https://catalog.archives.gov/id/716224289",
+    "sourceName": "National Archives Catalog",
+    "language": "English",
+    "summary": "",
+    "pages": [],
+    "entities": [],
+    "tags": [],
+    "addedAt": "2026-12-22",
+    "textAttemptedAt": "2026-12-22"
+  },
+  {
+    "id": "nara-716224303",
+    "title": "Iraq",
+    "agency": "OTHER",
+    "collection": "iraq-afghanistan",
+    "topics": [
+      "iraq-afghanistan"
+    ],
+    "docDate": null,
+    "releaseDate": "",
+    "originalUrl": "https://catalog.archives.gov/id/716224303",
+    "sourceName": "National Archives Catalog",
+    "language": "English",
+    "summary": "",
+    "pages": [],
+    "entities": [],
+    "tags": [],
+    "addedAt": "2026-12-22",
+    "textAttemptedAt": "2026-12-22"
+  },
+  {
+    "id": "nara-716224305",
+    "title": "Iraq Study Group",
+    "agency": "OTHER",
+    "collection": "iraq-afghanistan",
+    "topics": [
+      "iraq-afghanistan"
+    ],
+    "docDate": null,
+    "releaseDate": "",
+    "originalUrl": "https://catalog.archives.gov/id/716224305",
+    "sourceName": "National Archives Catalog",
+    "language": "English",
+    "summary": "",
+    "pages": [],
+    "entities": [],
+    "tags": [],
+    "addedAt": "2026-12-22",
+    "textAttemptedAt": "2026-12-22"
+  },
+  {
+    "id": "nara-716224307",
+    "title": "Iraq",
+    "agency": "OTHER",
+    "collection": "iraq-afghanistan",
+    "topics": [
+      "iraq-afghanistan"
+    ],
+    "docDate": null,
+    "releaseDate": "",
+    "originalUrl": "https://catalog.archives.gov/id/716224307",
+    "sourceName": "National Archives Catalog",
+    "language": "English",
+    "summary": "",
+    "pages": [],
+    "entities": [],
+    "tags": [],
+    "addedAt": "2026-12-22",
+    "textAttemptedAt": "2026-12-22"
+  },
+  {
+    "id": "nara-716224955",
+    "title": "Senate Intel [Iraq's Weapons of Mass Destruction] [1]",
+    "agency": "SENATE",
+    "collection": "iraq-afghanistan",
+    "topics": [
+      "iraq-afghanistan"
+    ],
+    "docDate": null,
+    "releaseDate": "",
+    "originalUrl": "https://catalog.archives.gov/id/716224955",
+    "sourceName": "National Archives Catalog",
+    "language": "English",
+    "summary": "",
+    "pages": [],
+    "entities": [],
+    "tags": [],
+    "addedAt": "2026-12-22",
+    "textAttemptedAt": "2026-12-22"
+  },
+  {
+    "id": "nara-716225729",
+    "title": "Interrogation",
+    "agency": "OTHER",
+    "collection": "iraq-afghanistan",
+    "topics": [
+      "iraq-afghanistan"
+    ],
+    "docDate": null,
+    "releaseDate": "",
+    "originalUrl": "https://catalog.archives.gov/id/716225729",
+    "sourceName": "National Archives Catalog",
+    "language": "English",
+    "summary": "",
+    "pages": [],
+    "entities": [],
+    "tags": [],
+    "addedAt": "2026-12-22",
+    "textAttemptedAt": "2026-12-22"
   },
   {
     "id": "nara-7267741",
@@ -311969,8 +312928,19 @@
     "sourceName": "U.S. Department of War (war.gov/UFO)",
     "language": "English",
     "summary": "This is an FBI 302 interview conducted with a senior US intelligence official regarding his first-hand account of a UAP encounter at a US military facility. USPER relayed to FBI agents that he and other federal and state personnel conducted searches to where orbs had been previously seen. After searching the area with a helicopter, they found a “super-hot” orb hovering over the ground. The orb is reported to have travelled for 20 miles at a speed too fast for the helicopter in pursuit. An additional “swarm” of lights were seen moving in all directions. A total of four or five additional orbs were seen shortly thereafter for a short time, flaring up and then down. This pattern of four or five orbs flaring up, then down continued over the next thirty minutes across the area. The photos linked in the \"Related Media\" section are connected to a set of UAP encounters on a sensitive government testing installation in the Western US in 2025. These orb-like UAP were observed at various ranges by multiple, and in some cases simultaneous, government personnel and sensors. The linked narrative is an FBI-collected account from a senior U.S. intelligence community official who witnessed the UAP with the naked eye, while accompanied by two pilots under NVGs. Other pilots in separate aircraft, and ground-based observers with night vision, also witnessed UAP during the exercise. The photos of UAP underneath the helicopter are from this same set of observations, taken through night vision devices by ground-based personnel.",
-    "pages": [],
-    "entities": [],
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "(Note: Earlier that day the ffice completed a successful test of the at [SITE CODE NAME] ([COORDINATES]) on [FACILITY]. At 1751 hours [CALL SIGN 1] spotted-lar e cavern entrance ([COORDINATES]) and conducted a short orbit of the location At a roximately 2050 hours-[CALL SIGN 1] landed west of th~ mountains and dropped off [WITNESS 2) with [FEDERAL PARTNER 3] personnel. At 2052 hours [CALL SIGN 1] headed toward [SITE CODE NAME] to refuel. At approximately 2149 hours, [CALL SIGN 1] departed the search location to retu rn to base and received notification from LP/OP that -had-hits bearing - 4 miles out from their location. The JOC then provided coord ([COORDINATES]). [CALL SIGN 1] moved to intercept. At 2202 hours-[CALL SIGN 1] arrived at the aforementioned coordinates and spotted a possible aircraft on the horizon moving away to the west. LP/OP confirmed the sighting then relayed they spotted an orb under FUR and described as \"super-hot\" hovering at ground level before heading bearing-from LP/OP. LP/OP reported the orb was heading east and then south at a high rate of speed and then broke into two objects. LP/OP directed [CALL SIGN 1] to head south to [COORDINATES] to intercept."
+      },
+      {
+        "pageNumber": 2,
+        "text": "SECRET//NOFORN At 2207 hoursilllll JOC reported five [MILITARY AIRCRAFT] from were in the air space conducting a training mission. Once on station, [CALL SIGN 1] searched the location with FLIR, NVG, and the naked eye but did not locate the orb. LP/OP reported the orb ained elevation, came within ten feet of (CALL SIGN 1] and then headed east to [CALL SIGN 1] moved to intercept but LP/OP reported the orb continued southeast and estimated it to be past [ROAD NAME], some 20 miles from the current position at- [CALL SIGN 1], unable to match speed, broke off pursuit, however the co-pilot reported seeing under NVG something emerge from the two objects and then travel in a different direction and a high rate of speed. (CALL SIGN 1] remained at (COORDINATES] awaiting instructions when the pilots (NVG) and (WITNESS 1] (naked eye) spotting a swarm of Ii hts too many to count) moving in all directions but generally located west of and headed south. JOC relayed they contacted the [MILITARY AIRCRAFT] who were enroute to assist, eta two minutes. At 2227 hours. , (CALL SIGN 1] lost visual of the swarm. At approximately 2227 hours- (possible out of order), in proximity of (SITE CODE NAME] headed…"
+      }
+    ],
+    "entities": [
+      "Federal Bureau of Investigation"
+    ],
     "tags": [
       "UAP",
       "PURSUE",
@@ -311978,7 +312948,8 @@
       "release 1"
     ],
     "detail": "Release 1 · FBI · United States · Incident date: Late 2025",
-    "addedAt": "2026-12-21"
+    "addedAt": "2026-12-21",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
     "id": "pursue-western-us-event",
@@ -311996,7 +312967,16 @@
     "sourceName": "U.S. Department of War (war.gov/UFO)",
     "language": "English",
     "summary": "This document is a summary of statements by seven US PERSONs employed by the federal government who separately reported observing several unidentified anomalous phenomena in the western United States over the course of two days in 2023. The summary notes the US PERSONS reported four distinct categories of experiences, including observing “orbs launching other orbs” at a distance, observing a large stationary glowing orb at close estimated range, pursuing a large phenomenon near the ground, and observing a large, seemingly transparent phenomenon, reported to being akin to a “translucent kite.” Although there is no technical data directly associated with this report, contextual factors — such as these events sharing features with others reported to the All-domain Anomaly Resolution Office (AARO), the reporters’ credibility, and the potentially anomalous nature of the events themselves — combine to make this report among the most compelling within AARO’s current holdings.",
-    "pages": [],
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "“Orbs Launching Orbs” • Location: Western U.S. • Time of Day: Dusk (on two separate days) • Three teams of two federal law enforcement special agents each (USPER1 through USPER6) independently describe seeing orange “orbs” in the sky emit/launch smaller red “orbs” in groups of two to four, with three being the general consensus. This is stated to have occurred at least five times. Each time, the orange orb would appear, launch red orbs, then disappear. The orange orb was only visible for one or two seconds. The red orbs would generally move away from the orange “mother” orb in a horizontal path, but in a couple of instances, one red orb was stated to move “heading up at an angle,” while another witness stated sometimes the red orbs would “swoop down” after being launched from the larger orange orb. These events were witnessed by multiple teams from varying locations and vantage points over a two-day period. Due to the sequential nature of the events, it is not known whether there was a single orange “mother” orb that released the groups of red orbs or whether there were multiple orange orbs at play."
+      },
+      {
+        "pageNumber": 2,
+        "text": "“Large, Fiery Orb” • Location: Western U.S. • Time of Day: Dusk • Two federal law enforcement special agents (USPER5 and USPER6) witness a glowing orange orb at a distance of “approximately 500 - 600 meters,”* where it was perched close to a rock pinnacle. Size was difficult to determine, but it appeared to be similar in size to a “small helicopter cockpit.”** Witnesses were unable to clearly see any structure other than the glowing orb, though USPER6 noted that the object “did almost appear it might have had a small spindle or something connecting it from underneath to the rock formation.” Witnesses stated that the object did not emit any noticeable sound."
+      }
+    ],
     "entities": [],
     "tags": [
       "UAP",
@@ -312005,6 +312985,7 @@
       "release 1"
     ],
     "detail": "Release 1 · Department of War · Western United States · Incident date: 2023",
-    "addedAt": "2026-12-21"
+    "addedAt": "2026-12-21",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   }
 ]
