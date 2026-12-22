@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-21T16:41:34.323Z",
+  "generatedAt": "2026-12-22T01:14:28.530Z",
   "sources": [
     {
       "id": "govinfo-search",
       "ok": true,
-      "added": 483,
-      "detail": "9 topics × 2 sort orders"
+      "added": 767,
+      "detail": "15 topics × 2 sort orders"
     },
     {
       "id": "nara-catalog",
       "ok": true,
-      "added": 90,
-      "detail": "9 topic queries"
+      "added": 148,
+      "detail": "15 topic queries"
     },
     {
       "id": "govinfo-latest",
       "ok": true,
-      "added": 268,
+      "added": 696,
       "detail": "7 collection feeds"
     },
     {
@@ -27,13 +27,19 @@
     {
       "id": "pursue",
       "ok": true,
-      "added": 9
+      "added": 611,
+      "detail": "611 files and bundles listed"
     },
     {
       "id": "nara-uap-rg615",
-      "ok": false,
+      "ok": true,
+      "added": 50
+    },
+    {
+      "id": "nara-release-lists",
+      "ok": true,
       "added": 0,
-      "detail": "HTTP 502"
+      "detail": "45030 files listed"
     }
   ]
 }
