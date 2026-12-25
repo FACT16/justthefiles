@@ -48130,7 +48130,9 @@
       "sept-11",
       "fbi-files",
       "cold-war",
-      "iraq-afghanistan"
+      "iraq-afghanistan",
+      "surveillance",
+      "covid-19"
     ],
     "docDate": "2026-12-03",
     "releaseDate": "2026-12-03",
@@ -48408,6 +48410,42 @@
     ],
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source.",
     "addedAt": "2026-12-11"
+  },
+  {
+    "id": "gov-COMPS-18284",
+    "title": "To require the Attorney General to release all documents and records in possession of the Department of Justice relating to Jeffrey Epstein, and for other purposes.;Epstein Files…",
+    "agency": "OTHER",
+    "collection": "epstein",
+    "topics": [
+      "epstein"
+    ],
+    "docDate": "2026-12-17",
+    "releaseDate": "2026-12-17",
+    "originalUrl": "https://www.govinfo.gov/app/details/COMPS-18284",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, SECTION 1. This Act may be cited as the ‘‘Epstein Files Transparency Act’’. 2 Epstein Files Transparency Act owned, operated, or used by Jeffrey Epstein or any related en- tity.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "1 Epstein Files Transparency Act [Public Law 119–38] [As Amended Through P.L. 119–164, Enacted December 17, 2026] ø Currency: This publication is a compilation of the text of Public Law 119–38. It was last amended by the public law listed in the As Amended Through note above and below at the bottom of each page of the pdf version and reflects current law through the date of the enactment of the public law listed at https:// www.govinfo.gov/app/collection/comps/ ¿ ø Note: While this publication does not represent an official version of any Federal statute, substantial efforts have been made to ensure the accuracy of its contents. The official version of Federal law is found in the United States Statutes at Large and in the United States Code. The legal effect to be given to the Statutes at Large and the United States Code is established by statute (1 U.S.C. 112, 204). ¿ ø Currency: This publication is a compilation of the text of Public Law 119–38. It was last amended by the public law listed in the As Amended Through note above and below at the bottom of each page of the pdf version and reflects current law through the date of the enactment of the public law listed at https://…"
+      },
+      {
+        "pageNumber": 2,
+        "text": "2 Epstein Files Transparency Act owned, operated, or used by Jeffrey Epstein or any related en- tity. (4) Individuals, including government officials, named or referenced in connection with Epstein’s criminal activities, civil settlements, immunity or plea agreements, or investigatory proceedings. (5) Entities (corporate, nonprofit, academic, or govern- mental) with known or alleged ties to Epstein’s trafficking or financial networks. (6) Any immunity deals, non-prosecution agreements, plea bargains, or sealed settlements involving Epstein or his associ- ates. (7) Internal DOJ communications, including emails, memos, meeting notes, concerning decisions to charge, not charge, investigate, or decline to investigate Epstein or his as- sociates. (8) All communications, memoranda, directives, logs, or metadata concerning the destruction, deletion, alteration, misplacement, or concealment of documents, recordings, or electronic data related to Epstein, his associates, his detention and death, or any investigative files. (9) Documentation of Epstein’s detention or death, includ- ing incident reports, witness interviews, medical examiner files, autopsy reports, and written records…"
+      }
+    ],
+    "entities": [
+      "Jeffrey Epstein",
+      "Ghislaine Maxwell",
+      "Federal Bureau of Investigation",
+      "Department of Justice"
+    ],
+    "tags": [
+      "COMPS"
+    ],
+    "addedAt": "2026-12-25",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
     "id": "gov-COMPS-18369",
@@ -48740,7 +48778,9 @@
     "collection": "sept-11",
     "topics": [
       "sept-11",
-      "fbi-files"
+      "fbi-files",
+      "surveillance",
+      "covid-19"
     ],
     "docDate": "2026-09-30",
     "releaseDate": "2026-09-30",
