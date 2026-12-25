@@ -12284,6 +12284,38 @@
     "addedAt": "2026-12-15"
   },
   {
+    "id": "gov-BILLS-119hr11579ih",
+    "title": "Epstein Files Victim and Witness Protection Act of 2026",
+    "agency": "OTHER",
+    "collection": "epstein",
+    "topics": [
+      "epstein"
+    ],
+    "docDate": "2026-12-21",
+    "releaseDate": "2026-12-21",
+    "originalUrl": "https://www.govinfo.gov/app/details/BILLS-119hr11579ih",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, SECTION 1. This Act may be cited as the ``Epstein Files Victim and Witness Protection Act of 2026''. The amendments made by this Act shall take effect on the date of enactment of this Act and shall apply to any disclosure occurring on or after such date, regardless of the date on which the applicable record was created, obtained, or requested.…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, SECTION 1. SHORT TITLE. This Act may be cited as the ``Epstein Files Victim and Witness Protection Act of 2026''. SEC. 2. PROTECTION OF VICTIMS, WITNESSES, AND INNOCENT INDIVIDUALS. Section 2 of the Epstein Files Transparency Act (Public Law 119-38) is amended by adding at the end the following: ``(d) Mandatory Protection of Certain Information.-- ``(1) In general.--Notwithstanding any other provision of this Act, the Attorney General shall withhold or redact, prior to disclosure under this Act, any portion of a record that-- ``(A) contains personally identifiable information concerning a victim or alleged victim of sexual abuse, exploitation, or trafficking, unless such individual has provided informed, written consent to such disclosure; ``(B) identifies an individual who furnished information to, cooperated with, or otherwise assisted a Federal, State, or local law enforcement agency in connection with an investigation described in subsection (a), where disclosure would reasonably be expected to endanger such individual or constitute an unwarranted invasion of personal privacy; ``(C) identifies an individual whose inclusion in such record is incidental, unrelated to the criminal conduct under investigation, or attributable solely to an allegation for which the Attorney General has determined there is no credible corroborating evidence; or ``(D) contains…"
+      }
+    ],
+    "entities": [
+      "Jeffrey Epstein",
+      "Federal Bureau of Investigation",
+      "Department of Justice"
+    ],
+    "tags": [
+      "BILLS"
+    ],
+    "addedAt": "2026-12-25",
+    "excerptOnly": true,
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-BILLS-119hr1520eah",
     "title": "Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027; Further Surface Transportation Extension Act of 2026;…",
     "agency": "OTHER",
@@ -50870,7 +50902,7 @@
       "committee print"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-CPRT-86SPRT47228",
@@ -51035,7 +51067,7 @@
       "committee print"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-CPRT-88SPRT86945",
@@ -51683,7 +51715,7 @@
       "committee print"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-CPRT-93HPRT90714",
@@ -52390,7 +52422,7 @@
       "committee print"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-CPRT-95HPRT23874O",
@@ -52412,7 +52444,7 @@
       "committee print"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-CPRT-95HPRT28301",
@@ -52478,7 +52510,7 @@
       "committee print"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-CPRT-95HPRT32500",
@@ -52533,7 +52565,7 @@
       "committee print"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-CPRT-95HPRT81481",
@@ -52666,7 +52698,7 @@
       "committee print"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-CPRT-95HPRT90454O",
@@ -52688,7 +52720,7 @@
       "committee print"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-CPRT-95HPRT90699",
@@ -52711,7 +52743,7 @@
       "CPRT"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-CPRT-95HPRT91487",
@@ -52733,7 +52765,7 @@
       "committee print"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-CPRT-95SPRT81100",
@@ -52913,7 +52945,7 @@
       "CPRT"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-CPRT-95SPRT90889",
@@ -52935,7 +52967,7 @@
       "committee print"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-CPRT-96HPRT40854",
@@ -52957,7 +52989,7 @@
       "committee print"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-CPRT-96HPRT44542O",
@@ -52979,7 +53011,7 @@
       "CPRT"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-CPRT-96HPRT45447",
@@ -53001,7 +53033,7 @@
       "committee print"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-CPRT-96HPRT51440",
@@ -57860,7 +57892,7 @@
       "CRECB"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-CRECB-2008-pt8",
@@ -59281,7 +59313,7 @@
       "CRPT"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-CRPT-118hrpt53",
@@ -63815,6 +63847,34 @@
     "excerptOnly": true,
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source.",
     "addedAt": "2026-12-17"
+  },
+  {
+    "id": "gov-CRPT-119hrpt899",
+    "title": "IN THE MATTER OF ALLEGATIONS RELATING TO REPRESENTATIVE MIKE COLLINS",
+    "agency": "SENATE",
+    "collection": "latest",
+    "topics": [
+      "latest"
+    ],
+    "docDate": "2026-11-24",
+    "releaseDate": "2026-11-24",
+    "originalUrl": "https://www.govinfo.gov/app/details/CRPT-119hrpt899",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "Rust, Chief Counsel / Staff Director Brittney Pescatore, Director of Investigations Jordan Downs, Chief of Staff to the Chairman David Arrojo, Counsel to the Ranking Member Sydney R. McCumber, Clerk, House of Representatives, Washington, DC. McCumber: Pursuant to clauses 3(a)(2) and 3(b) of Rule XI of the Rules of the House of Representatives, we herewith transmit the attached report, ``In the Matter of Allegations Relating to Representative Mike…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "Rust, Chief Counsel / Staff Director Brittney Pescatore, Director of Investigations Jordan Downs, Chief of Staff to the Chairman David Arrojo, Counsel to the Ranking Member Sydney R. Bellwoar, Senior Counsel Christine E. Gwinn, Counsel Peyton Wilmer, Senior Investigative Clerk LETTER OF TRANSMITTAL ---------- House of Representatives, Committee on Ethics, Washington, DC, November 24, 2026. Hon. Kevin F. McCumber, Clerk, House of Representatives, Washington, DC. Dear Mr. McCumber: Pursuant to clauses 3(a)(2) and 3(b) of Rule XI of the Rules of the House of Representatives, we herewith transmit the attached report, ``In the Matter of Allegations Relating to Representative Mike Collins.'' Sincerely, Michael Guest, Chairman. Mark DeSauliner, Ranking Member. C O N T E N T S ---------- Page I. INTRODUCTION.....................................................1 II. PROCEDURAL HISTORY...............................................2 III. RELEVANT LAWS, RULES, AND OTHER APPLICABLE STANDARDS OF CONDUCT..3 IV. FACTUAL BACKGROUND...............................................8 A. Allegations Related to Witness 1.................... 8 B. Allegations Related to the Chief of Staff........... 11 V. FINDINGS........................................................13 A. The Committee found substantial evidence that Witness 1's internships violated House Rules related to paid interns and that Representative Collins' congressional office accepted improper voluntary…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "committee report"
+    ],
+    "addedAt": "2026-12-25",
+    "excerptOnly": true,
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
     "id": "gov-CRPT-119hrpt900",
@@ -103294,7 +103354,7 @@
       "GOVPUB"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-GOVPUB-Y4_P84_10-09c9d64cff7fbd89e034d46369703eb8",
@@ -107141,7 +107201,7 @@
       "committee print"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-GPO-CPUB-108spub27",
@@ -107234,7 +107294,7 @@
       "GPO;SJOURNAL"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-GPO-CPUB-117spub11",
@@ -109264,7 +109324,7 @@
       "committee print"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-GPO-J6-DOC-CTRL0000050180",
@@ -109370,7 +109430,7 @@
       "committee print"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-GPO-J6-DOC-CTRL0000060351",
@@ -109550,7 +109610,7 @@
       "committee print"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-GPO-J6-DOC-CTRL0000070377",
@@ -110490,7 +110550,7 @@
       "committee print"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-GPO-J6-TRANSCRIPT-CTRL0000034889",
@@ -110613,7 +110673,7 @@
       "committee print"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-GPO-J6-TRANSCRIPT-CTRL0000042648",
@@ -110723,7 +110783,7 @@
       "committee print"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-GPO-J6-TRANSCRIPT-CTRL0000061471",
@@ -110778,7 +110838,7 @@
       "committee print"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-GPO-J6-TRANSCRIPT-CTRL0000082302",
@@ -110994,7 +111054,7 @@
       "committee print"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-GPO-J6-TRANSCRIPT-CTRL0000916055",
@@ -111273,7 +111333,7 @@
       "committee print"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-GPO-J6-WEB-CTRL0000922934",
@@ -111295,7 +111355,7 @@
       "committee print"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-GPO-J6-WEB-CTRL0000922936",
@@ -111361,7 +111421,7 @@
       "committee print"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-GPO-J6-WEB-CTRL0000931140",
@@ -118104,7 +118164,7 @@
       "PPP"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-PPP-1962-book1",
@@ -118128,7 +118188,7 @@
       "PPP"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-PPP-1963-book1",
@@ -118152,7 +118212,7 @@
       "PPP"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-PPP-2009-book2",
@@ -118751,7 +118811,7 @@
       "SERIALSET;CDOC"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-00518_00_00-008-0048-0000",
@@ -119550,7 +119610,7 @@
       "SERIALSET;CDOC"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-01430_00_00-001-0000-0000",
@@ -119625,7 +119685,7 @@
       "SERIALSET;CDOC;ANNUALREP"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-01452_00_00-003-0005-0000",
@@ -119942,7 +120002,7 @@
       "SERIALSET;CDOC;ANNUALREP"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-01724_00_00-003-0046-0000",
@@ -119986,7 +120046,7 @@
       "SERIALSET;CRPT"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-01745_00_00-002-0001-0002",
@@ -120052,7 +120112,7 @@
       "SERIALSET;CDOC;ANNUALREP"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-01774_00_00-001-0000-0000",
@@ -120217,7 +120277,7 @@
       "SERIALSET;CDOC"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-01891_00_00-002-0054-0000",
@@ -120637,7 +120697,7 @@
       "SERIALSET;CDOC"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-02311_00_00-012-0025-0000",
@@ -120778,7 +120838,7 @@
       "SERIALSET;CDOC;ANNUALREP"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-02408_00_00-002-0021-0000",
@@ -120800,7 +120860,7 @@
       "SERIALSET;CDOC"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-02419_00_00-002-0273-0000",
@@ -120822,7 +120882,7 @@
       "SERIALSET;CDOC"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-02438_00_00-150-1178-0000",
@@ -120946,7 +121006,7 @@
       "SERIALSET;CDOC;ANNUALREP"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-02493_00_00-003-0156-0000",
@@ -121056,7 +121116,7 @@
       "SERIALSET;CDOC;ANNUALREP"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-02582_00_00-002-0600-0002",
@@ -121078,7 +121138,7 @@
       "SERIALSET;CDOC;ANNUALREP"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-02615_00_00-025-0054-0000",
@@ -121799,7 +121859,7 @@
       "SERIALSET;HJOURNAL"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-03198_00_00-002-0001-0002",
@@ -121997,7 +122057,7 @@
       "SERIALSET;CDOC;ANNUALREP"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-03457_00_00-224-0224-0000",
@@ -122182,7 +122242,7 @@
       "SERIALSET;CDOC;ANNUALREP"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-03694_00_00-001-0483-0000",
@@ -122227,7 +122287,7 @@
       "SERIALSET;CDOC;ANNUALREP"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-03728_00_00-004-0034-0000",
@@ -122271,7 +122331,7 @@
       "SERIALSET;CDOC"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-03766_00_00-001-0005-0001",
@@ -122337,7 +122397,7 @@
       "SERIALSET;CDOC;ANNUALREP"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-03826_00_00-001-0296-0000",
@@ -122595,7 +122655,7 @@
       "SERIALSET;CDOC;ANNUALREP"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-04165_00_00-001-0380-0002",
@@ -122617,7 +122677,7 @@
       "SERIALSET;CDOC;ANNUALREP"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-04176_00_00-002-0222-0000",
@@ -122899,7 +122959,7 @@
       "SERIALSET;CDOC"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-04802_00_00-001-0005-0003",
@@ -124973,7 +125033,7 @@
       "SERIALSET;CDOC"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-05406_00_00-001-0769-0000",
@@ -125105,7 +125165,7 @@
       "SERIALSET;CDOC"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-05957_00_00-002-1002-0000",
@@ -125733,7 +125793,7 @@
       "SERIALSET;CDOC;ANNUALREP"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-07341_00_00-002-0856-0000",
@@ -125865,7 +125925,7 @@
       "SERIALSET;CDOC;ANNUALREP"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-07585_00_00-048-1716-0000",
@@ -125919,7 +125979,7 @@
       "SERIALSET;SJOURNAL"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-07590_00_00-190-0286-0001",
@@ -126228,7 +126288,7 @@
       "SERIALSET;CDOC;ANNUALREP"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-07864_00_00-002-0995-0000",
@@ -126865,7 +126925,7 @@
       "SERIALSET;CDOC"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-08898_00_00-097-0302-0000",
@@ -127019,7 +127079,7 @@
       "SERIALSET;CDOC;ANNUALREP"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-09251_00_00-039-0200-0000",
@@ -127462,7 +127522,7 @@
       "SERIALSET;CDOC;ANNUALREP"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-09639_00_00-002-0317-0000",
@@ -127844,7 +127904,7 @@
       "SERIALSET;SJOURNAL"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-09779_05_00-002-1273-0003",
@@ -127866,7 +127926,7 @@
       "SERIALSET;CRPT"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-09796_00_00-002-0192-0000",
@@ -128049,7 +128109,7 @@
       "SERIALSET;CDOC"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-09927_00_00-008-0075-0000",
@@ -128622,7 +128682,7 @@
       "SERIALSET;CDOC;BUDGET"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-10138_00_00-002-0006-0002",
@@ -128688,7 +128748,7 @@
       "SERIALSET;CDOC;ANNUALREP"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-10225_02_00-002-0381-0002",
@@ -128842,7 +128902,7 @@
       "SERIALSET;CDOC;ANNUALREP"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-10557_00_00-040-1163-0000",
@@ -129289,7 +129349,7 @@
       "SERIALSET;CDOC;BUDGET"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-11065_01_00-002-0779-0001",
@@ -129311,7 +129371,7 @@
       "SERIALSET;CDOC"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-11086_00_00-002-0502-0000",
@@ -129333,7 +129393,7 @@
       "SERIALSET;CDOC"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-11191_00_00-002-0006-0000",
@@ -129355,7 +129415,7 @@
       "SERIALSET;CDOC"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-11332_00_00-001-0000-0000",
@@ -129506,7 +129566,7 @@
       "SERIALSET;CDOC;ANNUALREP"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-11555_00_00-002-0009-0000",
@@ -129572,7 +129632,7 @@
       "SERIALSET;SJOURNAL"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-11622_00_00-002-0271-0000",
@@ -129594,7 +129654,7 @@
       "SERIALSET;CDOC;ANNUALREP"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-11650_00_00-002-0277-0001",
@@ -129799,7 +129859,7 @@
       "SERIALSET;CDOC;BUDGET"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-12706_02_00-002-0049-0000",
@@ -129821,7 +129881,7 @@
       "SERIALSET;CDOC"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-12710_06_00-023-1763-0000",
@@ -129938,7 +129998,7 @@
       "SERIALSET;CDOC"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-12738_02_00-002-0335-0002",
@@ -129982,7 +130042,7 @@
       "SERIALSET;CDOC"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-12765_01_00-047-0090-0000",
@@ -130037,7 +130097,7 @@
       "SERIALSET;CDOC"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-12766_06_00-002-0197-0000",
@@ -130059,7 +130119,7 @@
       "SERIALSET;CDOC"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-12773_01_00-002-0004-0001",
@@ -130081,7 +130141,7 @@
       "SERIALSET;CDOC"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-12834_05_00-011-0617-0000",
@@ -130103,7 +130163,7 @@
       "SERIALSET;CRPT"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-12837_04_00-049-0643-0000",
@@ -130158,7 +130218,7 @@
       "SERIALSET;CRPT"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-12851_03_00-002-0064-0000",
@@ -130180,7 +130240,7 @@
       "SERIALSET;CDOC"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-12851_04_00-002-0083-0000",
@@ -130202,7 +130262,7 @@
       "SERIALSET;CDOC"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-12881_01_00-001-0000-0000",
@@ -131272,7 +131332,7 @@
       "SERIALSET;CRPT"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-12905_00_00-002-0228-0001",
@@ -131294,7 +131354,7 @@
       "SERIALSET;CDOC"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-12945_05_00-002-0183-0000",
@@ -131316,7 +131376,7 @@
       "SERIALSET;CDOC"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-12971_03_00-039-0823-0000",
@@ -131439,7 +131499,7 @@
       "SERIALSET;CRPT"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-12976_08_00-002-1633-0000",
@@ -131684,7 +131744,7 @@
       "SERIALSET;CRPT"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-13446_00_00-002-0022-0000",
@@ -131985,7 +132045,7 @@
       "SERIALSET;CDOC"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-13471_00_00-001-0000-0000",
@@ -134106,7 +134166,7 @@
       "SERIALSET;CRPT"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-13566_00_00-001-0000-0000",
@@ -134301,7 +134361,7 @@
       "SERIALSET;CDOC"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-13594_00_00-001-0000-0000",
@@ -134394,7 +134454,7 @@
       "SERIALSET;CDOC"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-13612_00_00-002-0017-0000",
@@ -136221,7 +136281,7 @@
       "SERIALSET;CRPT"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-13731_00_00-002-0011-0000",
@@ -136298,7 +136358,7 @@
       "SERIALSET;CRPT"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-13740_00_00-002-0216-0000",
@@ -136320,7 +136380,7 @@
       "SERIALSET;CRPT"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-13741_00_00-002-0216-0000",
@@ -136342,7 +136402,7 @@
       "SERIALSET;CRPT"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-13742_00_00-002-0216-0000",
@@ -136364,7 +136424,7 @@
       "SERIALSET;CRPT"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-13743_00_00-002-0216-0000",
@@ -136386,7 +136446,7 @@
       "SERIALSET;CRPT"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-13744_00_00-002-0216-0000",
@@ -136408,7 +136468,7 @@
       "SERIALSET;CRPT"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-13745_00_00-002-0216-0000",
@@ -136430,7 +136490,7 @@
       "SERIALSET;CRPT"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-13747_00_00-002-0216-0000",
@@ -136452,7 +136512,7 @@
       "SERIALSET;CRPT"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-13748_00_00-002-0216-0000",
@@ -136474,7 +136534,7 @@
       "SERIALSET;CRPT"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-13749_00_00-002-0216-0000",
@@ -136496,7 +136556,7 @@
       "SERIALSET;CRPT"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-13750_00_00-002-0216-0000",
@@ -136518,7 +136578,7 @@
       "SERIALSET;CRPT"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-13751_00_00-002-0216-0000",
@@ -136540,7 +136600,7 @@
       "SERIALSET;CRPT"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-13752_00_00-002-0216-0000",
@@ -136562,7 +136622,7 @@
       "SERIALSET;CRPT"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-13753_00_00-002-0216-0000",
@@ -136584,7 +136644,7 @@
       "SERIALSET;CRPT"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-13754_00_00-002-0216-0000",
@@ -136606,7 +136666,7 @@
       "SERIALSET;CRPT"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-13755_00_00-002-0216-0000",
@@ -136628,7 +136688,7 @@
       "SERIALSET;CRPT"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-13756_00_00-002-0216-0000",
@@ -136650,7 +136710,7 @@
       "SERIALSET;CRPT"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-13758_00_00-002-0216-0000",
@@ -136672,7 +136732,7 @@
       "SERIALSET;CRPT"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-13759_00_00-002-0216-0000",
@@ -136694,7 +136754,7 @@
       "SERIALSET;CRPT"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-13760_00_00-002-0216-0000",
@@ -136716,7 +136776,7 @@
       "SERIALSET;CRPT"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-13762_00_00-002-0216-0000",
@@ -136738,7 +136798,7 @@
       "SERIALSET;CRPT"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-13763_00_00-002-0216-0000",
@@ -136760,7 +136820,7 @@
       "SERIALSET;CRPT"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-13764_00_00-002-0216-0000",
@@ -136782,7 +136842,7 @@
       "SERIALSET;CRPT"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-13765_00_00-002-0216-0000",
@@ -136804,7 +136864,7 @@
       "SERIALSET;CRPT"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-13766_00_00-002-0216-0000",
@@ -136826,7 +136886,7 @@
       "SERIALSET;CRPT"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-13767_00_00-002-0216-0000",
@@ -136848,7 +136908,7 @@
       "SERIALSET;CRPT"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-13768_00_00-002-0216-0000",
@@ -136870,7 +136930,7 @@
       "SERIALSET;CRPT"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-13769_00_00-002-0216-0000",
@@ -136892,7 +136952,7 @@
       "SERIALSET;CRPT"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-13770_00_00-002-0216-0000",
@@ -136914,7 +136974,7 @@
       "SERIALSET;CRPT"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-13771_00_00-002-0216-0000",
@@ -136936,7 +136996,7 @@
       "SERIALSET;CRPT"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-13772_00_00-002-0216-0000",
@@ -136958,7 +137018,7 @@
       "SERIALSET;CRPT"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-13774_00_00-002-0216-0000",
@@ -136980,7 +137040,7 @@
       "SERIALSET;CRPT"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-13777_00_00-008-0007-0000",
@@ -137348,7 +137408,7 @@
       "SERIALSET;CRPT"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-13844_00_00-002-0498-0000",
@@ -137371,7 +137431,7 @@
       "SERIALSET;CRPT"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-13849_00_00-001-0000-0000",
@@ -138016,7 +138076,7 @@
       "SERIALSET;CRPT"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-13869_00_00-003-0152-0000",
@@ -138377,7 +138437,7 @@
       "SERIALSET;CRPT"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-13908_00_00-011-1124-0000",
@@ -138443,7 +138503,7 @@
       "SERIALSET;CDOC"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-13916_00_00-002-0018-0000",
@@ -140054,7 +140114,7 @@
       "SERIALSET;CDOC;BUDGET"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-14068_00_00-004-0141-0000",
@@ -140110,7 +140170,7 @@
       "SERIALSET;CDOC"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-14092_00_00-002-0021-0000",
@@ -140794,7 +140854,7 @@
       "SERIALSET;CRPT"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-14102_00_00-001-0000-0000",
@@ -140869,7 +140929,7 @@
       "SERIALSET;CRPT"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-14160_00_00-028-0087-0000",
@@ -141091,7 +141151,7 @@
       "SERIALSET;CDOC"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-14220_00_00-002-0022-0000",
@@ -141605,7 +141665,7 @@
       "SERIALSET;CDOC"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-SERIALSET-14251_00_00-003-0339-0000",
@@ -141627,7 +141687,7 @@
       "SERIALSET;CDOC"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-STATUTE-112",
@@ -141649,7 +141709,7 @@
       "STATUTE"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-STATUTE-117",
@@ -141780,7 +141840,7 @@
       "STATUTE"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-STATUTE-128",
@@ -141870,7 +141930,7 @@
       "STATUTE"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-STATUTE-138",
@@ -143142,6 +143202,33 @@
       "federal court opinion"
     ],
     "addedAt": "2026-10-30",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-azd-2_26-cv-02938",
+    "title": "Raker v. United States Department of Health and Human Services et al",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-23",
+    "releaseDate": "2026-12-23",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-azd-2_26-cv-02938",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "United States Department of Health and Human Services, et al., Defendants. CV-26-02938-PHX-JAT ORDER Pending before the Court is Plaintiff’s application to proceed in forma pauperis. Ability to Pay “There is no formula set forth by statute, regulation, or case law to determine when someone is poor enough to earn IFP status.” Escobedo v.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "United States Department of Health and Human Services, et al., Defendants. CV-26-02938-PHX-JAT ORDER Pending before the Court is Plaintiff’s application to proceed in forma pauperis. Ability to Pay “There is no formula set forth by statute, regulation, or case law to determine when someone is poor enough to earn IFP status.” Escobedo v. “An affidavit in support of an IFP application is sufficient where it alleges that the affiant cannot pay the court costs and still afford the necessities of life.” Id . at 1234 (citing Adkins v. Screening – 28 U.S.C. § 1915(e)(2) Congress provided with respect to in forma pauperis cases that a district court “shall dismiss the case at any time if the court…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-25",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
@@ -208078,6 +208165,33 @@
     "addedAt": "2026-12-20"
   },
   {
+    "id": "gov-USCOURTS-casd-3_26-cr-04966",
+    "title": "USA v. Li",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-23",
+    "releaseDate": "2026-12-23",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-casd-3_26-cr-04966",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "(For Offenses Committed On or After November 1, 1987) Shaoer Li Case Number: 26cr4966-JAC Erik Bruner REGISTRATION NO. 56888506 Defendant’s Attorney ☐ _ The Defendant: ☒ pleaded guilty to count(s) 1 of the Information ☐ was found guilty on count(s) after a plea of not guilty. IT IS ORDERED that the defendant shall notify the United States Attorney for this district within 30 days of any change of name, residence, or mailing address until all fines,…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "(For Offenses Committed On or After November 1, 1987) Shaoer Li Case Number: 26cr4966-JAC Erik Bruner REGISTRATION NO. 56888506 Defendant’s Attorney ☐ _ The Defendant: ☒ pleaded guilty to count(s) 1 of the Information ☐ was found guilty on count(s) after a plea of not guilty. IT IS ORDERED that the defendant shall notify the United States Attorney for this district within 30 days of any change of name, residence, or mailing address until all fines, restitution, costs, and special assessments imposed by this judgment are fully paid. If ordered to pay restitution, the defendant shall notify the court and United States Attorney of any material change in the defendant’s economic circumstances.…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-25",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-casd-3_26-cr-10041",
     "title": "USA v. Lizarraga-Soto",
     "agency": "COURT",
@@ -214382,6 +214496,33 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-USCOURTS-flsd-1_25-cv-24769",
+    "title": "Fernandez v. Warden Heuett",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-23",
+    "releaseDate": "2026-12-23",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-flsd-1_25-cv-24769",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "Petitioner alleges that the Federal Bureau of Prisons (“BOP”) has deemed him ineligible for a sentence reduction upon his completion of the Residential Drug Abuse Program (“RDAP”) because he was convicted of being a felon in possession of a firearm under 18 U.S.C. § 922(g)(1), [ECF No. The Court has considered the Petition, Respondent’s Response to the Court’s Order to Show Cause, [ECF No. Because the BOP has the authority to exclude Petitioner from…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "Petitioner alleges that the Federal Bureau of Prisons (“BOP”) has deemed him ineligible for a sentence reduction upon his completion of the Residential Drug Abuse Program (“RDAP”) because he was convicted of being a felon in possession of a firearm under 18 U.S.C. § 922(g)(1), [ECF No. The Court has considered the Petition, Respondent’s Response to the Court’s Order to Show Cause, [ECF No. Because the BOP has the authority to exclude Petitioner from receiving a sentence reduction based on his crime of conviction, the Petition is DENIED . BACKGROUND After pleading guilty to conspiracy to distribute and possess with intent to distribute fentanyl and fentanyl analogues in violation of 21…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-25",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-flsd-1_25-cv-25715",
     "title": "Sukhram v. Carnival Corporation",
     "agency": "COURT",
@@ -218710,6 +218851,33 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-USCOURTS-ilsd-3_25-cv-01344",
+    "title": "Griffin v. Myers et al",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-23",
+    "releaseDate": "2026-12-23",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-ilsd-3_25-cv-01344",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "OF CORRECTIONS, ) LAWRENCE CORRECTIONAL CENTER, ) and WEXFORD HEALTH SOURCES, ) ) Defendants. ) MEMORANDUM AND ORDER YANDLE, Chief District Judge: Plaintiff Matthew James Griffin, an inmate of the Illinois Department of Corrections (“IDOC”) currently incarcerated at Lawrence Correctional Center, filed the instant Complaint pursuant to 42 U.S.C. § 1983, the Americans with Disabilities Act (“ADA”), 42 U.S.C. § 12101 et seq ., and the Rehabilitation Act…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "OF CORRECTIONS, ) LAWRENCE CORRECTIONAL CENTER, ) and WEXFORD HEALTH SOURCES, ) ) Defendants. ) MEMORANDUM AND ORDER YANDLE, Chief District Judge: Plaintiff Matthew James Griffin, an inmate of the Illinois Department of Corrections (“IDOC”) currently incarcerated at Lawrence Correctional Center, filed the instant Complaint pursuant to 42 U.S.C. § 1983, the Americans with Disabilities Act (“ADA”), 42 U.S.C. § 12101 et seq ., and the Rehabilitation Act (“RA”), 29 U.S.C. § 701, et seq . Plaintiff seeks monetary and injunctive relief for the alleged denial of medical care and accommodations for his chronic bilateral shoulder dysfunction at Lawrence Correctional Center. The Complaint is now…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-25",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-ilsd-3_25-cv-01403",
     "title": "Case Name in Social Security Case - Unavailable",
     "agency": "COURT",
@@ -219848,6 +220016,33 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-USCOURTS-insd-4_23-cv-00170",
+    "title": "PADILLA v. DIAZ et al",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-23",
+    "releaseDate": "2026-12-23",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-insd-4_23-cv-00170",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "4:23-cv-00170-SEB-KMB ) HUGO DIAZ, et al., ) ) Defendants. ) ORDER ON MOTION FOR DEFAULT JUDGMENT OF SUM CERTAIN Plaintiff Jonathan Padilla, proceeding pro se , filed his complaint against Defendants Hugo Diaz and Huge Music Group, LLC, seeking damages stemming from a failed business deal under breach of contract, account stated, and unjust enrichment theories. Other than returning an executed waiver of service, Mr. Diaz has not otherwise responded or…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "4:23-cv-00170-SEB-KMB ) HUGO DIAZ, et al., ) ) Defendants. ) ORDER ON MOTION FOR DEFAULT JUDGMENT OF SUM CERTAIN Plaintiff Jonathan Padilla, proceeding pro se , filed his complaint against Defendants Hugo Diaz and Huge Music Group, LLC, seeking damages stemming from a failed business deal under breach of contract, account stated, and unjust enrichment theories. Other than returning an executed waiver of service, Mr. Diaz has not otherwise responded or defended this case; thus, on February 28, 2024, the clerk entered default against him. A clerk's entry of default was also entered against Huge Music Group on that same date for failure to respond or defend. However, on July 19, 2024, the…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-25",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-insd-4_26-cv-00272",
     "title": "Case Name in Immigration Case - Unavailable",
     "agency": "COURT",
@@ -220144,6 +220339,33 @@
       "federal court opinion"
     ],
     "addedAt": "2026-10-29",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-ksd-2_26-cv-02501",
+    "title": "Flowers et al v. Dupree et al",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-23",
+    "releaseDate": "2026-12-23",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-ksd-2_26-cv-02501",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "For reasons stated below, the Court overrules both motions. Preliminary Injunction Standards The purpose of a preliminary injunction is “to preserve the status quo pending the outcome of the case.” Tri–State Generation & Transmission Ass’n, Inc. v. Shoshone River Power, Inc., 805 F.2d 351, 355 (10th Cir.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "For reasons stated below, the Court overrules both motions. Preliminary Injunction Standards The purpose of a preliminary injunction is “to preserve the status quo pending the outcome of the case.” Tri–State Generation & Transmission Ass’n, Inc. v. Shoshone River Power, Inc., 805 F.2d 351, 355 (10th Cir. In issuing a preliminary injunction, a court is primarily attempting to preserve the power to render a meaningful decision on the merits. Because a preliminary injunction is an extraordinary remedy, the right to relief must be clear and unequivocal. To obtain a preliminary injunction, the movant must establish that (1) she will suffer irreparable injury unless the preliminary injunction…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-25",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
@@ -226818,6 +227040,33 @@
     "addedAt": "2026-11-26"
   },
   {
+    "id": "gov-USCOURTS-mdd-1_24-cv-00504",
+    "title": "Oglesby v. Bailey et al",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-23",
+    "releaseDate": "2026-12-23",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-mdd-1_24-cv-00504",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "BAH-24-504 WILLIAM BAILEY, and * MARYLAND ATTORNEY GENERAL, * Respondents. *** MEMORANDUM OPINION Self-represented Petitioner, Howard Keith Oglesby, filed a Petition for a Writ of Habeas Corpus pursuant to 28 U.S.C. § 2254 in which he challenges the validity of his convictions and sentence in the Circuit Court for Queen Anne’s County, Maryland, for possession with the intent to distribute cocaine and possession of a firearm during a drug trafficking…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "BAH-24-504 WILLIAM BAILEY, and * MARYLAND ATTORNEY GENERAL, * Respondents. *** MEMORANDUM OPINION Self-represented Petitioner, Howard Keith Oglesby, filed a Petition for a Writ of Habeas Corpus pursuant to 28 U.S.C. § 2254 in which he challenges the validity of his convictions and sentence in the Circuit Court for Queen Anne’s County, Maryland, for possession with the intent to distribute cocaine and possession of a firearm during a drug trafficking crime. Upon review of the submitted materials, the Court finds that no hearing is necessary. 2025); Rules 1(b) and 8(a), Rules Governing Section 2254 Cases in the United States District Courts . For the reasons set forth below, the Petition will…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-25",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-mdd-1_24-cv-00941",
     "title": "In the Matter of the Petition of Grace Ocean Private Limited et al for Exoneration from or Limitation of Liability",
     "agency": "COURT",
@@ -227162,6 +227411,33 @@
       "federal court opinion"
     ],
     "addedAt": "2026-11-27",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-mdd-1_25-cv-01704",
+    "title": "Melendez v. Commissioner, Social Security",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-22",
+    "releaseDate": "2026-12-22",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-mdd-1_25-cv-01704",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "Miller United States Magistrate Judge 101 West Lombard Street Baltimore, Maryland 21201 MDD_DRMChambers@mdd.uscourts.gov (410) 962-7770 \u0003 December 22, 2026 LETTER OPINION Re: Melendez v. 1:25-cv-01704-DRM Dear Counsel: Plaintiff has filed a Motion for Attorney Fees under the Social Security Act (“Act”), 42 U.S.C. § 406(b), for the net amount of $15,190.00 ($20,399.81 less $2,805.81 in fees already received and reimbursable to Plaintiff). The Commissioner…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "Miller United States Magistrate Judge 101 West Lombard Street Baltimore, Maryland 21201 MDD_DRMChambers@mdd.uscourts.gov (410) 962-7770 \u0003 December 22, 2026 LETTER OPINION Re: Melendez v. 1:25-cv-01704-DRM Dear Counsel: Plaintiff has filed a Motion for Attorney Fees under the Social Security Act (“Act”), 42 U.S.C. § 406(b), for the net amount of $15,190.00 ($20,399.81 less $2,805.81 in fees already received and reimbursable to Plaintiff). The Commissioner has responded neither supporting nor opposing the motion. For the reasons set forth below, Plaintiff’s motion for attorney’s fees will be GRANTED IN PART. This Court previously awarded Plaintiff’s attorney, George C. Piemonte, Esq.,…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-25",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
@@ -228491,6 +228767,35 @@
     "addedAt": "2026-12-04"
   },
   {
+    "id": "gov-USCOURTS-mdd-8_23-cv-00435",
+    "title": "Reline America, LLC et al v. Noll et al",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-23",
+    "releaseDate": "2026-12-23",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-mdd-8_23-cv-00435",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "PX 23-00435 CHRISTIAN NOLL, et al. , * Defendants. * ****** MEMORANDUM OPINION This complex breach of contract action involves five corporate and individual Plaintiffs, nine corporate and individual Defendants, and six interlocking agreements concerning the parties’ joint business ventures in the pipe-lining industry. Pending is the Individual Defendants’ motion to dismiss the claims for failure to engage in mediation prior to suit, as required by several…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "PX 23-00435 CHRISTIAN NOLL, et al. , * Defendants. * ****** MEMORANDUM OPINION This complex breach of contract action involves five corporate and individual Plaintiffs, nine corporate and individual Defendants, and six interlocking agreements concerning the parties’ joint business ventures in the pipe-lining industry. Pending is the Individual Defendants’ motion to dismiss the claims for failure to engage in mediation prior to suit, as required by several applicable agreements. The issues are fully briefed, and no hearing is necessary. For the following reasons, the Case 8:23-cv-00435-ABA Document 55 Filed 09/03/24 Page 1 of 13"
+      }
+    ],
+    "entities": [
+      "September 11 attacks"
+    ],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-25",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-mdd-8_23-cv-01272",
     "title": "Hoang v. Prince George's County",
     "agency": "COURT",
@@ -229289,6 +229594,33 @@
       "federal court opinion"
     ],
     "addedAt": "2026-10-24",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-miwd-1_26-cr-00137",
+    "title": "USA v. West",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-23",
+    "releaseDate": "2026-12-23",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-miwd-1_26-cr-00137",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "For the reasons stated on the record, the Court finds that the government proved by clear and convincing evidence that no condition or combination of conditions will assure the safety of the community, and by a preponderance of the evidence that no condition or combination of conditions will assure the defendant’s appearance at trial. Accordingly, pending trial in this matter, the defendant is committed to the custody of the Attorney General or his…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "For the reasons stated on the record, the Court finds that the government proved by clear and convincing evidence that no condition or combination of conditions will assure the safety of the community, and by a preponderance of the evidence that no condition or combination of conditions will assure the defendant’s appearance at trial. Accordingly, pending trial in this matter, the defendant is committed to the custody of the Attorney General or his designated representative for confinement in a corrections facility separate, to the extent practicable, from persons serving sentences or being held in custody pending appeal. The defendant shall be afforded a reasonable opportunity for private…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-25",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
@@ -230651,6 +230983,33 @@
       "federal court opinion"
     ],
     "addedAt": "2026-11-01",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-ncwd-3_19-cv-00265",
+    "title": "Putzrath v. Monsanto Company",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-23",
+    "releaseDate": "2026-12-23",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-ncwd-3_19-cv-00265",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "PUTZRATH, individually and as Executor of the Estate of Mario J. MEMORANDUM & ORDER THIS MATTER is before the Court on Defendant Monsanto Company’s (“Monsanto”) Motion for Summary Judgment and Motions to Exclude Plaintiff’s general-causation experts, Dr. The Court held a hearing on the motions on November 10, 2026.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "PUTZRATH, individually and as Executor of the Estate of Mario J. MEMORANDUM & ORDER THIS MATTER is before the Court on Defendant Monsanto Company’s (“Monsanto”) Motion for Summary Judgment and Motions to Exclude Plaintiff’s general-causation experts, Dr. The Court held a hearing on the motions on November 10, 2026. For the reasons set forth below, the Court will grant in part, deny in part, and hold in abeyance in part Monsanto’s Motion to Exclude Dr. Aronson ; grant in part and deny in part Monsanto’s Motion to Exclude Dr. DeGrandchamp ; and grant in part and deny in part Monsanto’s Motion for Summary Judgment . The Court will hold a limited Daubert hearing on the deferred portion of…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-25",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
@@ -232129,6 +232488,34 @@
       "federal court opinion"
     ],
     "addedAt": "2026-11-05",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-njd-2_18-cv-06296",
+    "title": "VISION INDUSTRIES GROUP, INC. v. ACU PLASMOLD, INC.",
+    "agency": "COURT",
+    "collection": "epstein",
+    "topics": [
+      "court-opinions",
+      "epstein"
+    ],
+    "docDate": "2025-05-07",
+    "releaseDate": "2025-05-07",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-njd-2_18-cv-06296",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "Introduction This matter is before the Court on the motion of plaintiff Vision Industries Group, Inc. (“Vision”) seeking Rule 37 sanctions against defendant ACU Plasmold, Inc. The motion is fully briefed and has been referred to the undersigned by the Honorable Esther Salas.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "Introduction This matter is before the Court on the motion of plaintiff Vision Industries Group, Inc. (“Vision”) seeking Rule 37 sanctions against defendant ACU Plasmold, Inc. The motion is fully briefed and has been referred to the undersigned by the Honorable Esther Salas. 1 The Court has carefully considered the parties’ submissions and conducted oral argument on August 14, 2024. For the reasons stated below, Vision’s motion is GRANTED IN PART and DENIED IN PART. Background As stated in Vision’s 2018 complaint, “[t]his is a breach of contract action by [Vision] for breach of a distributorship agreement and breach of the covenant of good faith and fair dealing with [ACU].” ECF No. ACU…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "USCOURTS"
+    ],
+    "addedAt": "2026-12-25",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
@@ -233633,6 +234020,33 @@
       "federal court opinion"
     ],
     "addedAt": "2026-10-21",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-nmd-2_23-cv-00206",
+    "title": "Collier v. United States Government et al",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-23",
+    "releaseDate": "2026-12-23",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-nmd-2_23-cv-00206",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "UNITED STATES DISTRICT COURT DISTRICT OF NEW MEXICO THE ESTATE OF ROBERT LAWRENCE REYNOLDS, represented by his widow Linda Lee Collier as Personal Representative , and LINDA LEE COLLIER in her individual capacity , Plaintiffs, v. ORDER GRANTING MOTION TO PROCEED IN FORMA PAUPERIS Plaintiff, who is proceeding pro se , filed an Application to Proceed in District Court Without Prepaying Fees and Costs (Short Form) [ECF 2] (“Short Form Application”). The…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "UNITED STATES DISTRICT COURT DISTRICT OF NEW MEXICO THE ESTATE OF ROBERT LAWRENCE REYNOLDS, represented by his widow Linda Lee Collier as Personal Representative , and LINDA LEE COLLIER in her individual capacity , Plaintiffs, v. ORDER GRANTING MOTION TO PROCEED IN FORMA PAUPERIS Plaintiff, who is proceeding pro se , filed an Application to Proceed in District Court Without Prepaying Fees and Costs (Short Form) [ECF 2] (“Short Form Application”). The Court notified Plaintiff that the Short Form Application does not provide the Court with sufficient information to determine whether Plaintiff is unable to pay the required fees. The Court thus ordered Plaintiff to file an Application to…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-25",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
@@ -237339,6 +237753,27 @@
     ],
     "addedAt": "2026-12-18",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-nynd-8_26-po-00147",
+    "title": "USA v. Andrews et al",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-23",
+    "releaseDate": "2026-12-23",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-nynd-8_26-po-00147",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "",
+    "pages": [],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-25"
   },
   {
     "id": "gov-USCOURTS-nynd-9_06-cv-00401",
@@ -242845,6 +243280,33 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-USCOURTS-ohsd-2_26-mc-00037",
+    "title": "Stantec Consulting Services, Inc. v. Fluidra USA, LLC",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-23",
+    "releaseDate": "2026-12-23",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-ohsd-2_26-mc-00037",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "STANTEC CONSULTING SERVICES, INC., Defendant/Third Party Plaintiff, v. AECOM GLOBAL II, LLC, et al. , Third Party Defendants. Vascura ORDER This matter is before the Court on the Joint Status Report filed by Defendant Stantec Consulting Services Inc.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "STANTEC CONSULTING SERVICES, INC., Defendant/Third Party Plaintiff, v. AECOM GLOBAL II, LLC, et al. , Third Party Defendants. Vascura ORDER This matter is before the Court on the Joint Status Report filed by Defendant Stantec Consulting Services Inc."
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-25",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-ohsd-2_26-po-00069",
     "title": "USA vs Baricelli",
     "agency": "COURT",
@@ -247077,6 +247539,33 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-USCOURTS-okwd-5_26-cv-02637",
+    "title": "Cutino v. Warden Diamondback et al",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-23",
+    "releaseDate": "2026-12-23",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-okwd-5_26-cv-02637",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "In accordance with the expedited briefing schedule, (Doc. 7), Respondents timely filed a Response to the Petition, (Doc. Both 1 A pro se litigant’s pleadings are liberally construed “and held to a less stringent standard than formal pleadings drafted by lawyers.” Hall v.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "CIV-26-2637-SLP ) FRED FIGUEROA, et al., ) ) Respondents. ) REPORT AND RECOMMENDATION Petitioner Yudisyen Guzman Cutino, a citizen of Cuba proceeding pro se , 1 filed a petition for writ of habeas corpus under 28 U.S.C. § 2241 (“Petition”) challenging her detention by the U.S. Palk referred the matter to the undersigned Magistrate Judge for initial proceedings consistent with 28 U.S.C. § 636(b)(1)(B), (C). In accordance with the expedited briefing schedule, (Doc. 7), Respondents timely filed a Response to the Petition, (Doc. Both 1 A pro se litigant’s pleadings are liberally construed “and held to a less stringent standard than formal pleadings drafted by lawyers.” Hall v. But the Court…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-25",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-okwd-5_26-cv-02686",
     "title": "Martinez v. Warden Cimarron Correctional Facility",
     "agency": "COURT",
@@ -248924,6 +249413,33 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-USCOURTS-ord-6_26-cv-01061",
+    "title": "Marier et al v. Smith et al",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-23",
+    "releaseDate": "2026-12-23",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-ord-6_26-cv-01061",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "Defendant removed this action to federal court, asserting diversity jurisdiction. Plaintiff subsequently filed an amended complaint joining additional Plaintiffs, including the non-diverse Watch It Played partnership. Plaintiffs move to remand for lack of subject matter jurisdiction based on the amended complaint.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "Defendant removed this action to federal court, asserting diversity jurisdiction. Plaintiff subsequently filed an amended complaint joining additional Plaintiffs, including the non-diverse Watch It Played partnership. Plaintiffs move to remand for lack of subject matter jurisdiction based on the amended complaint. Because there is not complete diversity between the parties, Plaintiffs’ motion should be GRANTED. BACKGROUND In April 2026, Plaintiff Charles Marier, a citizen of Oregon, filed a complaint in Lane County Circuit Court, alleging that Defendant Rodney Smith, a citizen of Canada, breached the fiduciary duty of loyalty under ORS 67.155(2)(a). In this original complaint, Plaintiff…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-25",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-ord-6_26-cv-01191",
     "title": "Target Corporation v. Heritage Realty LLC et al",
     "agency": "COURT",
@@ -249943,6 +250459,33 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-USCOURTS-pamd-1_24-cv-01291",
+    "title": "Mortland v. Grantville Stay, LLC",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-22",
+    "releaseDate": "2026-12-22",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-pamd-1_24-cv-01291",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "1:24-CV-1291 : Plaintiff, : : v. : : (Magistrate Judge Carlson) GRANTVILLE STAY, LLC., : : Defendant. : MEMORANDUM OPINION I. Factual and Procedural Background In this Memorandum Opinion we write the final chapter in this litigation, the resolution of an attorney’s fees petition. We are the second judge assigned to this ADA public accommodation litigation, the case having originally been handled by our colleague Judge Carballo who presided over the…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "1:24-CV-1291 : Plaintiff, : : v. : : (Magistrate Judge Carlson) GRANTVILLE STAY, LLC., : : Defendant. : MEMORANDUM OPINION I. Factual and Procedural Background In this Memorandum Opinion we write the final chapter in this litigation, the resolution of an attorney’s fees petition. We are the second judge assigned to this ADA public accommodation litigation, the case having originally been handled by our colleague Judge Carballo who presided over the parties’ consent decree which resolved the merits of this case. That consent decree left unresolved the question of attorney’s fees and costs. (Id.) By way of background, the plaintiff, Derek Mortland, is a mobility challenged individual with an…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-25",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-pamd-1_24-cv-01755",
     "title": "Rogers et al v. Standard Steel, LLC",
     "agency": "COURT",
@@ -250319,6 +250862,33 @@
       "federal court opinion"
     ],
     "addedAt": "2026-11-01",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-pamd-1_25-cv-01566",
+    "title": "Outen v. WellSpan Health et al",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-23",
+    "releaseDate": "2026-12-23",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-pamd-1_25-cv-01566",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "1:25-CV-01566 (LATELLA, M.J.) MEMORANDUM Pro se Plaintiff Grace Outen filed the above-captioned action alleging various constitutional violations stemming from an incident relating to a dispute regarding her newborn baby’s temperature, which escalated and resulted in the involvement of York County Children and Youth Services and law enforcement. Muhammed Rashid and WellSpan Health (the “WellSpan Defendants”) filed a Motion to Dismiss. More than three…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "1:25-CV-01566 (LATELLA, M.J.) MEMORANDUM Pro se Plaintiff Grace Outen filed the above-captioned action alleging various constitutional violations stemming from an incident relating to a dispute regarding her newborn baby’s temperature, which escalated and resulted in the involvement of York County Children and Youth Services and law enforcement. Muhammed Rashid and WellSpan Health (the “WellSpan Defendants”) filed a Motion to Dismiss. More than three months later, Plaintiff filed a Motion for Leave to Amend her Complaint, which the WellSpan Defendants oppose. Because courts are instructed to liberally permit amendment and to be more forgiving of pro se litigants, we will grant Plaintiff’s…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-25",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
@@ -253234,6 +253804,33 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-USCOURTS-pawd-3_26-cv-02020",
+    "title": "IDIAQUEZ CRUZ v. ATTORNEY GENERAL et al",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-23",
+    "releaseDate": "2026-12-23",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-pawd-3_26-cv-02020",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "LEONARD ODDO, et al. , Respondents, ) ) ) ) ) ) ) ) ) ) ) 3:26-CV-02020-MJH MEMORANDUM OPINION & ORDER Presently before the Court is Petitioner Edgar Ramon Idiaquez Cruz (“Petitioner”) Petition for Writ of Habeas Corpus, (ECF No. Upon review of the parties’ arguments, the Court will DENY Petitioner’s Habeas Petition. Federal courts “lack jurisdiction to review any discretionary determinations underlying the [immigration judge’s] bond decision,” but may…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "LEONARD ODDO, et al. , Respondents, ) ) ) ) ) ) ) ) ) ) ) 3:26-CV-02020-MJH MEMORANDUM OPINION & ORDER Presently before the Court is Petitioner Edgar Ramon Idiaquez Cruz (“Petitioner”) Petition for Writ of Habeas Corpus, (ECF No. Upon review of the parties’ arguments, the Court will DENY Petitioner’s Habeas Petition. Federal courts “lack jurisdiction to review any discretionary determinations underlying the [immigration judge’s] bond decision,” but may “review whether the bond hearing was fundamentally unfair” such that it violates the detainee’s due process rights. 25, 2022); see also Mujica-Marquez , 2026 WL 1483740, at *2 (concluding that “beyond a court’s ability to examine the…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-25",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-pawd-3_26-cv-02161",
     "title": "Zheng v. ODDO",
     "agency": "COURT",
@@ -254532,6 +255129,33 @@
       "federal court opinion"
     ],
     "addedAt": "2026-11-19",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-tnmd-3_25-cv-01319",
+    "title": "Reed v. University School of Nashville",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-22",
+    "releaseDate": "2026-12-22",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-tnmd-3_25-cv-01319",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "Evans MEMORANDUM ORDER Plaintiff has filed a motion (Doc. 48) to lift the current discovery stay and to reopen case management and discovery. 50.) Having been fully briefed, this matter is ripe for decision.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "Evans MEMORANDUM ORDER Plaintiff has filed a motion (Doc. 48) to lift the current discovery stay and to reopen case management and discovery. 50.) Having been fully briefed, this matter is ripe for decision. For the reasons that follow, Plaintiff’s motion is Denied. On September 8, 2026, the undersigned entered an order granting Defendant’s motion to stay discovery pending Judge Richardson’s ruling on Defendant’s motion to compel arbitration. No 44.) The motion was granted as unopposed pursuant to Local R. 7.01(a)(3) because Plaintiff failed to file a response. ( Id. ) Now, three months later, Plaintiff seeks to have the stay lifted, arguing that he is being prejudiced because the motion to…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-25",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
@@ -262885,6 +263509,33 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-USCOURTS-txwd-1_25-cv-01696",
+    "title": "Nickels v. In My Parents Basement, Inc. et al",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-22",
+    "releaseDate": "2026-12-22",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-txwd-1_25-cv-01696",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "ALBRIGHT UNITED STATES DISTRICT JUDGE The undersigned submits this report and recommendation to the United States District Judge pursuant to 28 U.S.C. § 636(b) and Rule 1 of Appendix C of the Local Court Rules of the United States District Court for the Western District of Texas, Local Rules for the Assignment of Duties to United States Magistrate Judges. Before the Court is Plaintiff William Christopher Nickels’s application to proceed in forma pauperis…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "ALBRIGHT UNITED STATES DISTRICT JUDGE The undersigned submits this report and recommendation to the United States District Judge pursuant to 28 U.S.C. § 636(b) and Rule 1 of Appendix C of the Local Court Rules of the United States District Court for the Western District of Texas, Local Rules for the Assignment of Duties to United States Magistrate Judges. Before the Court is Plaintiff William Christopher Nickels’s application to proceed in forma pauperis . Because Nickels is requesting permission to proceed in forma pauperis , the undersigned must review and make a recommendation on the merits of his claims pursuant to 28 U.S.C. § 1915(e). REQUEST TO PROCEED IN FORMA PAUPERIS The Court has…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-25",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-txwd-1_25-cv-01931",
     "title": "Jones v. Hearst Communications, Inc. et al",
     "agency": "COURT",
@@ -263263,6 +263914,33 @@
       "federal court opinion"
     ],
     "addedAt": "2026-12-11",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-txwd-1_26-cv-01637",
+    "title": "C.A. v. Oracle Corporation",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-22",
+    "releaseDate": "2026-12-22",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-txwd-1_26-cv-01637",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "1 IN THE UNITED STATES DISTRICT COURT FOR THE WESTERN DISTRICT OF TEXAS AUSTIN DIVISION C.A., on behalf of himself and all others similarly situated, Plaintiff v. 1:26-cv-01637-ABD-SH Kelly Lundquist, individually and on behalf of all others similarly situated, Plaintiff v. Oracle Corporation and Illinois Central College, Defendants Case No.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "1 IN THE UNITED STATES DISTRICT COURT FOR THE WESTERN DISTRICT OF TEXAS AUSTIN DIVISION C.A., on behalf of himself and all others similarly situated, Plaintiff v. 1:26-cv-01637-ABD-SH Kelly Lundquist, individually and on behalf of all others similarly situated, Plaintiff v. Oracle Corporation and Illinois Central College, Defendants Case No. 1:26-cv-01654-ABD-SH Toni Andrade, individually and on behalf of all others similarly situated, Plaintiff v. Oracle Corporation and Glendale Community College, Defendants Case No. 1:26-cv-01659-ABD-SH Robert Beatty, individually, and on behalf all others similarly situated, Plaintiff v. Oracle Corporation and Nissan North America, Inc., Defendants Case…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-25",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
@@ -266580,6 +267258,33 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-USCOURTS-txwd-3_26-cr-02958",
+    "title": "USA v. Tzun-Pelico",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-23",
+    "releaseDate": "2026-12-23",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-txwd-3_26-cr-02958",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "After being admonished as required by Rule 11, Fed.R.Crim.P., the Defendant pled guilty to Count One of the Indictment charging him with Illegal Re-Entry, in violation of Title 8 U.S.C. § 1326, pursuant to a Plea Agreement. Accordingly, the Court makes the following findings: 1. The Defendant has consented to the entry of a guilty plea before a Magistrate Judge, subject to final approval and sentencing by the presiding United States District Judge.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "After being admonished as required by Rule 11, Fed.R.Crim.P., the Defendant pled guilty to Count One of the Indictment charging him with Illegal Re-Entry, in violation of Title 8 U.S.C. § 1326, pursuant to a Plea Agreement. Accordingly, the Court makes the following findings: 1. The Defendant has consented to the entry of a guilty plea before a Magistrate Judge, subject to final approval and sentencing by the presiding United States District Judge. The Defendant fully understands the oath and the consequences of failing to tell the truth at the plea hearing. The Defendant fully understands the right to plead “not guilty” and to be tried by a jury. The Defendant fully understands the right…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-25",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-txwd-3_26-cr-02978",
     "title": "USA v. Ferrufino-Alvarado",
     "agency": "COURT",
@@ -266712,6 +267417,33 @@
       "federal court opinion"
     ],
     "addedAt": "2026-11-14",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-txwd-3_26-cv-01214",
+    "title": "Medina Espinoza v. Romero",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-23",
+    "releaseDate": "2026-12-23",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-txwd-3_26-cv-01214",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "ROMERO, Respondent . § § § § § § § § § EP-26-CV-01214-DCG ORDER DENYING PETITION FOR WRIT OF HABEAS CORPUS For the following reasons, the Court DENIES pro se Petitioner Karla Elizabeth Medina Espinoza’s Petition for a Writ of Habeas Corpus. BACKGROUND Petitioner is a Mexican citizen who unlawfully entered the United States without inspection or admission on an unknown date. 1 Immigration authorities took Petitioner into detention on April 3, 2025 for…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "ROMERO, Respondent . § § § § § § § § § EP-26-CV-01214-DCG ORDER DENYING PETITION FOR WRIT OF HABEAS CORPUS For the following reasons, the Court DENIES pro se Petitioner Karla Elizabeth Medina Espinoza’s Petition for a Writ of Habeas Corpus. BACKGROUND Petitioner is a Mexican citizen who unlawfully entered the United States without inspection or admission on an unknown date. 1 Immigration authorities took Petitioner into detention on April 3, 2025 for proceedings to remove her from the United States. 2 She has remained in immigration detention ever since. 3 For reasons the Court will explain below, 4 the Government has not given Petitioner a bond hearing. All page citations in this Order…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-25",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
@@ -267279,6 +268011,33 @@
       "federal court opinion"
     ],
     "addedAt": "2026-12-23",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-txwd-3_26-cv-02905",
+    "title": "Perez Ayala v. Warden/Facility Administrator",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-23",
+    "releaseDate": "2026-12-23",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-txwd-3_26-cv-02905",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "3:26-CV-02905-LS MEMORANDUM OPINION AND ORDER DENYING PETITION FOR WRIT OF HABEAS CORPUS This is one of more than 700 habeas corpus petitions filed in this Court in which a petitioner seeks release from immigration custody. In this case, Petitioner challenges detention for more than six months following a final order of removal. Background 1 Petitioner is a citizen and national of Cuba who was ordered removed by an Immigration Judge.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "3:26-CV-02905-LS MEMORANDUM OPINION AND ORDER DENYING PETITION FOR WRIT OF HABEAS CORPUS This is one of more than 700 habeas corpus petitions filed in this Court in which a petitioner seeks release from immigration custody. In this case, Petitioner challenges detention for more than six months following a final order of removal. Background 1 Petitioner is a citizen and national of Cuba who was ordered removed by an Immigration Judge. 2 The United States government seeks to remove Petitioner to an alternate third country because of a current inability to remove Petitioner to Cuba. However, Petitioner refused to comply and refused to exit his pod when the government attempted to remove him to…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-25",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
@@ -268758,6 +269517,33 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-USCOURTS-txwd-6_26-cv-00775",
+    "title": "Zavala Calles v. Limestone County Detention Center et al",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-23",
+    "releaseDate": "2026-12-23",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-txwd-6_26-cv-00775",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "6:26-CV-00775-LS MEMORANDUM OPINION AND ORDER DENYING PETITION FOR WRIT OF HABEAS CORPUS This is one of more than 700 habeas corpus petitions filed in this Court in which a petitioner seeks release from immigration custody during removal proceedings. Petitioner in this case is a citizen of El Salvador, in removal proceedings, and has no final order of removal. 1 Habeas Corpus under 28 U.S.C. § 2241 The primary habeas corpus statute, 28 U.S.C. § 2241,…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "6:26-CV-00775-LS MEMORANDUM OPINION AND ORDER DENYING PETITION FOR WRIT OF HABEAS CORPUS This is one of more than 700 habeas corpus petitions filed in this Court in which a petitioner seeks release from immigration custody during removal proceedings. Petitioner in this case is a citizen of El Salvador, in removal proceedings, and has no final order of removal. 1 Habeas Corpus under 28 U.S.C. § 2241 The primary habeas corpus statute, 28 U.S.C. § 2241, authorizes a petitioner to plead in federal court that he or she is “in custody in violation of the Constitution or laws or treaties of the United States.” 2 This Court has jurisdiction over § 2241 claims challenging pre-removal order…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-25",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-txwd-7_07-cv-00002",
     "title": "Young v. Quarterman",
     "agency": "COURT",
@@ -269786,6 +270572,33 @@
       "federal court opinion"
     ],
     "addedAt": "2026-10-21",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-vid-1_26-cv-00024",
+    "title": "Davis v. Delta Air Lines, Inc.",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-23",
+    "releaseDate": "2026-12-23",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-vid-1_26-cv-00024",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "ORDER THIS MATTER comes before the Court on the Motion to Compel, filed by Defendant Delta Air Lines, Inc. In the Motion, Delta seeks an Order pursuant to Fed. 37 and LRCi 37.1, either to exclude evidence of Plaintiff Jeffrey Rainer Davis’s physical and mental injuries, and his hearing disability, from the litigation, or an Order that Mr.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "ORDER THIS MATTER comes before the Court on the Motion to Compel, filed by Defendant Delta Air Lines, Inc. In the Motion, Delta seeks an Order pursuant to Fed. 37 and LRCi 37.1, either to exclude evidence of Plaintiff Jeffrey Rainer Davis’s physical and mental injuries, and his hearing disability, from the litigation, or an Order that Mr. Davis provide his date of birth and Social Security number under oath and sign all pending authorizations (medical, employment, health insurance, and Social Security) that Mr. Davis agreed to provide during a November 2, 2026 informal conference with the Court.. Delta also requests an award of fees for preparation of the Motion Case: 1:26-cv-00024-RAM-EAH…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-25",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
@@ -277257,6 +278070,33 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-USCOURTS-waed-2_21-cv-00191",
+    "title": "Serrano v. Sanders et al",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2025-06-26",
+    "releaseDate": "2025-06-26",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-waed-2_21-cv-00191",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "2:21-CV-000191-SAB ORDER OF DISMISSAL Before the Court is the parties’ Stipulated Motion and Order Dismissing With Prejudice, ECF No. The parties have informed the Court of a resolution in this matter and now request a dismissal of all claims with prejudice and without costs to either party. The parties’ Stipulated Motion and Order Dismissing With Prejudice, ECF No.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "2:21-CV-000191-SAB ORDER OF DISMISSAL Before the Court is the parties’ Stipulated Motion and Order Dismissing With Prejudice, ECF No. The parties have informed the Court of a resolution in this matter and now request a dismissal of all claims with prejudice and without costs to either party. The parties’ Stipulated Motion and Order Dismissing With Prejudice, ECF No."
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-25",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-waed-2_21-cv-00275",
     "title": "Spokane Riverkeeper v. Town of Spangle",
     "agency": "COURT",
@@ -277877,6 +278717,33 @@
       "federal court opinion"
     ],
     "addedAt": "2026-11-27",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-waed-2_22-cv-00068",
+    "title": "United States of America et al v. MultiCare Health System et al",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-04-24",
+    "releaseDate": "2026-04-24",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-waed-2_22-cv-00068",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "PALMER, PhD, and RICHARD PALMER, husband and wife, Plaintiffs, v. 2:22-CV-00068-SAB ORDER DENYING MOTION TO DISMISS, IN PART; DENYING MOTION TO STRIKE Before the Court are Defendant’s Motion to Dismiss Pursuant to FRCP 12(b)(6), or Alternatively, For Summary Judgment Pursuant to FRCP 56, ECF No. 63, and Motion to Strike Plaintiffs’ Statement of Disputed and Additional Facts and to Deem Defendant’s Facts Undisputed, ECF No.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "PALMER, PhD, and RICHARD PALMER, husband and wife, Plaintiffs, v. 2:22-CV-00068-SAB ORDER DENYING MOTION TO DISMISS, IN PART; DENYING MOTION TO STRIKE Before the Court are Defendant’s Motion to Dismiss Pursuant to FRCP 12(b)(6), or Alternatively, For Summary Judgment Pursuant to FRCP 56, ECF No. 63, and Motion to Strike Plaintiffs’ Statement of Disputed and Additional Facts and to Deem Defendant’s Facts Undisputed, ECF No. Plaintiff United States is represented by Daniel Fruchter, Jacob Brooks, Tyler Tornabene and Derek Taylor. The State of Washington is represented by Rachel Sterett. The relators are represented by Beth Bollinger and FILED IN THE U.S."
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-25",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
@@ -291484,6 +292351,33 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-USCOURTS-wiwd-3_26-cv-00328",
+    "title": "D'Acquisto, Andrae v. Hunting Beast Gear LLC et al",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-23",
+    "releaseDate": "2026-12-23",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-wiwd-3_26-cv-00328",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "This order rules on some procedural issues concerning service and discovery. Service of the third-party complaint A&L moves to dismiss the third-party complaint based on untimely service. HBTEK filed the third-party complaint on July 6, 2026, Dkt.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "HUNTING BEAST GEAR LLC and HBTEK INC., Defendants, Counterclaim Plaintiffs, and Third-Party Plaintiffs, v. OPINION and ORDER 26-cv-328-wmc This is a patent dispute. Plaintiff Andrae D’Acquisto sued defendants Hunting Beast Gear LLC and HBTEK Inc., alleging that their hunting treestands infringe his patent. HBTEK countersued, alleging that D’Acquisto himself infringes two patents, also related to treestands. HBTEK asserted the same claims against A&L Industries LLC, a company alleged to be run by D’Acquisto. This order rules on some procedural issues concerning service and discovery. Service of the third-party complaint A&L moves to dismiss the third-party complaint based on untimely…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-25",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-wiwd-3_26-cv-00347",
     "title": "Jacobs, Shane v. Bisignano, Frank",
     "agency": "COURT",
@@ -292748,7 +293642,7 @@
       "USREPORTS"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-USREPORTS-398",
@@ -292814,7 +293708,7 @@
       "USREPORTS"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "gov-USREPORTS-404",
@@ -294014,7 +294908,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-118565684",
@@ -294034,7 +294928,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-118565690",
@@ -294054,7 +294948,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-118565790",
@@ -294074,7 +294968,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-118568430",
@@ -294116,7 +295010,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-120355604",
@@ -294138,7 +295032,7 @@
     ],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-120355606",
@@ -294160,7 +295054,7 @@
     ],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-120355608",
@@ -294182,7 +295076,7 @@
     ],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-122415090",
@@ -294242,7 +295136,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-1511857",
@@ -294386,7 +295280,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-17615868",
@@ -294426,7 +295320,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-18511744",
@@ -294446,7 +295340,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-18513796",
@@ -294466,7 +295360,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-18514004",
@@ -294652,7 +295546,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-221963667",
@@ -294672,7 +295566,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-235183664",
@@ -294692,7 +295586,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-238005047",
@@ -294712,7 +295606,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-24325759",
@@ -294732,7 +295626,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-246936342",
@@ -294752,7 +295646,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-246939006",
@@ -295068,7 +295962,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-2803395",
@@ -295088,7 +295982,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-2803396",
@@ -295108,7 +296002,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-2803397",
@@ -295128,7 +296022,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-2803400",
@@ -295148,7 +296042,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-2803448",
@@ -295168,7 +296062,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-281005850",
@@ -295188,7 +296082,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-286236059",
@@ -295208,7 +296102,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-286236061",
@@ -295228,7 +296122,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-286236066",
@@ -295248,7 +296142,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-286236068",
@@ -295268,7 +296162,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-286236076",
@@ -295288,7 +296182,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-286236081",
@@ -295308,7 +296202,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-295123624",
@@ -295535,7 +296429,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-44146607",
@@ -295555,7 +296449,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-4520837",
@@ -295597,7 +296491,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-488808330",
@@ -295637,7 +296531,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-492074926",
@@ -295657,7 +296551,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-493470289",
@@ -295790,7 +296684,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-499915434",
@@ -296490,7 +297384,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-502587423",
@@ -296684,7 +297578,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-530158713",
@@ -296704,7 +297598,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-530161391",
@@ -296724,7 +297618,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-55032005",
@@ -296764,7 +297658,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-55316279",
@@ -296993,7 +297887,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-591207445",
@@ -297460,7 +298354,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-628667662",
@@ -297482,7 +298376,7 @@
     ],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-628690379",
@@ -297502,7 +298396,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-633486488",
@@ -297562,7 +298456,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-651228911",
@@ -297827,7 +298721,7 @@
       "RG 615"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-659965140",
@@ -297850,7 +298744,7 @@
       "RG 615"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-659965142",
@@ -297873,7 +298767,7 @@
       "RG 615"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-659965144",
@@ -297896,7 +298790,7 @@
       "RG 615"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-659965146",
@@ -297919,7 +298813,7 @@
       "RG 615"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-659965148",
@@ -297942,7 +298836,7 @@
       "RG 615"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-659965150",
@@ -297965,7 +298859,7 @@
       "RG 615"
     ],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-659965404",
@@ -298077,7 +298971,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-66330288",
@@ -298097,7 +298991,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-66330290",
@@ -298117,7 +299011,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-66331762",
@@ -298137,7 +299031,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-667114526",
@@ -298479,7 +299373,7 @@
     ],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-68170543",
@@ -298499,7 +299393,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-702478",
@@ -298519,7 +299413,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-7085664",
@@ -298561,7 +299455,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-716224303",
@@ -298581,7 +299475,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-716224305",
@@ -298601,7 +299495,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-716224307",
@@ -298621,7 +299515,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-716224955",
@@ -298641,7 +299535,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-716225729",
@@ -298661,7 +299555,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-7267741",
@@ -298883,7 +299777,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-7564819",
@@ -298903,7 +299797,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-7564939",
@@ -299305,7 +300199,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "nara-90547378",
@@ -299325,7 +300219,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-22",
-    "textAttemptedAt": "2026-12-22"
+    "textAttemptedAt": "2026-12-25"
   },
   {
     "id": "pursue-052226-release-02-release-02-document-bundle",
