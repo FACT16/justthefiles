@@ -275578,6 +275578,33 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-USCOURTS-waed-1_25-cv-03055",
+    "title": "Visaya v. True et al",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2025-09-05",
+    "releaseDate": "2025-09-05",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-waed-1_25-cv-03055",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "TRUE, in his individual capacity, DAVID THERRIEN-POWER, in his individual capacity, REBECCA LACOURSE, in her individual capacity, CHRISTINE COUCH, in her individual capacity, JUDGE KEVIN NAUGHT, in his individual capacity, JUDGE JAMES ELLIOT, in his individual capacity, COMMISSIONER SUSAN ARB, in her individual capacity, and YAKIMA COUNTY, a municipal entity. 20, and 21, Plaintiff’s Motion for Default Judgment, ECF No. 22, and Plaintiff’s Motion to Strike…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "TRUE, in his individual capacity, DAVID THERRIEN-POWER, in his individual capacity, REBECCA LACOURSE, in her individual capacity, CHRISTINE COUCH, in her individual capacity, JUDGE KEVIN NAUGHT, in his individual capacity, JUDGE JAMES ELLIOT, in his individual capacity, COMMISSIONER SUSAN ARB, in her individual capacity, and YAKIMA COUNTY, a municipal entity. 20, and 21, Plaintiff’s Motion for Default Judgment, ECF No. 22, and Plaintiff’s Motion to Strike Defendant Patrick True’s Answer, ECF No. 29, as well as Yakima County Defendants’ Motion to FILED IN THE U.S."
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-26",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-waed-1_25-cv-03058",
     "title": "Kapp v. Washington State Department of Veterans Affairs",
     "agency": "STATE",
@@ -278703,6 +278730,33 @@
       "federal court opinion"
     ],
     "addedAt": "2026-10-13",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-waed-2_22-cr-00117",
+    "title": "USA v. Santellan-Hernandez",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2025-05-09",
+    "releaseDate": "2025-05-09",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-waed-2_22-cr-00117",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "ROSALLIO SANTELLAN-HERNANDEZ Case Number: 2:22-CR-00117-TOR-1 USM Number: 18775-510 Andrew M Wagley Defendant's Attorney THE DEFENDANT: ܈ ܈ pleaded guilty to count(s) the single count of the Indictment. ܆ ܆ pleaded nolo contendere to count(s) which was accepted by the court. ܆ ܆ was found guilty on count(s) after a plea of not guilty. The defendant is adjudicated guilty of these offenses: Title & Section / Nature of Offense Offense Ended Count 21 U.S.C. §…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "ROSALLIO SANTELLAN-HERNANDEZ Case Number: 2:22-CR-00117-TOR-1 USM Number: 18775-510 Andrew M Wagley Defendant's Attorney THE DEFENDANT: ܈ ܈ pleaded guilty to count(s) the single count of the Indictment. ܆ ܆ pleaded nolo contendere to count(s) which was accepted by the court. ܆ ܆ was found guilty on count(s) after a plea of not guilty. The defendant is adjudicated guilty of these offenses: Title & Section / Nature of Offense Offense Ended Count 21 U.S.C. § 841(a)(1), (b)(1)(A)(viii) POSSESSION WITH INTENT TO DISTRIBUTE 50 GRAMS OR MORE OF ACTUAL (PURE) METHAMPHETAMINE 08/25/2022 1 The defendant is sentenced as provided in pages 2 through 6 of this judgment. The sentence is imposed pursuant…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-26",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
@@ -296532,6 +296586,166 @@
     "tags": [],
     "textAttemptedAt": "2026-09-10",
     "addedAt": "2026-09-10"
+  },
+  {
+    "id": "nara-301848140",
+    "title": "Commission Document: 321 - 353",
+    "agency": "COMMISSION",
+    "collection": "jfk",
+    "topics": [
+      "jfk"
+    ],
+    "docDate": null,
+    "releaseDate": "",
+    "originalUrl": "https://catalog.archives.gov/id/301848140",
+    "sourceName": "National Archives Catalog",
+    "language": "English",
+    "summary": "",
+    "pages": [],
+    "entities": [],
+    "tags": [],
+    "addedAt": "2026-12-26",
+    "textAttemptedAt": "2026-12-26"
+  },
+  {
+    "id": "nara-301849448",
+    "title": "Commission Document: 354 - 355",
+    "agency": "COMMISSION",
+    "collection": "jfk",
+    "topics": [
+      "jfk"
+    ],
+    "docDate": null,
+    "releaseDate": "",
+    "originalUrl": "https://catalog.archives.gov/id/301849448",
+    "sourceName": "National Archives Catalog",
+    "language": "English",
+    "summary": "",
+    "pages": [],
+    "entities": [],
+    "tags": [],
+    "addedAt": "2026-12-26",
+    "textAttemptedAt": "2026-12-26"
+  },
+  {
+    "id": "nara-301852826",
+    "title": "Commission Document: 446 - 538",
+    "agency": "COMMISSION",
+    "collection": "jfk",
+    "topics": [
+      "jfk"
+    ],
+    "docDate": null,
+    "releaseDate": "",
+    "originalUrl": "https://catalog.archives.gov/id/301852826",
+    "sourceName": "National Archives Catalog",
+    "language": "English",
+    "summary": "",
+    "pages": [],
+    "entities": [],
+    "tags": [],
+    "addedAt": "2026-12-26",
+    "textAttemptedAt": "2026-12-26"
+  },
+  {
+    "id": "nara-301869069",
+    "title": "Commission Document: 1154 - 1200",
+    "agency": "COMMISSION",
+    "collection": "jfk",
+    "topics": [
+      "jfk"
+    ],
+    "docDate": null,
+    "releaseDate": "",
+    "originalUrl": "https://catalog.archives.gov/id/301869069",
+    "sourceName": "National Archives Catalog",
+    "language": "English",
+    "summary": "",
+    "pages": [],
+    "entities": [],
+    "tags": [],
+    "addedAt": "2026-12-26",
+    "textAttemptedAt": "2026-12-26"
+  },
+  {
+    "id": "nara-301870153",
+    "title": "Commission Document: 1201 - 1282",
+    "agency": "COMMISSION",
+    "collection": "jfk",
+    "topics": [
+      "jfk"
+    ],
+    "docDate": null,
+    "releaseDate": "",
+    "originalUrl": "https://catalog.archives.gov/id/301870153",
+    "sourceName": "National Archives Catalog",
+    "language": "English",
+    "summary": "",
+    "pages": [],
+    "entities": [],
+    "tags": [],
+    "addedAt": "2026-12-26",
+    "textAttemptedAt": "2026-12-26"
+  },
+  {
+    "id": "nara-301874545",
+    "title": "Commission Document: 1421 - 1462",
+    "agency": "COMMISSION",
+    "collection": "jfk",
+    "topics": [
+      "jfk"
+    ],
+    "docDate": null,
+    "releaseDate": "",
+    "originalUrl": "https://catalog.archives.gov/id/301874545",
+    "sourceName": "National Archives Catalog",
+    "language": "English",
+    "summary": "",
+    "pages": [],
+    "entities": [],
+    "tags": [],
+    "addedAt": "2026-12-26",
+    "textAttemptedAt": "2026-12-26"
+  },
+  {
+    "id": "nara-301875741",
+    "title": "Commission Document: 1463 - 1510",
+    "agency": "COMMISSION",
+    "collection": "jfk",
+    "topics": [
+      "jfk"
+    ],
+    "docDate": null,
+    "releaseDate": "",
+    "originalUrl": "https://catalog.archives.gov/id/301875741",
+    "sourceName": "National Archives Catalog",
+    "language": "English",
+    "summary": "",
+    "pages": [],
+    "entities": [],
+    "tags": [],
+    "addedAt": "2026-12-26",
+    "textAttemptedAt": "2026-12-26"
+  },
+  {
+    "id": "nara-301876898",
+    "title": "Commission Document: 1511 - 1532",
+    "agency": "COMMISSION",
+    "collection": "jfk",
+    "topics": [
+      "jfk"
+    ],
+    "docDate": null,
+    "releaseDate": "",
+    "originalUrl": "https://catalog.archives.gov/id/301876898",
+    "sourceName": "National Archives Catalog",
+    "language": "English",
+    "summary": "",
+    "pages": [],
+    "entities": [],
+    "tags": [],
+    "addedAt": "2026-12-26",
+    "textAttemptedAt": "2026-12-26"
   },
   {
     "id": "nara-34396491",

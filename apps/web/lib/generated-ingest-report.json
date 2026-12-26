@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T07:02:04.515Z",
+  "generatedAt": "2026-12-26T22:40:51.075Z",
   "sources": [
     {
       "id": "govinfo-search",
@@ -10,13 +10,13 @@
     {
       "id": "nara-catalog",
       "ok": true,
-      "added": 148,
+      "added": 149,
       "detail": "15 topic queries"
     },
     {
       "id": "govinfo-latest",
       "ok": true,
-      "added": 661,
+      "added": 677,
       "detail": "7 collection feeds"
     },
     {
