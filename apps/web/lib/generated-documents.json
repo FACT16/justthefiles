@@ -273200,6 +273200,87 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-USCOURTS-waed-1_24-cr-02066",
+    "title": "USA v. Ibarra",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2025-08-07",
+    "releaseDate": "2025-08-07",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-waed-1_24-cr-02066",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "EDUARDO ANGEL IBARRA Case Number: 1:24-CR-02066-SAB-1 USM Number: 39628-510 Philip I Brennan Defendant's Attorney THE DEFENDANT: ☒ pleaded guilty to count(s) 1 of the Indictment ☐ pleaded nolo contendere to count(s) which was accepted by the court. ☐ was found guilty on count(s) after a plea of not guilty. The defendant is adjudicated guilty of these offenses: Title & Section / Nature of Offense Offense Ended Count 18 U.S.C. §§ 922(g)(1), 924(a)(8) -…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "EDUARDO ANGEL IBARRA Case Number: 1:24-CR-02066-SAB-1 USM Number: 39628-510 Philip I Brennan Defendant's Attorney THE DEFENDANT: ☒ pleaded guilty to count(s) 1 of the Indictment ☐ pleaded nolo contendere to count(s) which was accepted by the court. ☐ was found guilty on count(s) after a plea of not guilty. The defendant is adjudicated guilty of these offenses: Title & Section / Nature of Offense Offense Ended Count 18 U.S.C. §§ 922(g)(1), 924(a)(8) - FELON IN POSSESSION OF AMMUNITION 06/07/2024 1 The defendant is sentenced as provided in pages 2 through 7 of this judgment. The sentence is imposed pursuant to the Sentencing Reform Act of 1984. ☐ The defendant has been found not guilty on…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-27",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-waed-1_24-cr-02068",
+    "title": "USA v. Mendez",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2025-06-30",
+    "releaseDate": "2025-06-30",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-waed-1_24-cr-02068",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "24, 25 Before the Court is Defendant’s Motion to Modify Conditions of Release (ECF No. Defendant was represented by Federal Defender Alex B. Defendant requests that the Court modify Special Condition No.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "24, 25 Before the Court is Defendant’s Motion to Modify Conditions of Release (ECF No. Defendant was represented by Federal Defender Alex B. Defendant requests that the Court modify Special Condition No. The United States Attorney’s Office and the United States Probation/Pretrial Services Office have no objection to Defendant’s request. On October 23, 2024, the Court held a detention hearing, and the United States argued that detention was necessary due to Defendant being both a risk of nonappearance and a danger to the safety of the community. The United States asserted that Defendant’s offense conduct warranted detention. Specifically, the United States argued that the FILED IN THE U.S."
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-27",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-waed-1_24-cr-02069",
+    "title": "USA v. Zuniga-Soriano",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2025-04-24",
+    "releaseDate": "2025-04-24",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-waed-1_24-cr-02069",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "ANGEL OMAR ZUNIGA-SORIANO Case Number: 1:24-CR-02069-MKD-1 USM Number: 41249-511 Jennifer R Barnes Defendant's Attorney THE DEFENDANT: ☒ pleaded guilty to count(s) 1 of the Information ☐ pleaded nolo contendere to count(s) which was accepted by the court. ☐ was found guilty on count(s) after a plea of not guilty. The defendant is adjudicated guilty of these offenses: Title & Section / Nature of Offense Offense Ended Count 18 U.S.C. §§ 922(g)(1), 924(a)(8)…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "ANGEL OMAR ZUNIGA-SORIANO Case Number: 1:24-CR-02069-MKD-1 USM Number: 41249-511 Jennifer R Barnes Defendant's Attorney THE DEFENDANT: ☒ pleaded guilty to count(s) 1 of the Information ☐ pleaded nolo contendere to count(s) which was accepted by the court. ☐ was found guilty on count(s) after a plea of not guilty. The defendant is adjudicated guilty of these offenses: Title & Section / Nature of Offense Offense Ended Count 18 U.S.C. §§ 922(g)(1), 924(a)(8) - FELON IN POSSESSION OF A FIREARM 06/29/2024 1s The defendant is sentenced as provided in pages 2 through 7 of this judgment. The sentence is imposed pursuant to the Sentencing Reform Act of 1984. ☐ The defendant has been found not guilty…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-27",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-waed-1_24-cr-02070",
     "title": "USA v. Alvarez-Acevedo",
     "agency": "COURT",
@@ -273899,6 +273980,33 @@
       "federal court opinion"
     ],
     "addedAt": "2026-10-05",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-waed-1_24-cv-03158",
+    "title": "George et al v. Moz et al",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2025-08-25",
+    "releaseDate": "2025-08-25",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-waed-1_24-cv-03158",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "This matter was submitted to the Court without oral argument. Reconsideration is an extraordinary remedy, to be used sparingly in the interests of finality and conservation of judicial resources.” Kona Enterprises, Inc. v. A motion for reconsideration of a judgment may be reviewed under either Federal Rule of Civil Procedure 59(e) (motion to alter or amend a judgment) or Rule 60(b) (relief from judgment).",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "This matter was submitted to the Court without oral argument. Reconsideration is an extraordinary remedy, to be used sparingly in the interests of finality and conservation of judicial resources.” Kona Enterprises, Inc. v. A motion for reconsideration of a judgment may be reviewed under either Federal Rule of Civil Procedure 59(e) (motion to alter or amend a judgment) or Rule 60(b) (relief from judgment). “Reconsideration is appropriate if the district court (1) is presented with newly FILED IN THE U.S."
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-27",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
@@ -281771,6 +281879,33 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-USCOURTS-waed-2_24-cr-00129",
+    "title": "USA v. Xochicale-Munoz",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2025-04-07",
+    "releaseDate": "2025-04-07",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-waed-2_24-cr-00129",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "GERARDO XOCHICALE-MUNOZ Case Number: 2:24-CR-00129-RLP-1 USM Number: 36961-511 Joel Anand Baumann / Carter Powers Beggs Defendant's Attorney THE DEFENDANT: ☒ pleaded guilty to count(s) 1 of the Indictment ☐ pleaded nolo contendere to count(s) which was accepted by the court. ☐ was found guilty on count(s) after a plea of not guilty. The defendant is adjudicated guilty of these offenses: Title & Section / Nature of Offense Offense Ended Count 8 U.S.C. §…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "GERARDO XOCHICALE-MUNOZ Case Number: 2:24-CR-00129-RLP-1 USM Number: 36961-511 Joel Anand Baumann / Carter Powers Beggs Defendant's Attorney THE DEFENDANT: ☒ pleaded guilty to count(s) 1 of the Indictment ☐ pleaded nolo contendere to count(s) which was accepted by the court. ☐ was found guilty on count(s) after a plea of not guilty. The defendant is adjudicated guilty of these offenses: Title & Section / Nature of Offense Offense Ended Count 8 U.S.C. § 1326 - ALIEN IN THE UNITED STATES AFTER DEPORTATION 09/15/2024 1 The defendant is sentenced as provided in pages 2 through 7 of this judgment. The sentence is imposed pursuant to the Sentencing Reform Act of 1984. ☐ The defendant has been…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-27",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-waed-2_24-cr-00135",
     "title": "USA v. Laducer",
     "agency": "COURT",
@@ -283231,6 +283366,33 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-USCOURTS-waed-2_24-cv-00324",
+    "title": "Beal v. Warner",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2025-07-09",
+    "releaseDate": "2025-07-09",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-waed-2_24-cv-00324",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "11/11) Judgment in a Civil Action UNITED STATES DISTRICT COURT for th _ ) ) ) ) ) P v."
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-27",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-waed-2_24-cv-00326",
     "title": "Case Name in Social Security Case - Unavailable",
     "agency": "COURT",
@@ -283282,6 +283444,33 @@
       "federal court opinion"
     ],
     "addedAt": "2026-10-13",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-waed-2_24-cv-00334",
+    "title": "Dam v. Waldron et al",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2025-04-09",
+    "releaseDate": "2025-04-09",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-waed-2_24-cv-00334",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "WALDRON, Chapter 7 Panel Trustee; POTOMAC LAW GROUP PLLC, Appellees. 2:24-CV-00334-SAB ORDER OF DISMISSAL Before the Court is Appellees’ Motion to Dismiss Jun Dam’s Appeal on Equitable Grounds, ECF No. BACKGROUND The Giga Watt Project was formed to build and run a large-scale cryptocurrency mining operation.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "WALDRON, Chapter 7 Panel Trustee; POTOMAC LAW GROUP PLLC, Appellees. 2:24-CV-00334-SAB ORDER OF DISMISSAL Before the Court is Appellees’ Motion to Dismiss Jun Dam’s Appeal on Equitable Grounds, ECF No. BACKGROUND The Giga Watt Project was formed to build and run a large-scale cryptocurrency mining operation. As part of the project, Giga Watt sold so-called “WTT Tokens” that entitled a token purchaser to use electricity generated by the Giga Watt facility to mine and generate cryptocurrency. The sales proceeds from the WTT Tokens totaled more than $22 million, which was held by Perkins Coie LLP (“Perkins”) in an escrow account. After the initial sale of tokens was complete, Perkins provided…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-27",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
@@ -289665,6 +289854,33 @@
       "federal court opinion"
     ],
     "addedAt": "2026-10-10",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-waed-4_24-cv-05121",
+    "title": "Howard v. Huggins et al",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2025-05-27",
+    "releaseDate": "2025-05-27",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-waed-4_24-cv-05121",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "11/11) Judgment in a Civil Action UNITED STATES DISTRICT COURT for th H _ ) ) ) ) ) Plaintiff v. MCAVOY, CLERK May 27, 2025 Eastern District of Washington ARKANGEL D. 23, is DISMISSED with prejudice for failure to state a claim upon which relief may be granted under 28 U.S.C. §§ 1915(e)(2) and 1915A(b)(1). ✔ Mary K.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "11/11) Judgment in a Civil Action UNITED STATES DISTRICT COURT for th H _ ) ) ) ) ) Plaintiff v. MCAVOY, CLERK May 27, 2025 Eastern District of Washington ARKANGEL D. 23, is DISMISSED with prejudice for failure to state a claim upon which relief may be granted under 28 U.S.C. §§ 1915(e)(2) and 1915A(b)(1). ✔ Mary K. McAVOY s/ Lee Reams Lee Reams Case 4:24-cv-05121-MKD ECF No."
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-27",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
