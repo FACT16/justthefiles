@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T22:48:52.893Z",
+  "generatedAt": "2026-12-28T07:47:28.488Z",
   "sources": [
     {
       "id": "govinfo-search",
@@ -9,9 +9,9 @@
     },
     {
       "id": "nara-catalog",
-      "ok": true,
-      "added": 149,
-      "detail": "15 topic queries"
+      "ok": false,
+      "added": 139,
+      "detail": "failed topics: uap (HTTP 502)"
     },
     {
       "id": "govinfo-latest",
@@ -33,7 +33,7 @@
     {
       "id": "nara-uap-rg615",
       "ok": true,
-      "added": 50
+      "added": 60
     },
     {
       "id": "nara-release-lists",
