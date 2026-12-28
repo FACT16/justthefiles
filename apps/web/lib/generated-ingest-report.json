@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-28T07:47:28.488Z",
+  "generatedAt": "2026-12-28T23:14:40.990Z",
   "sources": [
     {
       "id": "govinfo-search",
       "ok": true,
-      "added": 787,
+      "added": 825,
       "detail": "15 topics × 2 sort orders"
     },
     {
       "id": "nara-catalog",
-      "ok": false,
-      "added": 139,
-      "detail": "failed topics: uap (HTTP 502)"
+      "ok": true,
+      "added": 149,
+      "detail": "15 topic queries"
     },
     {
       "id": "govinfo-latest",
       "ok": true,
-      "added": 654,
+      "added": 669,
       "detail": "7 collection feeds"
     },
     {
@@ -33,7 +33,7 @@
     {
       "id": "nara-uap-rg615",
       "ok": true,
-      "added": 60
+      "added": 50
     },
     {
       "id": "nara-release-lists",
