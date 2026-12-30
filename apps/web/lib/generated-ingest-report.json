@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-30T07:40:43.748Z",
+  "generatedAt": "2026-12-30T20:06:03.255Z",
   "sources": [
     {
       "id": "govinfo-search",
       "ok": true,
-      "added": 709,
+      "added": 712,
       "detail": "15 topics × 2 sort orders"
     },
     {
@@ -16,7 +16,7 @@
     {
       "id": "govinfo-latest",
       "ok": true,
-      "added": 667,
+      "added": 674,
       "detail": "7 collection feeds"
     },
     {

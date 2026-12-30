@@ -17816,7 +17816,7 @@
     "tags": [
       "CDOC"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-18"
   },
   {
@@ -27562,6 +27562,64 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-CHRG-118hhrg64523",
+    "title": "Connecting Every American: The Future of Rural Broadband Funding",
+    "agency": "SENATE",
+    "collection": "latest",
+    "topics": [
+      "latest"
+    ],
+    "docDate": "2023-09-21",
+    "releaseDate": "2023-09-21",
+    "originalUrl": "https://www.govinfo.gov/app/details/CHRG-118hhrg64523",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "LATTA, Ohio Ranking Member BRETT GUTHRIE, Kentucky ANNA G. MATSUI, California TIM WALBERG, Michigan Ranking Member EARL L. ``BUDDY'' CARTER, Georgia, YVETTE D. ESHOO, California JOHN JOYCE, Pennsylvania TONY CARDENAS, California RANDY K.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "LATTA, Ohio Ranking Member BRETT GUTHRIE, Kentucky ANNA G. ESHOO, California H. MORGAN GRIFFITH, Virginia DIANA DeGETTE, Colorado GUS M. BILIRAKIS, Florida JAN SCHAKOWSKY, Illinois BILL JOHNSON, Ohio DORIS O. MATSUI, California LARRY BUCSHON, Indiana KATHY CASTOR, Florida RICHARD HUDSON, North Carolina JOHN P. SARBANES, Maryland TIM WALBERG, Michigan PAUL TONKO, New York EARL L. ``BUDDY'' CARTER, Georgia YVETTE D. CLARKE, New York JEFF DUNCAN, South Carolina TONY CARDENAS, California GARY J. PALMER, Alabama RAUL RUIZ, California NEAL P. DUNN, Florida SCOTT H. PETERS, California JOHN R. CURTIS, Utah DEBBIE DINGELL, Michigan DEBBIE LESKO, Arizona MARC A. VEASEY, Texas GREG PENCE, Indiana ANN M. KUSTER, New Hampshire DAN CRENSHAW, Texas ROBIN L. KELLY, Illinois JOHN JOYCE, Pennsylvania NANETTE DIAZ BARRAGAN, California KELLY ARMSTRONG, North Dakota, Vice LISA BLUNT ROCHESTER, Delaware Chair DARREN SOTO, Florida RANDY K. WEBER, Sr., Texas ANGIE CRAIG, Minnesota RICK W. ALLEN, Georgia KIM SCHRIER, Washington TROY BALDERSON, Ohio LORI TRAHAN, Massachusetts RUSS FULCHER, Idaho LIZZIE FLETCHER, Texas AUGUST PFLUGER, Texas DIANA HARSHBARGER, Tennessee MARIANNETTE MILLEREKS, Iowa KAT CAMMACK, Florida JAY OBERNOLTE, California ------ Professional Staff NATE HODSON, Staff Director SARAH BURKE, Deputy Staff Director TIFFANY GUARASCIO, Minority Staff Director Subcommittee on Communications and Technology ROBERT E. LATTA, Ohio Chairman GUS M. BILIRAKIS, Florida DORIS O. MATSUI, California…"
+      }
+    ],
+    "entities": [
+      "September 11 attacks"
+    ],
+    "tags": [
+      "congressional hearing"
+    ],
+    "addedAt": "2026-12-30",
+    "excerptOnly": true,
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-CHRG-118hhrg64524",
+    "title": "Revitalizing America Through the Reauthorization of the Brownfields Program",
+    "agency": "SENATE",
+    "collection": "latest",
+    "topics": [
+      "latest"
+    ],
+    "docDate": "2023-09-27",
+    "releaseDate": "2023-09-27",
+    "originalUrl": "https://www.govinfo.gov/app/details/CHRG-118hhrg64524",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "LATTA, Ohio Ranking Member BRETT GUTHRIE, Kentucky ANNA G. PALMER, Alabama Ranking Member DAN CRENSHAW, Texas DIANA DeGETTE, Colorado JOHN JOYCE, Pennsylvania, Vice JAN SCHAKOWSKY, Illinois Chair JOHN P. 17 Witnesses Barry Breen, Principal Deputy Assistant Administrator, Office of Land and Emergency Management, U.S.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "LATTA, Ohio Ranking Member BRETT GUTHRIE, Kentucky ANNA G. ESHOO, California H. MORGAN GRIFFITH, Virginia DIANA DeGETTE, Colorado GUS M. BILIRAKIS, Florida JAN SCHAKOWSKY, Illinois BILL JOHNSON, Ohio DORIS O. MATSUI, California LARRY BUCSHON, Indiana KATHY CASTOR, Florida RICHARD HUDSON, North Carolina JOHN P. SARBANES, Maryland TIM WALBERG, Michigan PAUL TONKO, New York EARL L. ``BUDDY'' CARTER, Georgia YVETTE D. CLARKE, New York JEFF DUNCAN, South Carolina TONY CARDENAS, California GARY J. PALMER, Alabama RAUL RUIZ, California NEAL P. DUNN, Florida SCOTT H. PETERS, California JOHN R. CURTIS, Utah DEBBIE DINGELL, Michigan DEBBIE LESKO, Arizona MARC A. VEASEY, Texas GREG PENCE, Indiana ANN M. KUSTER, New Hampshire DAN CRENSHAW, Texas ROBIN L. KELLY, Illinois JOHN JOYCE, Pennsylvania NANETTE DIAZ BARRAGAN, California KELLY ARMSTRONG, North Dakota, Vice LISA BLUNT ROCHESTER, Delaware Chair DARREN SOTO, Florida RANDY K. WEBER, Sr., Texas ANGIE CRAIG, Minnesota RICK W. ALLEN, Georgia KIM SCHRIER, Washington TROY BALDERSON, Ohio LORI TRAHAN, Massachusetts RUSS FULCHER, Idaho LIZZIE FLETCHER, Texas AUGUST PFLUGER, Texas DIANA HARSHBARGER, Tennessee MARIANNETTE MILLEREKS, Iowa KAT CAMMACK, Florida JAY OBERNOLTE, California ------ Professional Staff NATE HODSON, Staff Director SARAH BURKE, Deputy Staff Director TIFFANY GUARASCIO, Minority Staff Director Subcommittee on Environment, Manufacturing, and Critical Materials BILL JOHNSON, Ohio Chairman EARL L. ``BUDDY'' CARTER, Georgia…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "congressional hearing"
+    ],
+    "addedAt": "2026-12-30",
+    "excerptOnly": true,
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-CHRG-118hhrg64598",
     "title": "[ERRATA]",
     "agency": "SENATE",
@@ -29190,6 +29248,39 @@
     "excerptOnly": true,
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source.",
     "addedAt": "2026-09-24"
+  },
+  {
+    "id": "gov-CHRG-119hhrg60949",
+    "title": "Oversight Hearing on Fix Our Forests: Advancing Innovative Technologies to Improve Forest Management and Prevent Wildfires",
+    "agency": "SENATE",
+    "collection": "fbi-files",
+    "topics": [
+      "fbi-files",
+      "latest"
+    ],
+    "docDate": "2025-06-26",
+    "releaseDate": "2025-06-26",
+    "originalUrl": "https://www.govinfo.gov/app/details/CHRG-119hhrg60949",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "WITTMAN, VA, Vice Chairman JARED HUFFMAN, CA, Ranking Member Robert J. Wittman, VA Joe Neguse, CO Tom McClintock, CA Teresa Leger Fernandez, NM Paul Gosar, AZ Melanie A. Hoyle, OR Doug LaMalfa, CA Seth Magaziner, RI Daniel Webster, FL Jared Golden, ME Russ Fulcher, ID Dave Min, CA Pete Stauber, MN Maxine Dexter, OR Tom Tiffany, WI Pablo Jose Hernandez, PR Lauren Boebert, CO Emily Randall, WA Cliff Bentz, OR Yassamin Ansari, AZ Jen Kiggans, VA Sarah…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "WITTMAN, VA, Vice Chairman JARED HUFFMAN, CA, Ranking Member Robert J. Wittman, VA Joe Neguse, CO Tom McClintock, CA Teresa Leger Fernandez, NM Paul Gosar, AZ Melanie A. Stansbury, NM Aumua Amata C. Radewagen, AS Val T. Hoyle, OR Doug LaMalfa, CA Seth Magaziner, RI Daniel Webster, FL Jared Golden, ME Russ Fulcher, ID Dave Min, CA Pete Stauber, MN Maxine Dexter, OR Tom Tiffany, WI Pablo Jose Hernandez, PR Lauren Boebert, CO Emily Randall, WA Cliff Bentz, OR Yassamin Ansari, AZ Jen Kiggans, VA Sarah Elfreth, MD Wesley P. Hunt, TX Adam Gray, CA Mike Collins, GA Luz Rivas, CA Harriet M. Hageman, WY Nydia M. Velazquez, NY Mark Amodei, NV Debbie Dingell, MI Tim Walberg, MI Darren Soto, FL Mike Ezell, MS Julia Brownley, CA Celeste Maloy, UT Susie Lee, NV Addison McDowell, NC Jeff Crank, CO Nick Begich, AK Jeff Hurd, CO Mike Kennedy, UT Vivian Moeglein, Staff Director William David, Chief Counsel Ana Unruh Cohen, Democratic Staff Director http://naturalresources.house.gov ------ SUBCOMMITTEE ON FEDERAL LANDS TOM TIFFANY, WI, Chairman MIKE KENNEDY, UT, Vice Chair JOE NEGUSE, CO, Ranking Member Tom McClintock, CA Teresa Leger Fernandez, NM Russ Fulcher, ID Melanie A. Stansbury, NM Pete Stauber, MN Jared Golden, ME Cliff Bentz, OR Maxine Dexter, OR Wesley P. Hunt, TX Emily Randall, WA Mark Amodei, NV Vacancy Celeste Maloy, UT Jared Huffman, CA, ex officio Mike Kennedy, UT Bruce Westerman, AR, ex officio ---------- CONTENTS ---------- Page Hearing…"
+      }
+    ],
+    "entities": [
+      "Donald Trump",
+      "John F. Kennedy",
+      "Department of Defense"
+    ],
+    "tags": [
+      "CHRG"
+    ],
+    "addedAt": "2026-12-30",
+    "excerptOnly": true,
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
     "id": "gov-CHRG-119hhrg60951",
@@ -34832,6 +34923,38 @@
     "excerptOnly": true,
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source.",
     "addedAt": "2026-12-18"
+  },
+  {
+    "id": "gov-CHRG-119hhrg66109",
+    "title": "A Climate of Bias: How Environmental Activists Influence the Judiciary",
+    "agency": "SENATE",
+    "collection": "latest",
+    "topics": [
+      "latest"
+    ],
+    "docDate": "2026-12-01",
+    "releaseDate": "2026-12-01",
+    "originalUrl": "https://www.govinfo.gov/app/details/CHRG-119hhrg66109",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "63 Materials submitted by the Honorable Jamie Raskin, Ranking Member of the Committee on the Judiciary from the State of Maryland, for the record An article entitled, ``The rightwing campaign to control how US judges view the climate crisis,'' Jun. 10, 2026, The Guardian A letter to the Honorable Jim Jordan, Chair of the Committee on the Judiciary from the State of Ohio, and the Honorable Darrell Issa, Chair of the Subcommittee on Courts, Intellectual…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "63 Materials submitted by the Honorable Jamie Raskin, Ranking Member of the Committee on the Judiciary from the State of Maryland, for the record An article entitled, ``The rightwing campaign to control how US judges view the climate crisis,'' Jun. 10, 2026, The Guardian A letter to the Honorable Jim Jordan, Chair of the Committee on the Judiciary from the State of Ohio, and the Honorable Darrell Issa, Chair of the Subcommittee on Courts, Intellectual Property, Artificial Intelligence, and the Internet from the State of California, from Maynard Nexsen, sent to Mr. Michael Burger, Apr. 20, 2026 An article entitled,``Top Science Body Deletes Climate Chapter From Judges' Manual,'' Aug 10, 2026, The New York Times Materials submitted by the Honorable Darrell Issa, Chair of the Subcommittee on Courts, Intellectual Property, Artificial Intelligence, and the Internet from the State of California, for the record A report entitled, ``Report: How Radical Environmental Special Interests Manipulate the Federal Judiciary,'' Sept. 30, 2026, Interim Staff Report, Committee on the Judiciary A letter to the Honorable Robin L. Rosenberg, Director of the Federal Judicial Center, from the Office of the West Virginia Attorney General, signed by multiple States Attorney's Generals, Jan. 29, 2026 A letter to the former Hon. Pamela Bondi Attorney General of the United States, and the Hon. John Eisenberg Assistant Attorney General for National Security, from the Montana Attorney General, signed by…"
+      }
+    ],
+    "entities": [
+      "Donald Trump",
+      "Federal Bureau of Investigation",
+      "Department of Justice"
+    ],
+    "tags": [
+      "congressional hearing"
+    ],
+    "addedAt": "2026-12-30",
+    "excerptOnly": true,
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
     "id": "gov-CHRG-119hhrg66167",
@@ -52409,6 +52532,43 @@
     "addedAt": "2026-09-10"
   },
   {
+    "id": "gov-CPRT-118HPRT53578",
+    "title": "RULES ADOPTED BY THE COMMITTEES OF THE HOUSE OF REPRESENTATIVES",
+    "agency": "SENATE",
+    "collection": "fbi-files",
+    "topics": [
+      "fbi-files",
+      "covid-19",
+      "latest"
+    ],
+    "docDate": "2024-01-06",
+    "releaseDate": "2024-01-06",
+    "originalUrl": "https://www.govinfo.gov/app/details/CPRT-118HPRT53578",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "McGOVERN, Massachusetts, Chair Ranking Member GUY RESCHENTHALER, Pennsylvania MARY GAY SCANLON, Pennsylvania MICHELLE FISCHBACH, Minnesota JOE NEGUSE, Colorado THOMAS MASSIE, Kentucky TERESA LEGER FERNANDEZ, New Mexico RALPH NORMAN, South Carolina CHIP ROY, Texas ERIN HOUCHIN, Indiana NICHOLAS A. BURGESS, Texas, Chair TOM COLE, Oklahoma MARY GAY SCANLON, Pennsylvania, GUY RESCHENTHALER, Pennsylvania, Ranking Member Vice Chair JAMES P. 392…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "McGOVERN, Massachusetts, Chair Ranking Member GUY RESCHENTHALER, Pennsylvania MARY GAY SCANLON, Pennsylvania MICHELLE FISCHBACH, Minnesota JOE NEGUSE, Colorado THOMAS MASSIE, Kentucky TERESA LEGER FERNANDEZ, New Mexico RALPH NORMAN, South Carolina CHIP ROY, Texas ERIN HOUCHIN, Indiana NICHOLAS A. LANGWORTHY, New York Kelly Dixon Chambers, Staff Director Don Sisson, Minority Staff Director ------ Subcommittee on Rules and Organization of the House MICHAEL C. BURGESS, Texas, Chair TOM COLE, Oklahoma MARY GAY SCANLON, Pennsylvania, GUY RESCHENTHALER, Pennsylvania, Ranking Member Vice Chair JAMES P. McGOVERN, Massachusetts THOMAS MASSIE, Kentucky ERIN HOUCHIN, Indiana Jennifer Belair, Staff Director Caitlin Hodgkins, Minority Staff Director ------ Subcommittee on Legislative and Budget Process MICHELLE FISCHBACH, Minnesota, Chair TOM COLE, Oklahoma TERESA LEGER FERNANDEZ, New RALPH NORMAN, South Carolina, Mexico, Vice Chair Ranking Member CHIP ROY, Texas JOE NEGUSE, Colorado NICHOLAS A. LANGWORTHY, New York Steve Waskiewicz, Staff Director Caitlin Hodgkins, Minority Staff Director C O N T E N T S ---------- Part I--Standing Committees of the House Page Committee on Agriculture......................................... 2 Committee on Appropriations...................................... 24 Committee on Armed Services...................................... 36 Committee on the Budget.......................................... 49 Committee on Education and the…"
+      }
+    ],
+    "entities": [
+      "Ghislaine Maxwell",
+      "Central Intelligence Agency",
+      "Federal Bureau of Investigation",
+      "National Security Agency",
+      "Department of Defense",
+      "Department of Justice"
+    ],
+    "tags": [
+      "CPRT"
+    ],
+    "addedAt": "2026-12-30",
+    "excerptOnly": true,
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-CPRT-118HPRT55837",
     "title": "AGRICULTURE'S TRIBUNAL A BICENTENNIAL HISTORY OF THE HOUSE COMMITTEE ON AGRICULTURE",
     "agency": "SENATE",
@@ -54786,7 +54946,7 @@
     "tags": [
       "committee print"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-15"
   },
   {
@@ -70903,6 +71063,62 @@
     "addedAt": "2026-12-08"
   },
   {
+    "id": "gov-CRPT-119srpt182",
+    "title": "RESPECT ACT OF 2025",
+    "agency": "SENATE",
+    "collection": "latest",
+    "topics": [
+      "latest"
+    ],
+    "docDate": "2026-12-15",
+    "releaseDate": "2026-12-15",
+    "originalUrl": "https://www.govinfo.gov/app/details/CRPT-119srpt182",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "Senate Report 119-182 - RESPECT ACT OF 2025 [Senate Report 119-182] [From the U.S. Moran, from the Committee on Veterans' Affairs, submitted the following R E P O R T [To accompany S. 2807] [Including cost estimate of the Congressional Budget Office] The Committee on Veterans' Affairs, to which was referred the bill (S.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "Senate Report 119-182 - RESPECT ACT OF 2025 [Senate Report 119-182] [From the U.S. Government Publishing Office] House Calendar No. 741 119th Congress } { Report SENATE 2d Session } { 119-182 ======================================================================= RESPECT ACT OF 2025 ---------------- December 15, 2026.--Ordered to be printed ---------------- Mr. Moran, from the Committee on Veterans' Affairs, submitted the following R E P O R T [To accompany S. 2807] [Including cost estimate of the Congressional Budget Office] The Committee on Veterans' Affairs, to which was referred the bill (S. 2807) to amend title 38, United States Code, to modify the applicability of the authority to reconsider decisions of the Secretary of Veterans Affairs or the Secretary of the Army to inter the remains or honor the memory of a person in a national cemetery, and for other purposes, having considered the same, reports favorably thereon with an amendment and recommends that the bill, as amended, do pass. Introduction On September 16, 2025, Senator John Cornyn from Texas introduced S. 2807, the Restoring the Sanctity of Public Entombments, Cemeteries, and Tributes (RESPECT) Act of 2025. Senators Mazie Hirono from Hawaii, Lisa Murkowski from Alaska, John Fetterman from Pennsylvania, Rick Scott from Florida, and Adam Schiff from California are original cosponsors of the bill. The bill was referred to the Committee on Veterans' Affairs (hereinafter, ``Committee''). Committee Hearings On…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "committee report"
+    ],
+    "addedAt": "2026-12-30",
+    "excerptOnly": true,
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-CRPT-119srpt183",
+    "title": "ENSURING VETERANS' FINAL RESTING PLACE ACT OF 2025",
+    "agency": "SENATE",
+    "collection": "latest",
+    "topics": [
+      "latest"
+    ],
+    "docDate": "2026-12-16",
+    "releaseDate": "2026-12-16",
+    "originalUrl": "https://www.govinfo.gov/app/details/CRPT-119srpt183",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "Moran, from the Committee on Veterans' Affairs, submitted the following R E P O R T [To accompany S. 1116] [Including cost estimate of the Congressional Budget Office] The Committee on Veterans' Affairs, to which was referred the bill (S. 1116) to amend title 38, United States Code to authorize the provision of certain additional burial benefits for individuals for whom an urn or plaque is furnished, and for other purposes, having considered the same,…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "Moran, from the Committee on Veterans' Affairs, submitted the following R E P O R T [To accompany S. 1116] [Including cost estimate of the Congressional Budget Office] The Committee on Veterans' Affairs, to which was referred the bill (S. 1116) to amend title 38, United States Code to authorize the provision of certain additional burial benefits for individuals for whom an urn or plaque is furnished, and for other purposes, having considered the same, reports favorably thereon with an amendment and recommends that the bill, as amended, do pass. Introduction On March 25, 2025, Senator Jim Banks from Indiana introduced S. 1116, the Ensuring Veterans' Final Resting Place Act of 2025. Senator Susan Collins from Maine is an original cosponsor of the bill. Senator Jacky Rosen from Nevada later joined as a cosponsor. The bill was referred to the Committee on Veterans' Affairs (hereinafter, ``Committee''). Committee Hearings On December 10, 2025, the Committee held a hearing on legislation pending before the Committee, including S. 1116. Testimony was received from: Margarita Devlin, Principal Deputy Undersecretary for Benefits, U.S. Department of Veterans Affairs; Morgan Brown, National Legislative Director, Paralyzed Veterans of America; Nancy A. Springer, Acting Director, National Legislative Service, Veterans of Foreign Wars of the United States; and Barton Stichman, Co-Founder & Special Counsel, National Veterans Legal Services Program. Committee Meeting After reviewing the…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "committee report"
+    ],
+    "addedAt": "2026-12-30",
+    "excerptOnly": true,
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-CRPT-119srpt35",
     "title": "AGE OF FRAUD: SCAMS FACING OUR NATION'S SENIORS",
     "agency": "SENATE",
@@ -73329,7 +73545,7 @@
     "tags": [
       "FR"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-17"
   },
   {
@@ -73364,6 +73580,37 @@
       "FR"
     ],
     "addedAt": "2026-12-24",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-FR-2026-12-29",
+    "title": "Joint Employer Status Under the Fair Labor Standards Act, Family and Medical Leave Act, and Migrant and Seasonal Agricultural Worker Protection Act",
+    "agency": "OTHER",
+    "collection": "fbi-files",
+    "topics": [
+      "fbi-files"
+    ],
+    "docDate": "2026-12-29",
+    "releaseDate": "2026-12-29",
+    "originalUrl": "https://www.govinfo.gov/app/details/FR-2026-12-29",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "247 / Tuesday, December 29, 2026 / Contents The FEDERAL REGISTER (ISSN 0097–6326) is published daily, Monday through Friday, except official holidays, by the Office of the Federal Register, National Archives and Records Administration, under the Federal Register Act (44 U.S.C. 15) and the regulations of the Administrative Committee of the Federal Register (1 CFR Ch. Government Publishing Office, is the exclusive distributor of the official edition.",
+    "pages": [
+      {
+        "pageNumber": 2,
+        "text": "247 / Tuesday, December 29, 2026 / Contents The FEDERAL REGISTER (ISSN 0097–6326) is published daily, Monday through Friday, except official holidays, by the Office of the Federal Register, National Archives and Records Administration, under the Federal Register Act (44 U.S.C. 15) and the regulations of the Administrative Committee of the Federal Register (1 CFR Ch. Government Publishing Office, is the exclusive distributor of the official edition. The FEDERAL REGISTER provides a uniform system for making available to the public regulations and legal notices issued by Federal agencies. These include Presidential proclamations and Executive Orders, Federal agency documents having general applicability and legal effect, documents required to be published by act of Congress, and other Federal agency documents of public interest. Documents are on file for public inspection in the Office of the Federal Register the day before they are published, unless the issuing agency requests earlier filing. For a list of documents currently on file for public inspection, see www.federalregister.gov. The seal of the National Archives and Records Administration authenticates the Federal Register as…"
+      },
+      {
+        "pageNumber": 5,
+        "text": "To subscribe to the Federal Register Table of Contents electronic mailing list, go to https://public.govdelivery.com/ accounts/USGPOOFR/subscriber/new, enter your e-mail address, then follow the instructions to join, leave, or manage your subscription."
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "FR"
+    ],
+    "addedAt": "2026-12-30",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
@@ -116517,7 +116764,7 @@
     "tags": [
       "congressional hearing"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-06"
   },
   {
@@ -120604,7 +120851,7 @@
     "tags": [
       "committee print"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-06"
   },
   {
@@ -120839,7 +121086,7 @@
     "tags": [
       "committee print"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-06"
   },
   {
@@ -121422,7 +121669,7 @@
     "tags": [
       "committee print"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-06"
   },
   {
@@ -122878,7 +123125,7 @@
     "tags": [
       "PAI"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-02"
   },
   {
@@ -131563,7 +131810,7 @@
     "tags": [
       "committee report"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-16"
   },
   {
@@ -131854,7 +132101,7 @@
     "tags": [
       "committee report"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-06"
   },
   {
@@ -136845,7 +137092,7 @@
     "tags": [
       "committee report"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-03"
   },
   {
@@ -137089,7 +137336,7 @@
     "tags": [
       "congressional document"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-03"
   },
   {
@@ -137548,7 +137795,7 @@
     "tags": [
       "SERIALSET;CDOC;BUDGET"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-03"
   },
   {
@@ -137570,7 +137817,7 @@
     "tags": [
       "congressional document"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-03"
   },
   {
@@ -137700,7 +137947,7 @@
     "tags": [
       "congressional document"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-03"
   },
   {
@@ -137809,7 +138056,7 @@
     "tags": [
       "congressional document"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-03"
   },
   {
@@ -137884,7 +138131,7 @@
     "tags": [
       "congressional document"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-03"
   },
   {
@@ -137991,7 +138238,7 @@
     "tags": [
       "congressional document"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-03"
   },
   {
@@ -138287,7 +138534,7 @@
     "tags": [
       "congressional document"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-03"
   },
   {
@@ -138373,7 +138620,7 @@
     "tags": [
       "congressional document"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-03"
   },
   {
@@ -138461,7 +138708,7 @@
     "tags": [
       "congressional document"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-03"
   },
   {
@@ -138600,7 +138847,7 @@
     "tags": [
       "congressional document"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-03"
   },
   {
@@ -138677,7 +138924,7 @@
     "tags": [
       "congressional document"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-03"
   },
   {
@@ -139009,7 +139256,7 @@
     "tags": [
       "congressional document"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-04"
   },
   {
@@ -139031,7 +139278,7 @@
     "tags": [
       "congressional document"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-04"
   },
   {
@@ -139053,7 +139300,7 @@
     "tags": [
       "congressional document"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-04"
   },
   {
@@ -140015,7 +140262,7 @@
     "tags": [
       "committee report"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-04"
   },
   {
@@ -141022,7 +141269,7 @@
     "tags": [
       "committee report"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-15"
   },
   {
@@ -141082,6 +141329,37 @@
     ],
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source.",
     "addedAt": "2026-12-16"
+  },
+  {
+    "id": "gov-SERIALSET-12881_01_00-005-0638-0000",
+    "title": "International animal quarantine station. January 28, 1970. -- Ordered to be printed;Nos. 634-635, 637-650, 652-718, 720-738: Miscellaneous reports on public bills. I.;U.S.…",
+    "agency": "SENATE",
+    "collection": "latest",
+    "topics": [
+      "latest"
+    ],
+    "docDate": "1970-01-28",
+    "releaseDate": "1970-01-28",
+    "originalUrl": "https://www.govinfo.gov/app/details/SERIALSET-12881_01_00-005-0638-0000",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "Jorpan of North Carolina, from the Committee on Agriculture and Forestry, submitted the following REPORT [To accompany S. 2306] The Committee on Agriculture and Forestry, to which was referred the bill (S. 2306) to provide for the establishment of an international quarantine station and to permit the entry therein of animals from any country and the subsequent movement of such animals into other parts of the United States for purposes of improving…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "Jorpan of North Carolina, from the Committee on Agriculture and Forestry, submitted the following REPORT [To accompany S. 2306] The Committee on Agriculture and Forestry, to which was referred the bill (S. 2306) to provide for the establishment of an international quarantine station and to permit the entry therein of animals from any country and the subsequent movement of such animals into other parts of the United States for purposes of improving livestock breeds, and for other purposes, having considered the same, reports favorably thereon with an amendment and recommends that the bill as amended do pass. This bill provides for the establishment of an international quaran- tine station, and the movement through it into the United States of animals which might otherwise be excluded by the animal quarantine laws. Such movement could be made only under conditions adequate to prevent the introduction of disease into the United States, and the Department of Agriculture advises that it regards such prevention as its prime responsibility. The bill would make it possible to bring in breeding stock to improve the U.S, livestock industry. The station would be located on an island within…"
+      },
+      {
+        "pageNumber": 2,
+        "text": "2 construction of the facilities and $1.3 million would be required an- nually for operating and maintenance costs. The latter amount would largely be recovered through user fees from importers. The prime consideration in operation of the station should be pre- vention of the entry of livestock and poultry diseases. The Department should make full use of current knowledge of foot-and-mouth disease, derived from both research and exper- lence, and apply without deviation all necessary requirements to prevent introduction of these diseases into any part of North America. Access to the quarantine facility should be restricted to sur- face carriers. Shipment of animals by air inevitably creates prob- lems of availability of alternate landing sites, none of which would be equipped to provide the necessary “safeguar ds against disease Eanamission . No animals should be brought to the quarantine facility until ol necessary buildings, equipment, and staff are available. Provision should be made for the immediate destruction and disposal of all susceptible animals exposed to any outbreak of foot- and-mouth disease or rinderpest that may occur at the quarantine station. Adequate measures…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "committee report"
+    ],
+    "addedAt": "2026-12-30",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
     "id": "gov-SERIALSET-12881_01_00-006-0639-0000",
@@ -141164,7 +141442,7 @@
     "tags": [
       "committee report"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-16"
   },
   {
@@ -141622,7 +141900,7 @@
     "tags": [
       "committee report"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-16"
   },
   {
@@ -144885,7 +145163,7 @@
     "tags": [
       "congressional document"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-04"
   },
   {
@@ -147075,7 +147353,7 @@
     "tags": [
       "congressional document"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-04"
   },
   {
@@ -147161,7 +147439,7 @@
     "tags": [
       "congressional document"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-04"
   },
   {
@@ -147276,7 +147554,7 @@
     "tags": [
       "committee report"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-04"
   },
   {
@@ -147421,7 +147699,7 @@
     "tags": [
       "congressional document"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-04"
   },
   {
@@ -147612,7 +147890,7 @@
     "tags": [
       "SERIALSET;CDOC"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-04"
   },
   {
@@ -147687,7 +147965,7 @@
     "tags": [
       "congressional document"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-04"
   },
   {
@@ -147761,7 +148039,7 @@
     "tags": [
       "congressional document"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-04"
   },
   {
@@ -147908,7 +148186,7 @@
     "tags": [
       "committee report"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-04"
   },
   {
@@ -148121,7 +148399,7 @@
     "tags": [
       "committee report"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-04"
   },
   {
@@ -148165,7 +148443,7 @@
     "tags": [
       "congressional document"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-04"
   },
   {
@@ -148189,7 +148467,7 @@
     "tags": [
       "SERIALSET;CDOC;BUDGET"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-04"
   },
   {
@@ -149362,7 +149640,7 @@
     "tags": [
       "congressional document"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-08"
   },
   {
@@ -149501,7 +149779,7 @@
     "tags": [
       "committee report"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-04"
   },
   {
@@ -150338,7 +150616,7 @@
     "tags": [
       "SERIALSET;CDOC;ERP"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-04"
   },
   {
@@ -150362,7 +150640,7 @@
     "tags": [
       "SERIALSET;CDOC;BUDGET"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-04"
   },
   {
@@ -150976,7 +151254,7 @@
     "tags": [
       "congressional document"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-08"
   },
   {
@@ -151374,7 +151652,7 @@
     "tags": [
       "committee report"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-04"
   },
   {
@@ -151420,7 +151698,7 @@
     "tags": [
       "SERIALSET;CDOC;BUDGET"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-04"
   },
   {
@@ -151495,7 +151773,7 @@
     "tags": [
       "congressional document"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-04"
   },
   {
@@ -152211,7 +152489,7 @@
     "tags": [
       "congressional document"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-04"
   },
   {
@@ -152235,7 +152513,7 @@
     "tags": [
       "SERIALSET;CDOC;BUDGET"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-04"
   },
   {
@@ -152425,7 +152703,7 @@
     "tags": [
       "congressional document"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-11"
   },
   {
@@ -152697,7 +152975,7 @@
     "tags": [
       "congressional document"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-11"
   },
   {
@@ -152874,7 +153152,7 @@
     "tags": [
       "congressional document"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-06"
   },
   {
@@ -152973,7 +153251,7 @@
     "tags": [
       "congressional document"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-14"
   },
   {
@@ -153155,7 +153433,7 @@
     "tags": [
       "congressional document"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-11"
   },
   {
@@ -153208,7 +153486,7 @@
     "tags": [
       "congressional document"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-11"
   },
   {
@@ -153294,7 +153572,7 @@
     "tags": [
       "congressional document"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-11"
   },
   {
@@ -153513,7 +153791,7 @@
     "tags": [
       "SERIALSET;CDOC"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-12"
   },
   {
@@ -153786,7 +154064,7 @@
     "tags": [
       "congressional document"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-12"
   },
   {
@@ -153938,7 +154216,7 @@
     "tags": [
       "congressional document"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-12"
   },
   {
@@ -153960,7 +154238,7 @@
     "tags": [
       "congressional document"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-12"
   },
   {
@@ -153982,7 +154260,7 @@
     "tags": [
       "congressional document"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-12"
   },
   {
@@ -154221,7 +154499,7 @@
     "tags": [
       "congressional document"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-14"
   },
   {
@@ -159874,6 +160152,33 @@
       "USCOURTS"
     ],
     "addedAt": "2026-10-25",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-ca5-26-70014",
+    "title": "Wessinger v. Westcott",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-28",
+    "releaseDate": "2026-12-28",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-ca5-26-70014",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "Per Curiam: * Todd Wessinger was convicted of murder and sentenced to death for shooting two co-workers in 1995. United States Court of Appeals Fifth Circuit FILED November 20, 2026 Thomas B. Plunkett, III Clerk Case: 26-70014 Document: 35-1 Page: 1 Date Filed: 11/20/2026 No.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "Per Curiam: * Todd Wessinger was convicted of murder and sentenced to death for shooting two co-workers in 1995. United States Court of Appeals Fifth Circuit FILED November 20, 2026 Thomas B. Plunkett, III Clerk Case: 26-70014 Document: 35-1 Page: 1 Date Filed: 11/20/2026"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-30",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
@@ -166048,6 +166353,27 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-USCOURTS-caed-1_23-cr-00115",
+    "title": "USA v. Zermeno et al",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-28",
+    "releaseDate": "2026-12-28",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-caed-1_23-cr-00115",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "",
+    "pages": [],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-30"
+  },
+  {
     "id": "gov-USCOURTS-caed-1_23-cr-00219",
     "title": "USA v. Zhu",
     "agency": "COURT",
@@ -166914,6 +167240,33 @@
       "federal court opinion"
     ],
     "addedAt": "2026-09-24",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-caed-1_23-cv-01290",
+    "title": "United States of America v. Chriso's Tree Trimming",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-28",
+    "releaseDate": "2026-12-28",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-caed-1_23-cv-01290",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "1 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 [Proposed] Order re Ex Parte Application to Continue Scheduling Conference IN THE UNITED STATES DISTRICT COURT EASTERN DISTRICT OF CALIFORNIA UNITED STATES OF AMERICA, Plaintiff, v. McAuliffe Pending before the Court is the United States’ ex parte application to continue the scheduling conference set for November 30, 2023. (Dkt. # 4.) Good cause appearing, IT IS HEREBY…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "1 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 [Proposed] Order re Ex Parte Application to Continue Scheduling Conference IN THE UNITED STATES DISTRICT COURT EASTERN DISTRICT OF CALIFORNIA UNITED STATES OF AMERICA, Plaintiff, v. McAuliffe Pending before the Court is the United States’ ex parte application to continue the scheduling conference set for November 30, 2023. (Dkt. # 4.) Good cause appearing, IT IS HEREBY ORDERED, the November 30, 2023, scheduling conference is reset to February 22, 2024, at 8:30 AM. before Magistrate Judge Barbara A."
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-30",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
@@ -172718,6 +173071,33 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-USCOURTS-caed-1_25-cv-01551",
+    "title": "Estate of William Turner et al v. California Department of Corrections and Rehabilitation et al",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-28",
+    "releaseDate": "2026-12-28",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-caed-1_25-cv-01551",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "5) Before the Court is the parties’ stipulation to extend the time in which Plaintiffs may file an amended complaint. 5.) For good cause shown, the Court hereby approves the stipulation and ORDERS that Plaintiffs shall file and serve their amended complaint within twenty-eight (28) days of this order. Defendants are relieved of their obligation to respond to the currently operative complaint, ECF No.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "5) Before the Court is the parties’ stipulation to extend the time in which Plaintiffs may file an amended complaint. 5.) For good cause shown, the Court hereby approves the stipulation and ORDERS that Plaintiffs shall file and serve their amended complaint within twenty-eight (28) days of this order. Defendants are relieved of their obligation to respond to the currently operative complaint, ECF No. Any further request for an extension shall be supported by good cause."
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-30",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-caed-1_25-cv-01574",
     "title": "(HC) Hernandez-Castro v. Lyons et al",
     "agency": "COURT",
@@ -173340,6 +173720,33 @@
       "federal court opinion"
     ],
     "addedAt": "2026-11-18",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-caed-1_26-cr-00233",
+    "title": "USA v. Vasquez et al",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-28",
+    "releaseDate": "2026-12-28",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-caed-1_26-cr-00233",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "Upon the defendant’s initial appearance being scheduled, the government is ordered to provide copies of the sealed complaints to defendant’s counsel.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "Upon the defendant’s initial appearance being scheduled, the government is ordered to provide copies of the sealed complaints to defendant’s counsel."
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-30",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
@@ -183128,6 +183535,33 @@
       "federal court opinion"
     ],
     "addedAt": "2026-09-25",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-caed-1_26-cv-05720",
+    "title": "Nwankwor et al v. Edlow",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-28",
+    "releaseDate": "2026-12-28",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-caed-1_26-cv-05720",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "United States District Court Eastern District of California Case Number: APPLICATION FOR PRO HAC VICE AND PROPOSED ORDER Defendant(s) Pursuant to Local Rule 180(b)(2) of the United States District Court for the Eastern District of California, hereby applies for permission to appear and participate as counsel in the above entitled action on behalf of the following party or parties: On (date), I was admitted to practice and presently in good standing in the…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "United States District Court Eastern District of California Case Number: APPLICATION FOR PRO HAC VICE AND PROPOSED ORDER Defendant(s) Pursuant to Local Rule 180(b)(2) of the United States District Court for the Eastern District of California, hereby applies for permission to appear and participate as counsel in the above entitled action on behalf of the following party or parties: On (date), I was admitted to practice and presently in good standing in the (court). A certificate of good standing from that court is submitted in conjunction with this application. I have not been disbarred or formally censured by a court of record or by a state bar association; and there are not disciplinary…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-30",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
@@ -193911,6 +194345,33 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-USCOURTS-caed-2_21-cv-00770",
+    "title": "Adena et al v. Shasta County et al",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-28",
+    "releaseDate": "2026-12-28",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-caed-2_21-cv-00770",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "HADDAD (SBN 189114) JULIA SHERWIN (SBN 189268) TERESA ALLEN (SBN 264865) HADDAD & SHERWIN LLP 505 Seventeenth Street Oakland, CA 94612 Telephone: (510) 452-5500 Facsimile: (510) 452-5510 Attorneys for Plaintiffs UNITED STATES DISTRICT COURT EASTERN DISTRICT OF CALIFORNIA JOHN ADENA, Deceased, by and through his Co- Successors in Interest, CIRCE ADENA and RICHARD ADENA; CIRCE ADENA, Individually, and RICHARD ADENA, Individually, Plaintiffs, vs. PURPOSES…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "HADDAD (SBN 189114) JULIA SHERWIN (SBN 189268) TERESA ALLEN (SBN 264865) HADDAD & SHERWIN LLP 505 Seventeenth Street Oakland, CA 94612 Telephone: (510) 452-5500 Facsimile: (510) 452-5510 Attorneys for Plaintiffs UNITED STATES DISTRICT COURT EASTERN DISTRICT OF CALIFORNIA JOHN ADENA, Deceased, by and through his Co- Successors in Interest, CIRCE ADENA and RICHARD ADENA; CIRCE ADENA, Individually, and RICHARD ADENA, Individually, Plaintiffs, vs."
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-30",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-caed-2_21-cv-00796",
     "title": "(PC) Garland v. Allison et al",
     "agency": "COURT",
@@ -194768,6 +195229,33 @@
       "federal court opinion"
     ],
     "addedAt": "2026-09-19",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-caed-2_22-cr-00153",
+    "title": "USA v. Stuckey",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-28",
+    "releaseDate": "2026-12-28",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-caed-2_22-cr-00153",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "This order sets forth the Court’s findings of fact and conclusions of law, as required by 18 U.S.C. § 3142(i), in addition to any other findings made at the hearing. (46 U.S.C. §§ 70501-70508); (2) an offense under 18 U.S.C. §§ 924(c), 956(a), or 2332b; (3) an offense listed in 18 U.S.C. § 2332b(g)(5)(B) for which a maximum term of imprisonment of 10 years or more is prescribed; (4) an offense under Chapter 77 of Title 18, U.S.C. (18 U.S.C. §§ 1581-1597)…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "11/16) Order of Detention Pending Trial UNITED STATES DISTRICT COURT for the Eastern District of California United States of America ) ) ) ) ) v. 2:22-mj-00101-DB Defendant ORDER OF DETENTION PENDING TRIAL Part I - Eligibility for Detention Upon the X Motion of the Government attorney pursuant to 18 U.S.C. § 3142(f)(1), or Motion of the Government or Court’s own motion pursuant to 18 U.S.C. § 3142(f)(2), the Court held a detention hearing and found that detention is warranted. This order sets forth the Court’s findings of fact and conclusions of law, as required by 18 U.S.C. § 3142(i), in addition to any other findings made at the hearing."
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-30",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
@@ -207623,6 +208111,33 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-USCOURTS-caed-2_26-cv-00228",
+    "title": "Lahore Gourmet Food, Inc. v. Westchester Surplus Lines Ins. Co.",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-28",
+    "releaseDate": "2026-12-28",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-caed-2_26-cv-00228",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "PARDINI, SB# 133878 Email: Julian.Pardini@lewisbrisbois.com 45 Fremont Street, Suite 3000 San Francisco, California 94105 Telephone: 415.362.2580 Facsimile: 415.434.0882 LINNA T. LOANGKOTE, SB# 287480 Email: Linna.Loangkote@lewisbrisbois.com 633 West 5th Street, Suite 4000 Los Angeles, California 90071 Telephone: 213.250.1800 Facsimile: 213.250.7900 Attorneys for Defendant WESTCHESTER SURPLUS LINES INSURANCE COMPANY UNITED STATES DISTRICT COURT EASTERN…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "PARDINI, SB# 133878 Email: Julian.Pardini@lewisbrisbois.com 45 Fremont Street, Suite 3000 San Francisco, California 94105 Telephone: 415.362.2580 Facsimile: 415.434.0882 LINNA T. LOANGKOTE, SB# 287480 Email: Linna.Loangkote@lewisbrisbois.com 633 West 5th Street, Suite 4000 Los Angeles, California 90071 Telephone: 213.250.1800 Facsimile: 213.250.7900 Attorneys for Defendant WESTCHESTER SURPLUS LINES INSURANCE COMPANY UNITED STATES DISTRICT COURT EASTERN DISTRICT OF CALIFORNIA LAHORE GOURMET FOOD, INC., Plaintiff, v."
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-30",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-caed-2_26-cv-00239",
     "title": "(PS) The People of the State of CA v. Wolpert",
     "agency": "COURT",
@@ -209618,6 +210133,33 @@
       "federal court opinion"
     ],
     "addedAt": "2026-10-22",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-caed-2_26-cv-01658",
+    "title": "(PS) Hollis v. Patton et al",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-28",
+    "releaseDate": "2026-12-28",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-caed-2_26-cv-01658",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "8:25-cv-02810-AB-ACCV Date: April 14, 2026 Title: Matthew James Hollis v. 1.) Specifically, Plaintiff sued Joshua Thomas Patton (“Patton”), Stephen R. Plaintiff resides in Orange County, California, within the Central District, Southern Division, where the effects and impact of Defendant’s unlawful conduct continue to cause ongoing harm.” (ECF No.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "8:25-cv-02810-AB-ACCV Date: April 14, 2026 Title: Matthew James Hollis v. 1.) Specifically, Plaintiff sued Joshua Thomas Patton (“Patton”), Stephen R."
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-30",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
@@ -214308,6 +214850,33 @@
       "federal court opinion"
     ],
     "addedAt": "2026-12-29",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-caed-2_26-cv-03546",
+    "title": "Boston v. U.S. Bank National Assoc., et al",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-28",
+    "releaseDate": "2026-12-28",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-caed-2_26-cv-03546",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "144) Current Response Deadline: November 30, 2026 New Response Deadline: December 30, 2026 After consideration of the pleadings as well as all other matters presented to the Court, and good cause having been shown, the Court rules as follows: The Court GRANTS the Stipulation between Plaintiff Teryl Lynn Boston (“Plaintiff”) and Defendant U.S. Bank”) (collectively referred to as “Parties”), to extend U.S. Bank’s time to file a responsive pleading in this…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "144) Current Response Deadline: November 30, 2026 New Response Deadline: December 30, 2026 After consideration of the pleadings as well as all other matters presented to the Court, and good cause having been shown, the Court rules as follows: The Court GRANTS the Stipulation between Plaintiff Teryl Lynn Boston (“Plaintiff”) and Defendant U.S. Bank”) (collectively referred to as “Parties”), to extend U.S. Bank’s time to file a responsive pleading in this action to Plaintiff’s Complaint. Bank’s responsive pleading deadline shall be extended by thirty (30) days up to and including December 30, 2026."
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-30",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
@@ -223974,6 +224543,33 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-USCOURTS-casd-3_26-cv-04529",
+    "title": "Hill v. Martin Marietta Materials, Inc. et al",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-28",
+    "releaseDate": "2026-12-28",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-casd-3_26-cv-04529",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "17] Before the Court is the parties’ Joint Stipulation to Hold Motion to Consolidate in Abeyance Pending Ruling on Motion to Remand (the “Joint Stipulation”). Having considered the Joint Stipulation, and good cause appearing, the Court GRANTS the Joint Stipulation and ORDERS as follows: 1. The briefing schedule on Defendant’s Motion to Consolidate [ECF No.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "17] Before the Court is the parties’ Joint Stipulation to Hold Motion to Consolidate in Abeyance Pending Ruling on Motion to Remand (the “Joint Stipulation”). Having considered the Joint Stipulation, and good cause appearing, the Court GRANTS the Joint Stipulation and ORDERS as follows: 1. The briefing schedule on Defendant’s Motion to Consolidate [ECF No. The Motion to Consolidate is held in abeyance pending a ruling on Plaintiff’s Motion to Remand in Hill v. Plaintiff shall file the Motion to Remand in the PAGA Action on or before November 2, 2026."
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-30",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-casd-3_26-cv-04576",
     "title": "Case Name in Social Security Case - Unavailable",
     "agency": "COURT",
@@ -233510,6 +234106,33 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-USCOURTS-hid-1_26-cv-00492",
+    "title": "Goshorn, et al v. United States of America",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-28",
+    "releaseDate": "2026-12-28",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-hid-1_26-cv-00492",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "IN THE UNITED STATES DISTRICT COURT FOR THE DISTRICT OF HAWAII PATRICK FEINDT, JR., individually and as Next Friend to his minor children P.G.F. and P.R.F., et al., Plaintiffs, vs. Plaintiffs seek sanctions for lost text messages from two Navy officials involved in the response to the fuel leaks at the Red Hill Bulk Fuel Storage Facility. Defendant United States of America (the “Government”) filed an Opposition to the Motion (“Opposition”) on October 19,…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "IN THE UNITED STATES DISTRICT COURT FOR THE DISTRICT OF HAWAII PATRICK FEINDT, JR., individually and as Next Friend to his minor children P.G.F. and P.R.F., et al., Plaintiffs, vs. Plaintiffs seek sanctions for lost text messages from two Navy officials involved in the response to the fuel leaks at the Red Hill Bulk Fuel Storage Facility. Defendant United States of America (the “Government”) filed an Opposition to the Motion (“Opposition”) on October 19, 2023. Plaintiffs requested leave to file additional exhibits in support of the Motion on November 9, 2023, ECF No. 194, which the Court granted on November 13, 1 There are 296 Plaintiffs alleging claims in the Fifth Amended Complaint, ECF…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-30",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-hid-1_26-cv-00507",
     "title": "Ferreira v. Commissioner of Social Security",
     "agency": "COURT",
@@ -234087,6 +234710,27 @@
     ],
     "addedAt": "2026-11-05",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-ilnb-1_26-bk-05587",
+    "title": "David Philip Schupmann",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-28",
+    "releaseDate": "2026-12-28",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-ilnb-1_26-bk-05587",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "",
+    "pages": [],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-30"
   },
   {
     "id": "gov-USCOURTS-ilnd-1_74-cv-03268",
@@ -235875,6 +236519,33 @@
       "USCOURTS"
     ],
     "addedAt": "2026-10-01",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-insd-1_25-cv-02063",
+    "title": "HOLOWAY v. RYDER INTEGRATED LOGISTICS, INC. et al",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-28",
+    "releaseDate": "2026-12-28",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-insd-1_25-cv-02063",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "(\"Rockwell\"), who move to dismiss this case against all named Defendants. Also before the Court is Plaintiff Jesse Holloway's Motion for Leave to File a Surreply. For the reasons below the Motion for Leave to File a Surreply, dkt. [26] is DENIED , and the Motion to Dismiss, dkt. [17], is GRANTED .",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "(\"Rockwell\"), who move to dismiss this case against all named Defendants. Also before the Court is Plaintiff Jesse Holloway's Motion for Leave to File a Surreply. For the reasons below the Motion for Leave to File a Surreply, dkt. [26] is DENIED , and the Motion to Dismiss, dkt. [17], is GRANTED . FACTUAL AND PROCEDURAL BACKGROUND At the motion to dismiss stage, the Court \"accept[s] the well-pleaded facts in the complaint as true,\" but does not defer to \"legal conclusions and conclusory allegations merely reciting the elements of the claim.\" McCauley v. Ryder is a Delaware corporation headquartered in Florida."
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-30",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
@@ -241720,6 +242391,33 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-USCOURTS-laed-2_26-cv-01977",
+    "title": "Watson v. Clement et al",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-21",
+    "releaseDate": "2026-12-21",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-laed-2_26-cv-01977",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "SECTION A E @ (5) REPORT AND RECOMMENDATION This 42 U.S.C. § 1983 proceeding was filed in forma pauperis by pro se plaintiff, Christopher C. Watson, a convicted inmate currently housed at the St. At the time he submitted his complaint he was housed at the Lafourche Parish Detention Center.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "SECTION A E @ (5) REPORT AND RECOMMENDATION This 42 U.S.C. § 1983 proceeding was filed in forma pauperis by pro se plaintiff, Christopher C. Watson, a convicted inmate currently housed at the St. At the time he submitted his complaint he was housed at the Lafourche Parish Detention Center. In his lawsuit against several Lafourche Parish Correctional Officers (Deputy Ronnie Clement, Deputy Dean Bascle, and Deputy Austin Adams), he claims that he was subjected to verbal sexual harassment on six different occasions while incarcerated there. The incidents involving sexually derogatory comments occurred between January and August 2026. 1 He alleges that on January 26, after he finished showering…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-30",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-laed-2_26-cv-02083",
     "title": "Clark v. Jefferson Parish Correctional Center et al",
     "agency": "COURT",
@@ -245493,7 +246191,7 @@
       "federal court opinion"
     ],
     "addedAt": "2026-12-11",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "gov-USCOURTS-mdd-8_25-cv-03247",
@@ -258412,6 +259110,33 @@
       "federal court opinion"
     ],
     "addedAt": "2026-09-30",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-ohnd-1_25-cv-01608",
+    "title": "Dorsey v. Steris Corporation",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-28",
+    "releaseDate": "2026-12-28",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-ohnd-1_25-cv-01608",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "IN THE UNITED STATES DISTRICT COURT NORTHERN DISTRICT OF OHIO EASTERN DIVISION Before the Court is Defendant Steris Corporation’s (“Steris”) motion for summary judgment (the “Motion”). On November 25, 2026, Plaintiff Latresa Dorsey filed a brief in opposition. For the reasons stated below, the Court GRANTS Steris’s motion for summary judgment.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "IN THE UNITED STATES DISTRICT COURT NORTHERN DISTRICT OF OHIO EASTERN DIVISION Before the Court is Defendant Steris Corporation’s (“Steris”) motion for summary judgment (the “Motion”). On November 25, 2026, Plaintiff Latresa Dorsey filed a brief in opposition. For the reasons stated below, the Court GRANTS Steris’s motion for summary judgment. Procedural Background Dorsey filed a complaint on August 4, 2025, alleging race discrimination and retaliation in violation of 42 U.S.C. § 2000e-2 (“Title VII”) and Ohio Revised Code § 4112, et seq . The Court held a case management conference on August 25, 2025, to approve a litigation schedule; a status conference on January 21, 2026, to discuss…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-30",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
@@ -272946,6 +273671,33 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-USCOURTS-tnwd-2_26-cr-20266",
+    "title": "United States of America v. Beauregard",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-28",
+    "releaseDate": "2026-12-28",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-tnwd-2_26-cr-20266",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "Defendant’s Motion was filed on September 24, 2026 and a response to the Motion was filed by the United States on October 1, 2026. (D.E. # 26) The motion was referred by District Judge Mark S. Norris for report and recommendation on September 18, 2026 (D.E. #25).",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "Defendant’s Motion was filed on September 24, 2026 and a response to the Motion was filed by the United States on October 1, 2026. (D.E. # 26) The motion was referred by District Judge Mark S. Norris for report and recommendation on September 18, 2026 (D.E. #25). A hearing on the Motion was held on November 30, 2026 at which time the Court heard testimony from a witness for the United States and arguments of counsel. Based upon the motion, response, testimony, arguments of counsel and for the reasons stated in open court on November 30, 2026, it is recommended that defendant’s Motion to Suppress evidence be DENIED. A transcript of the Court’s oral report and recommendation (D.E. # 35) will…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-30",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-tnwd-2_26-cv-02304",
     "title": "Lusk v. CITY OF MEMPHIS et al",
     "agency": "COURT",
@@ -280158,6 +280910,33 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-USCOURTS-txsd-2_26-cv-00260",
+    "title": "Garza v. Bisignano",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-28",
+    "releaseDate": "2026-12-28",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-txsd-2_26-cv-00260",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "MEMORANDUM AND RECOMMENDATION This is a Social Security disability action where Plaintiff, who is represented by attorney Jacob Franklin Hugentobler, seeks review of a final decision of the Commissioner of the Social Security Administration denying Plaintiff’s disability claims. Pending is Plaintiff’s application to proceed in forma pauperis (“IFP”) filed on September 10, 2026. The case has been referred to the undersigned magistrate judge for case…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "MEMORANDUM AND RECOMMENDATION This is a Social Security disability action where Plaintiff, who is represented by attorney Jacob Franklin Hugentobler, seeks review of a final decision of the Commissioner of the Social Security Administration denying Plaintiff’s disability claims. Pending is Plaintiff’s application to proceed in forma pauperis (“IFP”) filed on September 10, 2026. The case has been referred to the undersigned magistrate judge for case management pursuant to 28 U.S.C. § 636. The decision whether to grant or deny an IFP application lies within the sound discretion of the Court. June 22, 2020) (“Proceeding IFP in a civil case is a privilege, not a right.”) (citation omitted). A…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-30",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-txsd-3_26-cv-00205",
     "title": "Washington III v. Navy Federal Credit Union",
     "agency": "COURT",
@@ -280609,6 +281388,33 @@
       "federal court opinion"
     ],
     "addedAt": "2026-12-09",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-txsd-7_26-cv-00571",
+    "title": "RCF Distributors LLC v. Fructus Via Produce, LLC et al",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-28",
+    "releaseDate": "2026-12-28",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-txsd-7_26-cv-00571",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "7:26-cv-00571 FRUCTUS VIA PRODUCE, LLC, et al ., Defendants , MEMORANDUM OPINION AND ORDER This is an action brought under the Perishable Agricultural Commodities Act, 1930 ( “ PACA ” ), 7 U.S.C. §§ 499a – 499t, to enforce the trust provisions in 7 U.S.C. § 499e(c). Plaintiff RCF Distributors, LLC ( “ RCF ” ), a licensed PACA seller, alleges that between June 6, 2026, and July 14, 2026, it sold perishable agricultural commodities to Defendant Fructus Via…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "7:26-cv-00571 FRUCTUS VIA PRODUCE, LLC, et al ., Defendants , MEMORANDUM OPINION AND ORDER This is an action brought under the Perishable Agricultural Commodities Act, 1930 ( “ PACA ” ), 7 U.S.C. §§ 499a – 499t, to enforce the trust provisions in 7 U.S.C. § 499e(c). Plaintiff RCF Distributors, LLC ( “ RCF ” ), a licensed PACA seller, alleges that between June 6, 2026, and July 14, 2026, it sold perishable agricultural commodities to Defendant Fructus Via Produce, LLC ( “ Fructus ” ), and that $326,652.50 remains unpaid and subject to PACA’s statutory trust. Pending before the Court is Plaintiff’s Ex Parte Motion for Temporary Restraining Order under Federal Rule of Civil Procedure 65(b)…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2026-12-30",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
@@ -312300,7 +313106,7 @@
     "tags": [
       "USREPORTS"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-06"
   },
   {
@@ -312322,7 +313128,7 @@
     "tags": [
       "USREPORTS"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-06"
   },
   {
@@ -312412,7 +313218,7 @@
     "tags": [
       "USREPORTS"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-06"
   },
   {
@@ -312502,7 +313308,7 @@
     "tags": [
       "USREPORTS"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-06"
   },
   {
@@ -312569,7 +313375,7 @@
     "tags": [
       "USREPORTS"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-06"
   },
   {
@@ -312727,7 +313533,7 @@
     "tags": [
       "USREPORTS"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-06"
   },
   {
@@ -314546,7 +315352,7 @@
       "Jeffrey Epstein"
     ],
     "tags": [],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-03"
   },
   {
@@ -318381,7 +319187,7 @@
       "Jeffrey Epstein"
     ],
     "tags": [],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-03"
   },
   {
@@ -319273,7 +320079,7 @@
       "file",
       "release 9"
     ],
-    "textAttemptedAt": "2026-12-27",
+    "textAttemptedAt": "2026-12-30",
     "addedAt": "2026-12-11"
   },
   {
@@ -334662,7 +335468,7 @@
     ],
     "detail": "Release 1 · FBI · Western United States · Incident date: Late 2025",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-fbi-photo-b012",
@@ -334692,7 +335498,7 @@
     ],
     "detail": "Release 1 · FBI · Western United States · Incident date: Late 2025",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-fbi-photo-b013",
@@ -334780,7 +335586,7 @@
     ],
     "detail": "Release 1 · FBI · Western United States · Incident date: Late 2025",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-fbi-photo-b016",
@@ -334810,7 +335616,7 @@
     ],
     "detail": "Release 1 · FBI · Western United States · Incident date: Late 2025",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-fbi-photo-b017",
@@ -334869,7 +335675,7 @@
     ],
     "detail": "Release 1 · FBI · Western United States · Incident date: Late 2025",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-fbi-photo-b019",
@@ -334899,7 +335705,7 @@
     ],
     "detail": "Release 1 · FBI · Western United States · Incident date: Late 2025",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-fbi-photo-b020",
@@ -334958,7 +335764,7 @@
     ],
     "detail": "Release 1 · FBI · Western United States · Incident date: Late 2025",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-fbi-photo-b022",
@@ -335074,7 +335880,7 @@
     ],
     "detail": "Release 1 · FBI · United States · Incident date: 9/1/23",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-fbi-september-2023-sighting-serial-003",
@@ -335288,7 +336094,7 @@
     ],
     "detail": "Release 3 · FBI · Colorado Springs, Colorado, U.S. · Incident date: 2022",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-fbi-uap-d004-fd-1057-02-northeastern-united-states-2024",
@@ -335631,7 +336437,7 @@
     ],
     "detail": "Release 3 · FBI · New Jersey, United States · Incident date: August 1952-1967",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-fbi-uap-d013-washington-state-ufo-investigation-1952-1960",
@@ -335661,7 +336467,7 @@
     ],
     "detail": "Release 3 · FBI · Washington State, United States · Incident date: July 1952-1960",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-fbi-uap-d014-correspondence-relating-to-ufo-sightings-1967-1974",
@@ -335731,7 +336537,7 @@
     ],
     "detail": "Release 3 · FBI · Westen United States · Incident date: October, 2023",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-fbi-uap-d015-digital-rendering-narrative-statement-1-2-western-united-states-event-2023",
@@ -335762,7 +336568,7 @@
     ],
     "detail": "Release 3 · FBI · Western United States · Incident date: October, 2023",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-fbi-uap-d016-digital-rendering-narrative-statement-2-1-western-united-states-event-2023",
@@ -335793,7 +336599,7 @@
     ],
     "detail": "Release 3 · FBI · Western United States · Incident date: October, 2023",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-fbi-uap-d017-digital-rendering-narrative-statement-2-2-western-united-states-event-2023",
@@ -335824,7 +336630,7 @@
     ],
     "detail": "Release 3 · FBI · Western United States · Incident date: October, 2023",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-fbi-uap-d018-digital-rendering-narrative-statement-2-3-western-united-states-event-2023",
@@ -335855,7 +336661,7 @@
     ],
     "detail": "Release 3 · FBI · Western United States · Incident date: October, 2023",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-fbi-uap-d019-digital-rendering-narrative-statement-2-4-western-united-states-event-2023",
@@ -335886,7 +336692,7 @@
     ],
     "detail": "Release 3 · FBI · Western United States · Incident date: October, 2023",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-fbi-uap-d020-digital-rendering-narrative-statement-2-5-western-united-states-event-2023",
@@ -335917,7 +336723,7 @@
     ],
     "detail": "Release 3 · FBI · Western United States · Incident date: October, 2023",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-fbi-uap-d021-digital-rendering-narrative-statement-1-3-western-united-states-event-2023",
@@ -335948,7 +336754,7 @@
     ],
     "detail": "Release 3 · FBI · Western United States · Incident date: October, 2023",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-fbi-uap-d022-digital-rendering-narrative-statement-2-6-western-united-states-event-2026",
@@ -335979,7 +336785,7 @@
     ],
     "detail": "Release 3 · FBI · Western United States · Incident date: October, 2023",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-fbi-uap-d023-digital-rendering-narrative-statement-2-7-western-united-states-event-2023",
@@ -336010,7 +336816,7 @@
     ],
     "detail": "Release 3 · FBI · Western United States · Incident date: October, 2023",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-fbi-uap-d024-fd-302-airborne-lights-and-triangle-2002-2023-2024",
@@ -336079,7 +336885,7 @@
     ],
     "detail": "Release 5 · FBI · Afghanistan · Incident date: 2002",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-fbi-uap-d026-fd-302-dark-translucent-triangle-2023",
@@ -336150,7 +336956,7 @@
     ],
     "detail": "Release 5 · FBI · Colorado Springs, Colorado · Incident date: 2023",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-fbi-uap-d028-fd-302-dark-triangle-with-lights-2011",
@@ -336219,7 +337025,7 @@
     ],
     "detail": "Release 5 · FBI · Incident date: 2011",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-fbi-uap-d030-fd-302-large-triangle-with-red-lights-2023",
@@ -336288,7 +337094,7 @@
     ],
     "detail": "Release 5 · FBI · Colorado Springs, Colorado · Incident date: 2023",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-fbi-uap-d032-fd-302-slow-moving-objects-2026",
@@ -336427,7 +337233,7 @@
     ],
     "detail": "Release 5 · FBI · Western United States · Incident date: 2026",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-fbi-uap-d039-digital-rendering-2-multiple-red-lights-2026",
@@ -336457,7 +337263,7 @@
     ],
     "detail": "Release 5 · FBI · Western United States · Incident date: 2026",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-fbi-uap-d040-fd-302-multiple-red-lights-2026",
@@ -336522,7 +337328,7 @@
     ],
     "detail": "Release 5 · FBI · Western United States · Incident date: 2026",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-fbi-uap-d042-digital-rendering-2-multiple-red-lights-2026",
@@ -336552,7 +337358,7 @@
     ],
     "detail": "Release 5 · FBI · Western United States · Incident date: 2026",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-fbi-uap-d043-fd-302-unidentified-aerial-object-observation-report-2026",
@@ -336621,7 +337427,7 @@
     ],
     "detail": "Release 3 · FBI · Northeastern United States · Incident date: November, 2021",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-fbi-uap-pr002-red-orb-rotation-northeastern-united-states-2022",
@@ -336651,7 +337457,7 @@
     ],
     "detail": "Release 3 · FBI · Northeastern United States · Incident date: March, 2022",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-fbi-uap-pr003-orbs-over-the-pond-2024",
@@ -336681,7 +337487,7 @@
     ],
     "detail": "Release 3 · FBI · Northeastern United States · Incident date: October, 2024",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-fbi-uap-pr004-northeastern-orb-sighting-2025",
@@ -336711,7 +337517,7 @@
     ],
     "detail": "Release 3 · FBI · Northeastern United States · Incident date: July, 2025",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-fbi-uap-pr005-digital-recreation-narrative-statement-3-1-western-united-states-event-2023",
@@ -336742,7 +337548,7 @@
     ],
     "detail": "Release 3 · FBI · Western United States · Incident date: October, 2023",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-fbi-uap-pr006-digital-recreation-narrative-statement-3-2-western-united-states-event-2023",
@@ -336773,7 +337579,7 @@
     ],
     "detail": "Release 3 · FBI · Western United States · Incident date: October, 2023",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-fbi-uap-pr007-slow-moving-objects-2026",
@@ -336803,7 +337609,7 @@
     ],
     "detail": "Release 5 · FBI · Western United States · Incident date: 2026",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-ica-uap-d001-analysis-colorado-springs-uap-incident-2022",
@@ -337012,7 +337818,7 @@
     ],
     "detail": "Release 6 · Local Law Enforcement · Colorado · Incident date: October, 2023",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-lle-uap-pr002-unresolved-uap-report-colorado-october-2023",
@@ -337040,7 +337846,7 @@
     ],
     "detail": "Release 6 · Local Law Enforcement · Colorado · Incident date: October, 2023",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-lle-uap-pr003-unresolved-uap-report-colorado-october-2023",
@@ -337068,7 +337874,7 @@
     ],
     "detail": "Release 6 · Local Law Enforcement · Colorado · Incident date: October, 2023",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-lle-uap-pr004-unresolved-uap-report-colorado-january-2024",
@@ -337096,7 +337902,7 @@
     ],
     "detail": "Release 6 · Local Law Enforcement · Colorado · Incident date: October, 2023",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-nara-uap-d001-informal-correspondence-concerning-ufo-recovery-george-w-bush-presidential-library-200",
@@ -337291,7 +338097,7 @@
     ],
     "detail": "Release 1 · NASA · Low Earth Orbit · Incident date: 12/5/65",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-nasa-uap-d004-apollo-11-technical-crew-debriefing-1969",
@@ -337319,7 +338125,7 @@
     ],
     "detail": "Release 1 · NASA · Incident date: 1969",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-nasa-uap-d005-apollo-17-crew-debriefing-for-science-1973",
@@ -337384,7 +338190,7 @@
     ],
     "detail": "Release 1 · NASA · Incident date: 1973",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-nasa-uap-d007-skylab-technical-crew-debriefing-1973",
@@ -337449,7 +338255,7 @@
     ],
     "detail": "Release 2 · NASA · Texas · Incident date: 1969",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-nasa-uap-d009-apollo-17-audio-excerpt-december-7-1972",
@@ -337476,7 +338282,7 @@
     ],
     "detail": "Release 2 · NASA · Cislunar Space · Incident date: 12/7/72",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-nasa-uap-d010-mercury-atlas-9-audio-excerpt-may-15-1963",
@@ -337503,7 +338309,7 @@
     ],
     "detail": "Release 2 · NASA · Low Earth Orbit · Incident date: 5/15/63",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-nasa-uap-d011-mercury-atlas-9-audio-excerpt-may-15-1963",
@@ -337530,7 +338336,7 @@
     ],
     "detail": "Release 2 · NASA · Low Earth Orbit · Incident date: 5/15/63",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-nasa-uap-d012-mercury-atlas-8-audio-excerpt-october-3-1962",
@@ -337557,7 +338363,7 @@
     ],
     "detail": "Release 2 · NASA · Low Earth Orbit · Incident date: 10/3/62",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-nasa-uap-d013-mercury-atlas-7-may-24-1962",
@@ -337584,7 +338390,7 @@
     ],
     "detail": "Release 2 · NASA · Low Earth Orbit · Incident date: 5/24/62",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-nasa-uap-d014-mercury-redstone-4-july-21-1961",
@@ -337611,7 +338417,7 @@
     ],
     "detail": "Release 2 · NASA · North Atlantic Ocean · Incident date: 7/21/61",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-nasa-uap-d015-astronaut-scientific-debriefings-1962-1963",
@@ -337639,7 +338445,7 @@
     ],
     "detail": "Release 3 · NASA · Incident date: 1962-1963",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-nasa-uap-d016-preliminary-gemini-4-crew-debriefing-part-i-1965",
@@ -337666,7 +338472,7 @@
     ],
     "detail": "Release 3 · NASA · North Atlantic Ocean · Incident date: 6/9/65",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-nasa-uap-d017-preliminary-gemini-4-crew-debriefing-part-ii-1965",
@@ -337693,7 +338499,7 @@
     ],
     "detail": "Release 3 · NASA · North Atlantic Ocean · Incident date: 6/9/65",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-nasa-uap-d018-gemini-4-experiment-debriefing-1967",
@@ -337721,7 +338527,7 @@
     ],
     "detail": "Release 3 · NASA · Low Earth Orbit · Incident date: June 3-7, 1965",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-nasa-uap-d019-gemini-5-technical-debriefing-part-i-1965",
@@ -337786,7 +338592,7 @@
     ],
     "detail": "Release 3 · NASA · Cape Kennedy, Florida · Incident date: August 30 - September 2, 1965",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-nasa-uap-d021-gemini-7-technical-debriefing-1965",
@@ -337814,7 +338620,7 @@
     ],
     "detail": "Release 3 · NASA · Cape Kennedy, Florida · Incident date: December 19-21, 1965",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-nasa-uap-d022-gemini-9-debriefing-1966",
@@ -337842,7 +338648,7 @@
     ],
     "detail": "Release 3 · NASA · Low Earth Orbit · Incident date: June 3-6, 1966",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-nasa-uap-d023-interview-excerpt-with-astronaut-gordon-cooper-1962",
@@ -337870,7 +338676,7 @@
     ],
     "detail": "Release 3 · NASA · Incident date: November, 1962",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-nasa-uap-d024-apollo-16-scientific-debriefing",
@@ -337897,7 +338703,7 @@
     ],
     "detail": "Release 3 · NASA · Houston, Texas",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-nasa-uap-d025-apollo-16-scientific-debriefing",
@@ -337924,7 +338730,7 @@
     ],
     "detail": "Release 3 · NASA · Houston, Texas",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-nasa-uap-d026-apollo-14-debriefing-1971",
@@ -337951,7 +338757,7 @@
     ],
     "detail": "Release 4 · NASA · Texas · Incident date: 2/18/71",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-nasa-uap-d027-apollo-14-debriefing-continued-1971",
@@ -337978,7 +338784,7 @@
     ],
     "detail": "Release 4 · NASA · Texas · Incident date: 2/18/71",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-nasa-uap-d028-apollo-17-crew-medical-debriefing-1972",
@@ -338005,7 +338811,7 @@
     ],
     "detail": "Release 4 · NASA · Texas · Incident date: 12/21/72",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-nasa-uap-d029-apollo-17-crew-medical-debriefing-continued-1972",
@@ -338032,7 +338838,7 @@
     ],
     "detail": "Release 4 · NASA · Texas · Incident date: 12/21/72",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-nasa-uap-d030-sts-80-unidentified-object-image-1-1996",
@@ -338060,7 +338866,7 @@
     ],
     "detail": "Release 4 · NASA · Low-Earth Orbit · Incident date: 1996",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-nasa-uap-d031-sts-80-unidentified-object-image-2-1996",
@@ -338088,7 +338894,7 @@
     ],
     "detail": "Release 4 · NASA · Low-Earth Orbit · Incident date: 1996",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-nasa-uap-d032-sts-80-unidentified-object-image-3-1996",
@@ -338116,7 +338922,7 @@
     ],
     "detail": "Release 4 · NASA · Low-Earth Orbit · Incident date: 1996",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-nasa-uap-vm001-apollo-12-1969",
@@ -338144,7 +338950,7 @@
     ],
     "detail": "Release 1 · NASA · Moon · Incident date: 1969",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-nasa-uap-vm002-apollo-12-1969",
@@ -338172,7 +338978,7 @@
     ],
     "detail": "Release 1 · NASA · Moon · Incident date: 1969",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-nasa-uap-vm003-apollo-12-1969",
@@ -338200,7 +339006,7 @@
     ],
     "detail": "Release 1 · NASA · Moon · Incident date: 1969",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-nasa-uap-vm004-apollo-12-1969",
@@ -338228,7 +339034,7 @@
     ],
     "detail": "Release 1 · NASA · Moon · Incident date: 1969",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-nasa-uap-vm005-apollo-12-1969",
@@ -338256,7 +339062,7 @@
     ],
     "detail": "Release 1 · NASA · Moon · Incident date: 1969",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-nasa-uap-vm006-apollo-17-1972",
@@ -338284,7 +339090,7 @@
     ],
     "detail": "Release 1 · NASA · Moon · Incident date: 1972",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-odni-uap-d001-usper-narrative-senior-usic-official",
@@ -338661,7 +339467,7 @@
     ],
     "detail": "Release 7 · U.S. Government · Washington, D.C. · Incident date: 1962-1964",
     "addedAt": "2026-12-21",
-    "textAttemptedAt": "2026-12-27"
+    "textAttemptedAt": "2026-12-30"
   },
   {
     "id": "pursue-usper-statement-about-uap-sighting",
