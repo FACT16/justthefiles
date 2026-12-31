@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-31T07:44:55.107Z",
+  "generatedAt": "2026-12-31T20:27:18.803Z",
   "sources": [
     {
       "id": "govinfo-search",
-      "ok": false,
-      "added": 650,
-      "detail": "failed topics: vietnam (HTTP 500)"
+      "ok": true,
+      "added": 797,
+      "detail": "15 topics × 2 sort orders"
     },
     {
       "id": "nara-catalog",
@@ -16,7 +16,7 @@
     {
       "id": "govinfo-latest",
       "ok": true,
-      "added": 645,
+      "added": 494,
       "detail": "7 collection feeds"
     },
     {
