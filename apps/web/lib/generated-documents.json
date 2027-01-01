@@ -49545,7 +49545,7 @@
       "CMR"
     ],
     "addedAt": "2026-12-23",
-    "textAttemptedAt": "2026-12-29"
+    "textAttemptedAt": "2027-01-01"
   },
   {
     "id": "gov-CMR-L29-00203754",
@@ -71128,6 +71128,36 @@
       "committee report"
     ],
     "addedAt": "2026-12-31",
+    "excerptOnly": true,
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-CRPT-119hrpt912",
+    "title": "ROUTE 66 NATIONAL HISTORIC TRAIL DESIGNATION ACT",
+    "agency": "SENATE",
+    "collection": "latest",
+    "topics": [
+      "latest"
+    ],
+    "docDate": "2026-12-08",
+    "releaseDate": "2026-12-08",
+    "originalUrl": "https://www.govinfo.gov/app/details/CRPT-119hrpt912",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "This Act may be cited as the ``Route 66 National Historic Trail Designation Act''. Section 5(a) of the National Trails System Act (16 U.S.C. 1244(a)) is amended-- (1) by redesignating the second paragraph (31) (relating to the Butterfield Overland National Historic Trail) as paragraph (32); and (2) by adding at the end the following: ``(33) Route 66 national historic trail.-- ``(A) In general.--The Route 66 National Historic Trail, a trail that includes…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "This Act may be cited as the ``Route 66 National Historic Trail Designation Act''. SEC. 2. DESIGNATION OF THE ROUTE 66 NATIONAL HISTORIC TRAIL. Section 5(a) of the National Trails System Act (16 U.S.C. 1244(a)) is amended-- (1) by redesignating the second paragraph (31) (relating to the Butterfield Overland National Historic Trail) as paragraph (32); and (2) by adding at the end the following: ``(33) Route 66 national historic trail.-- ``(A) In general.--The Route 66 National Historic Trail, a trail that includes all the alignments of U.S. Highway 66 in existence between 1926 and 1985, extending along a route of approximately 2,400 miles from Chicago, Illinois, to Santa Monica, California, as generally depicted on the map entitled `Route 66 National Historic Trail, Proposed Route', numbered P26/ 141,279, and dated December 2017. ``(B) Availability of map.--The map described in subparagraph (A) shall be on file and available for public inspection at the Department of the Interior. ``(C) Administration.-- ``(i) In general.--The Secretary of the Interior shall administer the Route 66 National Historic Trail in a manner that respects and maintains the idiosyncratic nature of the Route 66 National Historic Trail. ``(ii) Tribal consultation.--Consistent with Executive Order 13175 (25 U.S.C. 5301 note; relating to consultation and coordination with Indian Tribal governments) and all other applicable Federal law, the Secretary of the Interior shall conduct active, meaningful, and…"
+      }
+    ],
+    "entities": [
+      "Mexico City"
+    ],
+    "tags": [
+      "committee report"
+    ],
+    "addedAt": "2027-01-01",
     "excerptOnly": true,
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
@@ -164856,6 +164886,34 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-USCOURTS-caed-1_16-cv-00527",
+    "title": "Linde, LLC v. Valley Protein, LLC et al",
+    "agency": "COURT",
+    "collection": "epstein",
+    "topics": [
+      "court-opinions",
+      "epstein"
+    ],
+    "docDate": "2019-07-11",
+    "releaseDate": "2019-07-11",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-caed-1_16-cv-00527",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "20, 23, 26) On February 1, 2017, defendant and now counterclaimant, Valley Protein, LLC, filed a motion seeking leave to file a first amended answer and counterclaim. 20, 23.) On February 21, 2017, the parties filed a joint stipulation agreeing that defendant/counterclaimant shall be allowed to file a counterclaim attached as Exhibit A to the Declaration of Russell K. Ryan in Support of Motion for Leave to File Counterclaim.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "20, 23, 26) On February 1, 2017, defendant and now counterclaimant, Valley Protein, LLC, filed a motion seeking leave to file a first amended answer and counterclaim. 20, 23.) On February 21, 2017, the parties filed a joint stipulation agreeing that defendant/counterclaimant shall be allowed to file a counterclaim attached as Exhibit A to the Declaration of Russell K. Ryan in Support of Motion for Leave to File Counterclaim. 26 at ¶ 1.) The parties further stipulated that defendant/counterclaimant shall be allowed to file a first amended answer attached as Exhibit A to the Declaration of Russell K. Ryan in Support of Motion for Leave to File First Amended Answer. ( Id. at ¶ 2.) The parties…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "USCOURTS"
+    ],
+    "addedAt": "2027-01-01",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-caed-1_17-cr-00012",
     "title": "USA v. Cragg",
     "agency": "COURT",
@@ -193327,6 +193385,34 @@
       "federal court opinion"
     ],
     "addedAt": "2026-11-19",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-caed-1_26-cv-08702",
+    "title": "(HC) Rubio v. Chestnut",
+    "agency": "COURT",
+    "collection": "sept-11",
+    "topics": [
+      "court-opinions",
+      "sept-11"
+    ],
+    "docDate": "2026-12-30",
+    "releaseDate": "2026-12-30",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-caed-1_26-cv-08702",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "1:26-cv-8702 CSK ORDER Petitioner Anthony Rubio (A-222-615-520), a native and citizen of Mexico, filed pro se a petition for writ of habeas corpus pursuant to 28 U.S.C. § 2241. 1 After petitioner was convicted of aggravated assault and property damage/destruction in Utah state court, petitioner was taken into custody by U.S. This habeas action concerns petitioner’s detention.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "1:26-cv-8702 CSK ORDER Petitioner Anthony Rubio (A-222-615-520), a native and citizen of Mexico, filed pro se a petition for writ of habeas corpus pursuant to 28 U.S.C. § 2241. 1 After petitioner was convicted of aggravated assault and property damage/destruction in Utah state court, petitioner was taken into custody by U.S. This habeas action concerns petitioner’s detention. On December 29, 2026, the case was reassigned to the undersigned upon the consent of the parties. 13.) For the reasons that follow, the Court denies the petition for a writ of habeas corpus. FACTUAL BACKGROUND On an unknown date, petitioner entered the United States without inspection. 7 at 39.) On September 22, 2026,…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "USCOURTS"
+    ],
+    "addedAt": "2027-01-01",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
@@ -229556,6 +229642,36 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-USCOURTS-cit-1_26-cv-01216",
+    "title": "JA Solar Vietnam Company Limited et al v. United States",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-29",
+    "releaseDate": "2026-12-29",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-cit-1_26-cv-01216",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "26-01216 OPINION [Granting proposed plaintiff-intervenors’ partial consent motion for intervention in the above-captioned case.] Dated: December 29, 2026 Bryan P. Maxwell, Mowry & Grimson, PLLC, of Washington, D.C., argued for plaintiffs JA Solar Vietnam Company Limited et al. Case 1:26-cv-01216-JAL Document 45 Filed 12/29/26 Page 1 of 22 Court No.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "26-01216 OPINION [Granting proposed plaintiff-intervenors’ partial consent motion for intervention in the above-captioned case.] Dated: December 29, 2026 Bryan P. Maxwell, Mowry & Grimson, PLLC, of Washington, D.C., argued for plaintiffs JA Solar Vietnam Company Limited et al. Case 1:26-cv-01216-JAL Document 45 Filed 12/29/26 Page 1 of 22"
+      }
+    ],
+    "entities": [
+      "Ghislaine Maxwell",
+      "Department of Justice"
+    ],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2027-01-01",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-cit-1_26-cv-05462",
     "title": "Selby v. United States of America",
     "agency": "COURT",
@@ -235015,6 +235131,33 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-USCOURTS-flsd-1_26-cv-23497",
+    "title": "De Paiva Ribeiro v. Ten Museum Park Residential Condominium Association, Inc.",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-31",
+    "releaseDate": "2026-12-31",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-flsd-1_26-cv-23497",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "26-cv-23497-BLOOM/Elfenbein LUCAS DE PAIVA RIBEIRO, Plaintiff, v. Plaintiff Lucas De Paiva Ribeiro filed a Response, ECF No. [21]. The Court has reviewed the Motion, the Response, the record, the applicable law, and is otherwise fully advised.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "26-cv-23497-BLOOM/Elfenbein LUCAS DE PAIVA RIBEIRO, Plaintiff, v. Plaintiff Lucas De Paiva Ribeiro filed a Response, ECF No. [21]. The Court has reviewed the Motion, the Response, the record, the applicable law, and is otherwise fully advised. For the reasons that follow, Defendant’s Motion is denied. BACKGROUND The Complaint alleges that Plaintiff, a Brazilian national, was a lawful former resident of the Ten Museum Park condominium building in Miami, Florida, which is operated, managed, and controlled by Defendant. On December 2, 2024, Plaintiff entered into a valid lease agreement with the owner of Plaintiff’s unit at Ten Museum Park (“Unit”). That same day, Defendant received and later…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2027-01-01",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-flsd-1_26-cv-23671",
     "title": "Glitchy Co. v. TapRain LLC et al",
     "agency": "COURT",
@@ -239955,6 +240098,33 @@
       "federal court opinion"
     ],
     "addedAt": "2026-12-22",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-ilsd-3_26-cv-01565",
+    "title": "Hamilton v. Bloodworth",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-30",
+    "releaseDate": "2026-12-30",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-ilsd-3_26-cv-01565",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "BLOODWORTH, III, Respondent. ) ) ) ) ) ) ) ) ) Case No. 3:26-cv-01565-DWD NOTICE OF IMPENDING DISMISSAL DUGAN, District Judge: This matter is before the Court for case management purposes. Petitioner initiated this suit on November 17, 2026, alleging due process violations.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "BLOODWORTH, III, Respondent. ) ) ) ) ) ) ) ) ) Case No. 3:26-cv-01565-DWD NOTICE OF IMPENDING DISMISSAL DUGAN, District Judge: This matter is before the Court for case management purposes. Petitioner initiated this suit on November 17, 2026, alleging due process violations. Upon filing, Petitioner was directed to submit a $5.00 filing fee or file a motion to proceed without prepayment of the filing fee (herein “IFP”) by December 17, 2026. Petitioner was warned that failure to pay the filing fee or submit a motion to proceed IFP would result in dismissal of this case. Petitioner has also been directed twice to file the form regarding consenting or declining to consent to magistrate judge…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2027-01-01",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
@@ -250981,6 +251151,33 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-USCOURTS-miwd-1_25-cv-00393",
+    "title": "Johnson v. Antkoviak et al",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-30",
+    "releaseDate": "2026-12-30",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-miwd-1_25-cv-00393",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "Maloney MATTHEW ANTKOVIAK, et al., ) Defendants. ) ) JUDGMENT The Court has dismissed this lawsuit for lack of subject matter jurisdiction. Maloney United States District Judge Case 1:25-cv-00393-PLM-PJG ECF No.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "Maloney MATTHEW ANTKOVIAK, et al., ) Defendants. ) ) JUDGMENT The Court has dismissed this lawsuit for lack of subject matter jurisdiction. Maloney United States District Judge Case 1:25-cv-00393-PLM-PJG ECF No."
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2027-01-01",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-miwd-1_25-cv-01069",
     "title": "Murphy v. Johnson",
     "agency": "COURT",
@@ -253498,6 +253695,33 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-USCOURTS-ndd-1_26-cv-00354",
+    "title": "Cobb v. Southern Poverty Law Center, Inc et al",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-30",
+    "releaseDate": "2026-12-30",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-ndd-1_26-cv-00354",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "IN THE UNITED STATES DISTRICT COURT FOR THE DISTRICT OF NORTH DAKOTA Paul Craig Cobb, ) ) Plaintiff, ) ORDER ) vs. ) ) Southern Poverty Law Center, Inc., et al., ) Case No. 1:26-cv-354 ) Defendants. ) Plaintiff initiated the above-captioned action pro se on October 9, 2026, with the filing of a paid complaint. He also filed an “Emergency Motion for Leave to Participate in Electronic Filing (CM/ECF) as a Pro Se Litigant.” (Doc.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "IN THE UNITED STATES DISTRICT COURT FOR THE DISTRICT OF NORTH DAKOTA Paul Craig Cobb, ) ) Plaintiff, ) ORDER ) vs. ) ) Southern Poverty Law Center, Inc., et al., ) Case No. 1:26-cv-354 ) Defendants. ) Plaintiff initiated the above-captioned action pro se on October 9, 2026, with the filing of a paid complaint. He also filed an “Emergency Motion for Leave to Participate in Electronic Filing (CM/ECF) as a Pro Se Litigant.” (Doc. Therein he requests that the court allow him to use CM/ECF, the court’s electronic filing system, to upload and file documents directly from his computer to the court’s case file, asserting: 1. Simultaneously with this motion, Plaintiff is initiating a comprehensive…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2027-01-01",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-ndd-3_23-cv-00160",
     "title": "North Dakota Human Rights Coalition et al v. Patriot Front et al",
     "agency": "COURT",
@@ -255701,6 +255925,33 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-USCOURTS-nmd-1_24-cv-00894",
+    "title": "Kleinbrook v. Rio Rancho Police Dept. et al",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-30",
+    "releaseDate": "2026-12-30",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-nmd-1_24-cv-00894",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "1:24-cv-00894-SCY RIO RANCHO POLICE DEPARTMENT, FNU LNU, Chief of Rio Rancho Police Department, UNIVERSITY OF NEW MEXICO MEDICAL HOSPITAL and FNU LNU, Chief Executive Officer of UNM Medical Hospital, Defendants. 1, filed September 6, 2024 (“Complaint’), Plaintiff’s Application to Proceed in District Court Without Prepaying Fees or Costs, Doc. 2, filed September 6, 2024 (“Application”), and Plaintiff’s Motion for Service of Summons, Doc.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "1:24-cv-00894-SCY RIO RANCHO POLICE DEPARTMENT, FNU LNU, Chief of Rio Rancho Police Department, UNIVERSITY OF NEW MEXICO MEDICAL HOSPITAL and FNU LNU, Chief Executive Officer of UNM Medical Hospital, Defendants. 1, filed September 6, 2024 (“Complaint’), Plaintiff’s Application to Proceed in District Court Without Prepaying Fees or Costs, Doc. 2, filed September 6, 2024 (“Application”), and Plaintiff’s Motion for Service of Summons, Doc. Application to Proceed in forma pauperis The statute for proceedings in forma pauperis , 28 U.S.C. § 1915(a), provides that the Court may authorize the commencement of any suit without prepayment of fees by a person who submits an affidavit that includes a…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2027-01-01",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-nmd-1_24-cv-01291",
     "title": "Langworthy v. Alcon et al",
     "agency": "COURT",
@@ -256351,6 +256602,33 @@
       "federal court opinion"
     ],
     "addedAt": "2026-12-11",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-nmd-1_88-cv-00385",
+    "title": "Hatten-Gonzales et al. v. Scrase",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-30",
+    "releaseDate": "2026-12-30",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-nmd-1_88-cv-00385",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "HYDE, Secretary of the New Mexico Human Services Department, Defendant. MEMORANDUM OPINION AND ORDER THIS MATTER comes before the Court upon Plaintiffs’Motion to Enforce Compliance with Court Order, filed May 17, 2006 ( Doc. Plaintiffs request court enforcement in this case so that Defendant New Mexico Human Services Department (“Department”) continues to comply with the procedural requirements of the Modified Settlement Agreement of August 27, 1998 (“the…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "HYDE, Secretary of the New Mexico Human Services Department, Defendant. MEMORANDUM OPINION AND ORDER THIS MATTER comes before the Court upon Plaintiffs’Motion to Enforce Compliance with Court Order, filed May 17, 2006 ( Doc. Plaintiffs request court enforcement in this case so that Defendant New Mexico Human Services Department (“Department”) continues to comply with the procedural requirements of the Modified Settlement Agreement of August 27, 1998 (“the Decree”). The Court, having reviewed the Motion, memoranda and exhibits submitted by the parties, finds the Motion to be well-taken, and it is granted . On February 15, 2005, Plaintiffs filed a Sealed Second Report on the status of the…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2027-01-01",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
@@ -261805,6 +262083,33 @@
       "federal court opinion"
     ],
     "addedAt": "2026-10-22",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-nywd-1_25-cr-00260",
+    "title": "USA v. White",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-30",
+    "releaseDate": "2026-12-30",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-nywd-1_25-cr-00260",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "BACKGROUND Defendant Matthew White is charged in a two-count Superseding Indictment with: in Count 1, Threatening to Assault and Murder a Federal Law Enforcement Officer, in violation of Title 18, United States Code, Sections 115(a)(1)(B) and 115(b)(4); and in Count 2, with Interstate Communication with Threat to Injure a Person, in violation of Title 18, United States Code, Section 875(c). 1 The charges stem from a social media post that Defendant is…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "BACKGROUND Defendant Matthew White is charged in a two-count Superseding Indictment with: in Count 1, Threatening to Assault and Murder a Federal Law Enforcement Officer, in violation of Title 18, United States Code, Sections 115(a)(1)(B) and 115(b)(4); and in Count 2, with Interstate Communication with Threat to Injure a Person, in violation of Title 18, United States Code, Section 875(c). 1 The charges stem from a social media post that Defendant is alleged to have made in April of 2025 involving “B.G.,” an individual who was employed as a federal law enforcement officer with the United States Department of Homeland Security. Specifically, in response to a post on the social media…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2027-01-01",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
@@ -267524,6 +267829,33 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-USCOURTS-oked-6_25-cv-00307",
+    "title": "Nixon v. Social Security Administration",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-30",
+    "releaseDate": "2026-12-30",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-oked-6_25-cv-00307",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "CIV-25-307-GLJ ) FRANK BISIGNANO, ) Commissioner of the Social ) Security Administration, ) ) Defendant. ) OPINION AND ORDER Claimant Melissa Nixon requests judicial review of a denial of benefits by the Commissioner of the Social Security Administration pursuant to 42 U.S.C. § 405(g). She appeals the Commissioner’s decision and asserts that the Administrative Law Judge (“ALJ”) erred in determining she was not disabled. For the reasons discussed below,…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "CIV-25-307-GLJ ) FRANK BISIGNANO, ) Commissioner of the Social ) Security Administration, ) ) Defendant. ) OPINION AND ORDER Claimant Melissa Nixon requests judicial review of a denial of benefits by the Commissioner of the Social Security Administration pursuant to 42 U.S.C. § 405(g). She appeals the Commissioner’s decision and asserts that the Administrative Law Judge (“ALJ”) erred in determining she was not disabled. For the reasons discussed below, the Commissioner’s decision is hereby REVERSED and the case REMANDED to the ALJ for further proceedings. Social Security Law and Standard of Review Disability under the Social Security Act is defined as the “inability to engage in any…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2027-01-01",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-oked-6_25-cv-00366",
     "title": "Thomas v. Elliott",
     "agency": "COURT",
@@ -267917,6 +268249,33 @@
       "federal court opinion"
     ],
     "addedAt": "2026-12-22",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-okwd-5_24-cv-00790",
+    "title": "Barnett v. Hamilton et al",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-30",
+    "releaseDate": "2026-12-30",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-okwd-5_24-cv-00790",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "CIV-24-790-J ) CASEY HAMILTON, et al., ) ) Defendants. ) ORDER Plaintiff Christopher J. Barnett, a state prisoner appearing pro se, initiated this civil rights action on July 31, 2024. [Doc. On the same day, he moved to proceed in forma pauperis (IFP). [Doc.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "CIV-24-790-J ) CASEY HAMILTON, et al., ) ) Defendants. ) ORDER Plaintiff Christopher J. Barnett, a state prisoner appearing pro se, initiated this civil rights action on July 31, 2024. [Doc. On the same day, he moved to proceed in forma pauperis (IFP). [Doc. The matter was then referred to United States Magistrate Judge Suzanne Mitchell for initial proceedings consistent with 28 U.S.C. § 636. [Doc. On August 29, 2024, Judge Mitchell issued a Report and Recommendation recommending that the Court deny Plaintiff IFP status because (1) he had accumulated at least three “strikes” under the Prison Litigation Reform Act of 1995 (PLRA), and (2) his complaint did not include specific, credible…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2027-01-01",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
@@ -268430,6 +268789,33 @@
       "federal court opinion"
     ],
     "addedAt": "2026-12-04",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-okwd-5_26-cv-01037",
+    "title": "Jolayemi v. Grant",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-30",
+    "releaseDate": "2026-12-30",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-okwd-5_26-cv-01037",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "In accordance with the expedited briefing schedule, (Doc. 5), Respondents timely filed a 1 A pro se litigant’s pleadings are liberally construed “and held to a less stringent standard than formal pleadings drafted by lawyers.” Hall v. But the court cannot serve as Petitioner’s advocate, creating arguments on his behalf.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "CIV-26-1037-PRW ) ) ) ) ) REPORT AND RECOMMENDATION Petitioner Olamide Onyekachi Jolayemi, a Nigerian citizen proceeding pro se , 1 filed a petition for writ of habeas corpus under 28 U.S.C. § 2241 (“Petition”) challenging his detention by the U.S. Wyrick referred the matter to the undersigned Magistrate Judge for initial proceedings consistent with 28 U.S.C. § 636(b)(1)(B), (C). In accordance with the expedited briefing schedule, (Doc. 5), Respondents timely filed a 1 A pro se litigant’s pleadings are liberally construed “and held to a less stringent standard than formal pleadings drafted by lawyers.” Hall v. But the court cannot serve as Petitioner’s advocate, creating arguments on his…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2027-01-01",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
@@ -269456,6 +269842,33 @@
       "federal court opinion"
     ],
     "addedAt": "2026-10-22",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-okwd-5_26-cv-02170",
+    "title": "Dhaliwal v. Mullin et al",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-30",
+    "releaseDate": "2026-12-30",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-okwd-5_26-cv-02170",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "CIV-26-2170-HE ) MARKWAYNE MULLIN et al., ) ) Respondents. ) REPORT AND RECOMMENDATION Petitioner Harpreet Dhaliwal, a noncitizen 1 and citizen of India, proceeding pro se, filed a Petition for Writ of Habeas Corpus under 28 U.S.C. § 2241 challenging his detention by U.S. United States District Judge Joe Heaton referred this matter to the undersigned magistrate judge in accordance with 28 U.S.C. § 636(b)(1)(B)-(C). Respondents filed a Motion to Dismiss,…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "CIV-26-2170-HE ) MARKWAYNE MULLIN et al., ) ) Respondents. ) REPORT AND RECOMMENDATION Petitioner Harpreet Dhaliwal, a noncitizen 1 and citizen of India, proceeding pro se, filed a Petition for Writ of Habeas Corpus under 28 U.S.C. § 2241 challenging his detention by U.S. United States District Judge Joe Heaton referred this matter to the undersigned magistrate judge in accordance with 28 U.S.C. § 636(b)(1)(B)-(C). Respondents filed a Motion to Dismiss, Petitioner filed a Response, Respondents filed a Reply, and Petitioner filed a Sur-Reply. For the reasons set forth below, the undersigned recommends that the Court grant Respondents’ Motion and DISMISS the Petition. 2 1 Unless quoting, this…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2027-01-01",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
@@ -271025,6 +271438,33 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-USCOURTS-okwd-5_26-cv-03140",
+    "title": "Reyes v. Warden Diamondback Correctional Facility",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-30",
+    "releaseDate": "2026-12-30",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-okwd-5_26-cv-03140",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "CIV-26-3140-G ) WARDEN, Diamondback Correctional ) Facility, et al., ) ) Respondents. ) REPORT AND RECOMMENDATION Petitioner Tomas Martinez Reyes, a noncitizen 1 and Mexican national proceeding pro se, filed a Petition for Writ of Habeas Corpus (“Petition”), Doc. 1, challenging under 28 U.S.C. § 2241 his detention by U.S. Goodwin referred this matter to the undersigned Magistrate Judge in accordance with 28 U.S.C. § 636(b)(1)(B)-(C).",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "CIV-26-3140-G ) WARDEN, Diamondback Correctional ) Facility, et al., ) ) Respondents. ) REPORT AND RECOMMENDATION Petitioner Tomas Martinez Reyes, a noncitizen 1 and Mexican national proceeding pro se, filed a Petition for Writ of Habeas Corpus (“Petition”), Doc. 1, challenging under 28 U.S.C. § 2241 his detention by U.S. Goodwin referred this matter to the undersigned Magistrate Judge in accordance with 28 U.S.C. § 636(b)(1)(B)-(C). The undersigned set an expedited briefing schedule, Doc. For the reasons below, the undersigned recommends that the Court grant the Petition in part and order Respondents to provide Petitioner a bond hearing under 8 U.S.C. § 1226(a) within seven days or…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2027-01-01",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-okwd-5_26-cv-03143",
     "title": "Faria-Melendez v. Warden Diamondback Correctional Facility",
     "agency": "COURT",
@@ -271130,6 +271570,33 @@
       "federal court opinion"
     ],
     "addedAt": "2026-11-15",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-okwd-5_26-cv-03274",
+    "title": "Veintimilla v. Figueroa et al",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-30",
+    "releaseDate": "2026-12-30",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-okwd-5_26-cv-03274",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "FRED FIGUEROA, et al., Respondents. ) ) ) ) ) ) ) ) ) ) ) Case No. CIV-26-3274-G REPORT AND RECOMMENDATION Petitioner Carlos Alberto De La A Veintimilla, a noncitizen proceeding pro se, 1 filed a petition for a writ of habeas corpus under 28 U.S.C. § 2241. Goodwin referred this matter to the undersigned Magistrate Judge for proceedings consistent with 28 U.S.C. § 636(b)(1)(B), (C).",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "FRED FIGUEROA, et al., Respondents. ) ) ) ) ) ) ) ) ) ) ) Case No. CIV-26-3274-G REPORT AND RECOMMENDATION Petitioner Carlos Alberto De La A Veintimilla, a noncitizen proceeding pro se, 1 filed a petition for a writ of habeas corpus under 28 U.S.C. § 2241. Goodwin referred this matter to the undersigned Magistrate Judge for proceedings consistent with 28 U.S.C. § 636(b)(1)(B), (C). 9, and Petitioner filed a reply consisting of exhibits, Doc. 1 This Report and Recommendation “uses the term ‘noncitizen’ as equivalent to the statutory term ‘alien.’” Nasrallah v. 573, 578 n.2 (2020) (citing 8 U.S.C. § 1101(a)(3)). This Court construes “[a] pro se litigant’s pleadings . . . liberally,” holding…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2027-01-01",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
@@ -277233,6 +277700,33 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-USCOURTS-pawd-3_26-cv-02223",
+    "title": "MOISE v. GEO MOSHANNON VALLEY PROCESSING CENTER, PA et al",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-30",
+    "releaseDate": "2026-12-30",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-pawd-3_26-cv-02223",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "Horan MEMORANDUM OPINION Presently before the Court is Petitioner Kenold Moise’s (“Petitioner”) Petition for Writ of Habeas Corpus pursuant to 28 U.S.C. § 2241 (ECF No. The petition is now fully briefed; and thus, ripe for disposition. Upon review of the filings and the parties’ arguments, the Court will GRANT Petitioner’s Petition for Writ of Habeas Corpus and order his immediate release.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "Horan MEMORANDUM OPINION Presently before the Court is Petitioner Kenold Moise’s (“Petitioner”) Petition for Writ of Habeas Corpus pursuant to 28 U.S.C. § 2241 (ECF No. The petition is now fully briefed; and thus, ripe for disposition. Upon review of the filings and the parties’ arguments, the Court will GRANT Petitioner’s Petition for Writ of Habeas Corpus and order his immediate release. Petitioner is “a native and citizen of Haiti” who was paroled into the United States in 2022 and later received Temporary Protected Status (“TPS”). He was then re-detained by immigration authorities on September 8, 2026, and ordered removed by an immigration judge on October 20, 2026. Petitioner is…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2027-01-01",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-pawd-3_26-cv-02256",
     "title": "MENDOZA OSORTO v. WOLFORD et al",
     "agency": "COURT",
@@ -277615,6 +278109,33 @@
       "federal court opinion"
     ],
     "addedAt": "2026-11-19",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-rid-1_26-cv-00190",
+    "title": "Cloutier v. Cloutier et al",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-30",
+    "releaseDate": "2026-12-30",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-rid-1_26-cv-00190",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "For the following reasons, the Plaintiff’s motion is DENIED. 1 The Property is currently referenced by a Quitclaim Deed Book 03117, Page 186, Dated July 22, 2022 (hereinafter the “Deed”) and, according to Plaintiff, worth an amount no less than $643,600.00 (the “Attachment Amount”). BACKGROUND Because the Court writes primarily for the parties, it provides an abbreviated background here.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "For the following reasons, the Plaintiff’s motion is DENIED. 1 The Property is currently referenced by a Quitclaim Deed Book 03117, Page 186, Dated July 22, 2022 (hereinafter the “Deed”) and, according to Plaintiff, worth an amount no less than $643,600.00 (the “Attachment Amount”)."
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2027-01-01",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
@@ -281130,6 +281651,33 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-USCOURTS-txed-4_23-cv-00650",
+    "title": "Johnson v. Town of Prosper, Texas, et al.",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-30",
+    "releaseDate": "2026-12-30",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-txed-4_23-cv-00650",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "THE TOWN OF PROSPER, TEXAS, et al., Defendants. § § § § § § § § § Civil Action No. 4:23-cv-650 Judge Mazzant MEMORANDUM OPINION AND ORDER Pending before the Court is Defendants Lt. Boothe and Chief Kowalski’s Motion to Dismiss 1 (Dkt. #8).",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "THE TOWN OF PROSPER, TEXAS, et al., Defendants. § § § § § § § § § Civil Action No. 4:23-cv-650 Judge Mazzant MEMORANDUM OPINION AND ORDER Pending before the Court is Defendants Lt. Boothe and Chief Kowalski’s Motion to Dismiss 1 (Dkt. #8). Having considered the Motion and the relevant pleadings, the Court finds that the Motion should be GRANTED in part and DENIED in part . Factual Summary This is a Section 1983 case in which Plaintiff sued Defendants Lt. Paul Boothe, Chief Doug Kowalski, and the Town of Prosper (“the Town”) for violating the First and Fourth Amendments to the U.S. Plaintiff alleges that Defendants violated the Fourth Amendment by illegally investigating, arresting, and…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2027-01-01",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-txed-4_23-cv-00768",
     "title": "Doe v. Frisco Independent School District et al",
     "agency": "COURT",
@@ -282345,6 +282893,33 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-USCOURTS-txed-4_26-cv-00488",
+    "title": "Harrell v. Director, TDCJ-CID",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-30",
+    "releaseDate": "2026-12-30",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-txed-4_26-cv-00488",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "4:26-CV-00488-ALM- AGD MEMORANDUM ADOPTING REPORT AND RECOMMENDATION OF UNITED STATES MAGISTRATE JUDGE Came on for consideration the Report and Recommendation of the United States Magistrate Judge (“Report”), this matter having been referred to the Magistrate Judge pursuant to 28 U.S.C. § 636. On November 20, 2026, the Report of the Magistrate Judge, (Dkt. #17), was entered containing proposed findings of fact and recommendation that the petition for writ…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "4:26-CV-00488-ALM- AGD MEMORANDUM ADOPTING REPORT AND RECOMMENDATION OF UNITED STATES MAGISTRATE JUDGE Came on for consideration the Report and Recommendation of the United States Magistrate Judge (“Report”), this matter having been referred to the Magistrate Judge pursuant to 28 U.S.C. § 636. On November 20, 2026, the Report of the Magistrate Judge, (Dkt. #17), was entered containing proposed findings of fact and recommendation that the petition for writ of habeas corpus pursuant to 28 U.S.C. § 2254, (Dkt. #3), be dismissed without prejudice for failure to exhaust state remedies. Having received the Report of the United States Magistrate Judge, (Dkt. #17), and no timely objections being…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2027-01-01",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-txed-4_26-cv-00497",
     "title": "Milner v. NexGen Contact Solutions, LLC et al",
     "agency": "COURT",
@@ -282396,6 +282971,35 @@
       "federal court opinion"
     ],
     "addedAt": "2026-12-06",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-txed-4_26-cv-00585",
+    "title": "Jones v. Trump",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-30",
+    "releaseDate": "2026-12-30",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-txed-4_26-cv-00585",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "4:26-CV-00585-ALM- AGD MEMORANDUM ADOPTING REPORT AND RECOMMENDATION OF UNITED STATES MAGISTRATE JUDGE Came on for consideration the Report and Recommendation of the United States Magistrate Judge (“Report”), this matter having been referred to the Magistrate Judge pursuant to 28 U.S.C. § 636. On November 20, 2026, the Report of the Magistrate Judge, (Dkt. #22), was entered containing proposed findings of fact and recommendation that this civil action be…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "4:26-CV-00585-ALM- AGD MEMORANDUM ADOPTING REPORT AND RECOMMENDATION OF UNITED STATES MAGISTRATE JUDGE Came on for consideration the Report and Recommendation of the United States Magistrate Judge (“Report”), this matter having been referred to the Magistrate Judge pursuant to 28 U.S.C. § 636. On November 20, 2026, the Report of the Magistrate Judge, (Dkt. #22), was entered containing proposed findings of fact and recommendation that this civil action be dismissed without prejudice for failure to prosecute. Having received the Report of the United States Magistrate Judge, (Dkt. #22), and no timely objections being filed, 1 the Court is of the opinion that the findings and conclusions of the…"
+      }
+    ],
+    "entities": [
+      "Donald Trump"
+    ],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2027-01-01",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
@@ -287229,6 +287833,33 @@
       "USCOURTS"
     ],
     "addedAt": "2026-07-02",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-txwd-1_24-cv-00028",
+    "title": "Pluymen v. CS Disco, Inc. et al",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-30",
+    "releaseDate": "2026-12-30",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-txwd-1_24-cv-00028",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "Pursuant to the notice, members of the purported class had until November 20, 2023, to move the Court to serve as lead plaintiffs. Accordingly, it is hereby ORDERED that opposition to any motion for appointment of lead plaintiff shall be served and filed by December 4, 2023. IT IS FURTHER ORDERED that a conference shall be held on December 11, 2023, at 10:00a.m. in Courtroom 219, Thurgood Marshall Courthouse, 40 Foley Square, New York, New York to…",
+    "pages": [
+      {
+        "pageNumber": 2,
+        "text": "2 member in response to the notice, and shall appoint as lead plaintiff the member or members of the purported plaintiff class that the Court determines to be most capable of adequately representing the interests of class members. In the event that more than one action on behalf of a class asserting substantially the same claim or claims has been filed, and any party has sought to consolidate those actions for pretrial purposes or for trial, the Court shall not appoint a lead plaintiff until after a decision on the motion to consolidate is rendered. Plaintiff’s counsel published the required notice on September 19, 2023. Pursuant to the notice, members of the purported class had until…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2027-01-01",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
@@ -298168,6 +298799,33 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-USCOURTS-waed-1_24-cr-02043",
+    "title": "USA v. Speedis",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2025-04-18",
+    "releaseDate": "2025-04-18",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-waed-1_24-cr-02043",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "DARIUS MORNING STAR SPEEDIS Case Number: 1:24-CR-02043-MKD-1 USM Number: 23402-511 Jennifer Rebecca Barnes Defendant's Attorney THE DEFENDANT: ☒ pleaded guilty to count(s) 1 of the Indictment ☐ pleaded nolo contendere to count(s) which was accepted by the court. ☐ was found guilty on count(s) after a plea of not guilty. The defendant is adjudicated guilty of these offenses: Title & Section / Nature of Offense Offense Ended Count 18 U.S.C. §§ 1153, 2242(2)…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "DARIUS MORNING STAR SPEEDIS Case Number: 1:24-CR-02043-MKD-1 USM Number: 23402-511 Jennifer Rebecca Barnes Defendant's Attorney THE DEFENDANT: ☒ pleaded guilty to count(s) 1 of the Indictment ☐ pleaded nolo contendere to count(s) which was accepted by the court. ☐ was found guilty on count(s) after a plea of not guilty. The defendant is adjudicated guilty of these offenses: Title & Section / Nature of Offense Offense Ended Count 18 U.S.C. §§ 1153, 2242(2) SEXUAL ABUSE 11/02/2022 1 The defendant is sentenced as provided in pages 2 through 7 of this judgment. The sentence is imposed pursuant to the Sentencing Reform Act of 1984. ☐ The defendant has been found not guilty on count(s) ☐ Count(s)…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2027-01-01",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-waed-1_24-cr-02044",
     "title": "USA v. Strode",
     "agency": "COURT",
@@ -298192,6 +298850,33 @@
       "federal court opinion"
     ],
     "addedAt": "2026-10-25",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-waed-1_24-cr-02049",
+    "title": "USA v. Slockish",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2025-10-29",
+    "releaseDate": "2025-10-29",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-waed-1_24-cr-02049",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "28 Before the Court is the United States’ Unopposed Motion for Discovery Protective Order, ECF No. Given the nature of the allegations in this case, the United States requests that the Court impose privacy protection measures pursuant to 18 U.S.C. § 3509. Defendant’s counsel does not object to the motion or the proposed protective order.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "28 Before the Court is the United States’ Unopposed Motion for Discovery Protective Order, ECF No. Given the nature of the allegations in this case, the United States requests that the Court impose privacy protection measures pursuant to 18 U.S.C. § 3509. Defendant’s counsel does not object to the motion or the proposed protective order. The Court has reviewed the motion and the record and is fully informed. The United States’ Unopposed Motion for Discovery Protective Order, ECF No."
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2027-01-01",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
@@ -298780,6 +299465,33 @@
       "federal court opinion"
     ],
     "addedAt": "2026-09-14",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-waed-1_24-cv-03104",
+    "title": "Woods v. Astria Health",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2025-06-03",
+    "releaseDate": "2025-06-03",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-waed-1_24-cv-03104",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "ASTRIA HEALTH, a Washington Nonprofit Corporation, Defendant. 6 BEFORE THE COURT is Plaintiff’s Motion to Dismiss False Claims Act Claims and to Unseal. The Court, having reviewed the motion, proposed orders, and all information provided therein, and, finding good cause, HEREBY ORDERS as follows : 1.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "ASTRIA HEALTH, a Washington Nonprofit Corporation, Defendant. 6 BEFORE THE COURT is Plaintiff’s Motion to Dismiss False Claims Act Claims and to Unseal. The Court, having reviewed the motion, proposed orders, and all information provided therein, and, finding good cause, HEREBY ORDERS as follows : 1. Plaintiff’s Motion to Dismiss False Claims Act Claims, ECF No. The False Claims Act claims in the complaint are hereby DISMISSED with prejudice as to Plaintiff, Relator, Marisa Woods, and DISMISSED without prejudice as to the United States of America. The matter is UNSEALED , and all pleadings previously filed herein shall be UNSEALED with the exception of the United States’ Memorandum in…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2027-01-01",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
@@ -306158,6 +306870,33 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-USCOURTS-waed-2_24-cr-00044",
+    "title": "USA v. Zacherle",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2025-04-04",
+    "releaseDate": "2025-04-04",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-waed-2_24-cr-00044",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "27), and the United States’ Motion in Limine (ECF No. AUSAs Michael Vander Giessen and Timothy Ohms appeared on behalf of the United States. Fox from the Federal Defenders of Eastern Washington and Idaho appeared on behalf of Defendant.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "27), and the United States’ Motion in Limine (ECF No. AUSAs Michael Vander Giessen and Timothy Ohms appeared on behalf of the United States. Fox from the Federal Defenders of Eastern Washington and Idaho appeared on behalf of Defendant. Having reviewed the docket and the files therein, heard from counsel, Case 2:24-cr-00044-TOR ECF No."
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2027-01-01",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-waed-2_24-cr-00046",
     "title": "USA v. Bonato",
     "agency": "COURT",
@@ -306431,6 +307170,33 @@
       "federal court opinion"
     ],
     "addedAt": "2026-10-05",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-waed-2_24-cr-00067",
+    "title": "USA v. Gutierrez-Villafana",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2025-06-03",
+    "releaseDate": "2025-06-03",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-waed-2_24-cr-00067",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "IRENE MARIE RAMIREZ Case Number: 2:24-CR-00067-RLP-2 USM Number: 16036-511 Bryan P Whitaker Defendant's Attorney THE DEFENDANT: ☒ pleaded guilty to count(s) 2 of the Indictment ☐ pleaded nolo contendere to count(s) which was accepted by the court. ☐ was found guilty on count(s) after a plea of not guilty. The defendant is adjudicated guilty of these offenses: Title & Section / Nature of Offense Offense Ended Count 21 U.S.C. § 841(a)(1), (b)(1)(B)(viii),…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "IRENE MARIE RAMIREZ Case Number: 2:24-CR-00067-RLP-2 USM Number: 16036-511 Bryan P Whitaker Defendant's Attorney THE DEFENDANT: ☒ pleaded guilty to count(s) 2 of the Indictment ☐ pleaded nolo contendere to count(s) which was accepted by the court. ☐ was found guilty on count(s) after a plea of not guilty. The defendant is adjudicated guilty of these offenses: Title & Section / Nature of Offense Offense Ended Count 21 U.S.C. § 841(a)(1), (b)(1)(B)(viii), and 18 U.S.C. § 2 - DISTRIBUTION OF 5 GRAMS OF MORE OF ACTUAL METHAMPHETAMINE 12/21/2023 2 The defendant is sentenced as provided in pages 2 through 7 of this judgment. The sentence is imposed pursuant to the Sentencing Reform Act of 1984. ☐…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2027-01-01",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
@@ -308271,6 +309037,33 @@
       "federal court opinion"
     ],
     "addedAt": "2026-10-13",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-waed-2_24-cv-00256",
+    "title": "Ellenwood v. Unfred et al",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2025-04-15",
+    "releaseDate": "2025-04-15",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-waed-2_24-cv-00256",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "2:24-CV-256-MKD ORDER DISMISSING ACTION By Order filed February 20, 2025, the Court advised Plaintiff Jason Ray Ellenwood, an individual currently housed at the Monroe Correctional Complex, of the deficiencies of his Second Amended Complaint (SAC) and directed him to amend or voluntarily dismiss his SAC within thirty (30) days. Plaintiff is proceeding pro se and in forma pauperis . The Court cautioned Plaintiff that if he failed to comply with the…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "2:24-CV-256-MKD ORDER DISMISSING ACTION By Order filed February 20, 2025, the Court advised Plaintiff Jason Ray Ellenwood, an individual currently housed at the Monroe Correctional Complex, of the deficiencies of his Second Amended Complaint (SAC) and directed him to amend or voluntarily dismiss his SAC within thirty (30) days. Plaintiff is proceeding pro se and in forma pauperis . The Court cautioned Plaintiff that if he failed to comply with the directives in the Order, the Court would dismiss his SAC seeking monetary damages and FILED IN THE U.S."
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2027-01-01",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
@@ -314414,6 +315207,33 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-USCOURTS-waed-4_24-cr-06017",
+    "title": "USA v. Leal et al",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2025-08-15",
+    "releaseDate": "2025-08-15",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-waed-4_24-cr-06017",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "45 On Wednesday, October 9, 2024, the Court conducted a hearing on Defendant’s Motion to Reopen Detention (ECF No. Defendant was represented by court-appointed attorney Richard Smith. Assistant United States Attorney Brandon Pang represented the United States.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "45 On Wednesday, October 9, 2024, the Court conducted a hearing on Defendant’s Motion to Reopen Detention (ECF No. Defendant was represented by court-appointed attorney Richard Smith. Assistant United States Attorney Brandon Pang represented the United States. On July 31, 2024, Defendant waived the right to a detention hearing pursuant to 18 U.S.C. § 3142(f), and the Court subsequently granted the United States’ Motion for Detention (ECF No. Defendant now indicates that a bed date is available at American Behavioral Health Services (“ABHS”) and requests the Court grant release for inpatient treatment. Counsel has arranged for ABHS transportation services to FILED IN THE U.S."
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2027-01-01",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-waed-4_24-cr-06018",
     "title": "USA v. Villalobos et al",
     "agency": "COURT",
@@ -314819,6 +315639,33 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-USCOURTS-waed-4_24-cv-05076",
+    "title": "Smoke City for Less LLC et al v. Sharks LLC et al",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2025-06-23",
+    "releaseDate": "2025-06-23",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-waed-4_24-cv-05076",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "ORDER - 1 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 UNITED STATES DISTRICT COURT EASTERN DISTRICT OF WASHINGTON SMOKE CITY FOR LESS LLC, a Washington limited liability company; SMOKE CITY LLC, a Washington limited liability company, Plaintiff, v. Before the Court is the parties’ Stipulated Motion for Dismissal, ECF No. The parties stipulate to the dismissal of all claims and counterclaims with prejudice and without an award of costs or fees.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "ORDER - 1 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 UNITED STATES DISTRICT COURT EASTERN DISTRICT OF WASHINGTON SMOKE CITY FOR LESS LLC, a Washington limited liability company; SMOKE CITY LLC, a Washington limited liability company, Plaintiff, v."
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2027-01-01",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-waed-4_24-cv-05082",
     "title": "Case Name in Social Security Case - Unavailable",
     "agency": "COURT",
@@ -315221,6 +316068,33 @@
       "federal court opinion"
     ],
     "addedAt": "2026-10-13",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
+    "id": "gov-USCOURTS-waed-4_24-cv-05127",
+    "title": "Myles v. BNSF Railway Company",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-03-03",
+    "releaseDate": "2026-03-03",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-waed-4_24-cv-05127",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "4:24-CV-05127-SAB ORDER DENYING STIPULATED PROTECTIVE ORDER Before the Court is the parties’ Joint Motion for Entry of Agreed General Protective Order, ECF No. The parties ask the Court to sign a Protective Order that was drafted and agreed to by the parties. It is this Court’s practice to not enter general Protective Orders that simply set forth the parties’ agreement for handling “confidential” materials.",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "4:24-CV-05127-SAB ORDER DENYING STIPULATED PROTECTIVE ORDER Before the Court is the parties’ Joint Motion for Entry of Agreed General Protective Order, ECF No. The parties ask the Court to sign a Protective Order that was drafted and agreed to by the parties. It is this Court’s practice to not enter general Protective Orders that simply set forth the parties’ agreement for handling “confidential” materials. The parties are free to contract between themselves regarding disclosure of information produced in discovery and pursue appropriate remedies in the event of breach; however, the Court will not be party to such an agreement. If, in the future, the parties wish to file specific items of…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2027-01-01",
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
@@ -319264,6 +320138,33 @@
     "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
   },
   {
+    "id": "gov-USCOURTS-wiwd-3_26-cv-01254",
+    "title": "Biese, Benjamin v. JCI Health Service Manager et al",
+    "agency": "COURT",
+    "collection": "court-opinions",
+    "topics": [
+      "court-opinions"
+    ],
+    "docDate": "2026-12-30",
+    "releaseDate": "2026-12-30",
+    "originalUrl": "https://www.govinfo.gov/app/details/USCOURTS-wiwd-3_26-cv-01254",
+    "sourceName": "GovInfo (U.S. GPO)",
+    "language": "English",
+    "summary": "26-cv-1254-wmc Plaintiff Benjamin Biese has filed a proposed civil complaint, but has neither paid the filing fee, nor requested leave to proceed without prepayment. For this case to proceed, plaintiff must pay the $411 filing fee 1 or submit a properly supported motion for leave to proceed without prepayment by January 27, 2027. A motion for leave to proceed without prepayment must be accompanied by a certified copy of plaintiff’s inmate trust fund…",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "26-cv-1254-wmc Plaintiff Benjamin Biese has filed a proposed civil complaint, but has neither paid the filing fee, nor requested leave to proceed without prepayment. For this case to proceed, plaintiff must pay the $411 filing fee 1 or submit a properly supported motion for leave to proceed without prepayment by January 27, 2027. A motion for leave to proceed without prepayment must be accompanied by a certified copy of plaintiff’s inmate trust fund account statement (or institutional equivalent) for the six- month period immediately preceding the filing of the complaint. If I find that plaintiff is indigent, I will calculate an initial partial payment of the filing fee that plaintiff must…"
+      }
+    ],
+    "entities": [],
+    "tags": [
+      "federal court opinion"
+    ],
+    "addedAt": "2027-01-01",
+    "sourceNote": "Verbatim text extracted from the official document as published by the source; read the full document at the source."
+  },
+  {
     "id": "gov-USCOURTS-wiwd-3_26-md-03175",
     "title": "In Re: Shell Eggs Antitrust Litigation",
     "agency": "COURT",
@@ -322127,7 +323028,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-26",
-    "textAttemptedAt": "2026-12-29"
+    "textAttemptedAt": "2027-01-01"
   },
   {
     "id": "nara-301849448",
@@ -322147,7 +323048,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-26",
-    "textAttemptedAt": "2026-12-29"
+    "textAttemptedAt": "2027-01-01"
   },
   {
     "id": "nara-301852826",
@@ -322167,7 +323068,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-26",
-    "textAttemptedAt": "2026-12-29"
+    "textAttemptedAt": "2027-01-01"
   },
   {
     "id": "nara-301863164",
@@ -322227,7 +323128,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-26",
-    "textAttemptedAt": "2026-12-29"
+    "textAttemptedAt": "2027-01-01"
   },
   {
     "id": "nara-301870153",
@@ -322247,7 +323148,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-26",
-    "textAttemptedAt": "2026-12-29"
+    "textAttemptedAt": "2027-01-01"
   },
   {
     "id": "nara-301874545",
@@ -322267,7 +323168,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-26",
-    "textAttemptedAt": "2026-12-29"
+    "textAttemptedAt": "2027-01-01"
   },
   {
     "id": "nara-301875741",
@@ -322287,7 +323188,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-26",
-    "textAttemptedAt": "2026-12-29"
+    "textAttemptedAt": "2027-01-01"
   },
   {
     "id": "nara-301876898",
@@ -322307,7 +323208,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-26",
-    "textAttemptedAt": "2026-12-29"
+    "textAttemptedAt": "2027-01-01"
   },
   {
     "id": "nara-34396491",
@@ -322387,7 +323288,7 @@
     "entities": [],
     "tags": [],
     "addedAt": "2026-12-23",
-    "textAttemptedAt": "2026-12-29"
+    "textAttemptedAt": "2027-01-01"
   },
   {
     "id": "nara-41051012",
